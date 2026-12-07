@@ -93,6 +93,7 @@
                     <summary><span{{ if $active }} class="active"{{ end }}>{{ .Name }}</span> <span class="caret">▾</span></summary>
                     <ul class="menu-more-list">
                         {{- range .Children }}
+                        {{- with .Params.heading }}<li class="menu-heading">{{ . }}</li>{{ end }}
                         {{- $is_search := eq (site.GetPage .KeyName).Layout `search` }}
                         <li>
                             <a href="{{ .URL | absLangURL }}" title="{{ .Title | default .Name }}"
@@ -119,7 +120,7 @@
             {{- end }}
         </ul>
         <script>
-            // Close the "more" dropdown when tapping/clicking outside it
+            // Only one dropdown open at a time; close them when tapping/clicking outside
             document.addEventListener('click', function (e) {
                 document.querySelectorAll('.menu-more details[open]').forEach(function (d) {
                     if (!d.contains(e.target)) d.removeAttribute('open');
