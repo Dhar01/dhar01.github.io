@@ -1,6 +1,6 @@
 Logs of a Gopher living in the Linux shell...
 
-[Loknath's Log](https://dhar01.github.io/)
+[Gopher's log](https://dhar01.github.io/)
 
 
 # About Blog

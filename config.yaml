@@ -1,6 +1,6 @@
 baseURL: https://dhar01.github.io/
 languageCode: en-us
-title: Gopher's Log
+title: Gopher's log
 pluralizelisttitles: false
 theme: PaperMod
 
@@ -15,7 +15,7 @@ minify:
 
 params:
   env: production # to enable google analytics, opengraph, twitter-cards and schema.
-  title: Gopher's Log
+  title: Gopher's log
   description: "Loknath Dhar, a backend engineer writing about Go, Linux and backend systems: daily TILs, one-liners and longer posts."
   keywords: [Loknath Dhar, Go, Golang, Backend, Linux, TIL, Blog, Portfolio]
   author: Loknath Dhar
@@ -55,7 +55,7 @@ params:
     apple_touch_icon: "/images/apple-touch-icon.png"
 
   label:
-    text: "#typist"
+    text: "Gopher's log"
     icon: /images/apple-touch-icon.png
     iconHeight: 23
     iconWidth: 23
