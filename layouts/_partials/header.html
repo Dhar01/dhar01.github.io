@@ -25,8 +25,8 @@
                 {{- else if hasPrefix site.Params.label.iconSVG "<svg" }}
                     {{ site.Params.label.iconSVG | safeHTML }}
                 {{- end -}}
-                {{- /* On the landing page the big title already says it; the header shows only the logo there. */}}
-                {{- if not .IsHome }}{{- $label_text -}}{{ end }}
+                {{- /* In profile mode the big title already says it, so the header shows only the logo there. */}}
+                {{- if not (and .IsHome site.Params.profileMode.enabled) }}{{- $label_text -}}{{ end }}
             </a>
             {{- end }}
 

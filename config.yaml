@@ -94,11 +94,9 @@ params:
       name: "JetBrains Mono"
       weights: "400;700"
 
-  # Home page: profile mode. A quiet, tech-first landing page: photo, site name, one line,
-  # social icons and three buttons. /etc and the footer links are hidden here
-  # (layouts/_partials/header.html and footer.html) and appear once a visitor goes further.
+  # Profile mode (off): photo, site name, one line, social icons and three buttons.
   profileMode:
-    enabled: true
+    enabled: false # true = photo, title and buttons instead of the terminal intro
     title: "Gopher's log"
     subtitle: "..a gopher living in the Linux shell.."
     imageUrl: "/images/profile.jpg"
@@ -113,9 +111,10 @@ params:
       - name: wiki
         url: /wiki/
 
-  # The old home page (terminal intro + latest posts). Used only if profileMode is turned off.
+  # Home page: terminal intro + latest digs, logs and wiki. Kept quiet on purpose: /etc and the
+  # footer links are hidden here (layouts/_partials/header.html, footer.html) and show on every other page.
   homeInfoParams:
-    Content: "a backend engineer living in the Linux shell."
+    Content: "..a gopher living in the Linux shell.."
     imageUrl: "/images/profile.jpg"
     # Folders listed after `ls` in the home terminal
     ls: ["digs", "logs", "wiki"]
