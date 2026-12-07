@@ -114,7 +114,7 @@ params:
   # Home page: terminal intro + latest digs, logs and wiki. Kept quiet on purpose: /etc and the
   # footer links are hidden here (layouts/_partials/header.html, footer.html) and show on every other page.
   homeInfoParams:
-    Content: "..a gopher living in the Linux shell.."
+    Content: "a gopher living in the Linux shell"
     imageUrl: "/images/profile.jpg"
     # Folders listed after `ls` in the home terminal
     ls: ["digs", "logs", "wiki"]
