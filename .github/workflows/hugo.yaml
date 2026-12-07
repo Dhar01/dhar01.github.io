@@ -50,6 +50,16 @@ jobs:
         uses: actions/configure-pages@v5
       - name: Install Node.js dependencies
         run: "[[ -f package-lock.json || -f npm-shrinkwrap.json ]] && npm ci || true"
+      - name: Set up Python (for the link-preview cards)
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Draw link-preview cards
+        run: |
+          sudo apt-get install -y --no-install-recommends libraqm0 libfribidi0 >/dev/null
+          pip install --quiet pillow fonttools
+          python -c "from PIL import features; print('raqm:', features.check('raqm'))"
+          python scripts/og_cards.py
       - name: Build with Hugo
         env:
           HUGO_CACHEDIR: ${{ runner.temp }}/hugo_cache

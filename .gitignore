@@ -2,3 +2,6 @@
 public/
 resources/_gen/
 .hugo_build.lock
+
+# link-preview cards, drawn at deploy time by scripts/og_cards.py
+static/og/
