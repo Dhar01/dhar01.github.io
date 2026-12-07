@@ -278,3 +278,10 @@ code, pre, kbd, samp, .highlight, .chroma {
     color: var(--secondary); text-decoration: none; box-shadow: none;
 }
 .post-ref a:hover { color: var(--primary); border-color: #E7A75B; }
+
+/* ---------- Review poster / book cover (partials/review_cover.html) ---------- */
+.review-cover { margin: 22px auto 6px; max-width: 260px; text-align: center; }
+.review-cover img { width: 100%; height: auto; border-radius: 10px; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.18); }
+.review-cover figcaption { margin-top: 8px; font-size: 13px; }
+.review-cover figcaption a { color: var(--secondary); box-shadow: none; }
+.review-cover figcaption a:hover { color: var(--primary); }

@@ -54,6 +54,8 @@ jobs:
         env:
           HUGO_CACHEDIR: ${{ runner.temp }}/hugo_cache
           HUGO_ENVIRONMENT: production
+          # Free TMDB API key (repo secret) used at build time to find review posters.
+          HUGO_TMDB_KEY: ${{ secrets.TMDB_API_KEY }}
           TZ: Asia/Dhaka
         run: |
           hugo \

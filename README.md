@@ -70,6 +70,7 @@ Set `draft: false` when a post is ready.
 - **YouTube:** `{{< yt "VIDEO_ID" >}}` shows a thumbnail that plays the video inside the post (youtube-nocookie, nothing loads until it is clicked).
 - **Quotes:** a Markdown blockquote (`> …`) in review, journal, stories, poems or extra is shown as a centered box. In the technical sections it keeps the normal style.
 - **Links between posts:** `{{< relref "file-name.md" >}}`.
+- **Review posters:** `tmdb: "movie/198375"` (or `"tv/61663"`) shows the TMDB poster at the top of a review, with a line under it linking to its TMDB page. It needs the `TMDB_API_KEY` repo secret (a free key from themoviedb.org), used only at build time. For a book, `isbn: "…"` plus `openlibrary: "OL…W"` shows the Open Library cover. Images are shown straight from those sites, nothing is stored here; if none is found, nothing is shown.
 - **Reviews:** add `ref: "https://www.imdb.com/title/…"` or a Goodreads URL to the front matter to show an IMDb / Goodreads button under the title.
 
 ## Tags
