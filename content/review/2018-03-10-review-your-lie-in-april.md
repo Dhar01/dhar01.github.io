@@ -1,8 +1,9 @@
 ---
-title: "ReView : Your lie in april"
+title: "Your lie in april"
 date: 2018-03-10T11:30:00+06:00
 tags: ["ReView", "series", "anime"]
 showToc: false
+ref: "https://www.imdb.com/title/tt3895150/"
 ---
 
 গান আর ভালোবাসার সুবাস নিয়ে যে এনিমটা আস্তে আস্তে হেঁটে গেছে সামনের দিকে; ইমোশনের বেড়াজালে আটকে থেকে ছিটকে যাওয়া মানুষ – মেটাফোর আর সিম্বোলিজম বোঝাই করে নিয়ে এনিম সিরিজটা কেবল মিউজিক আর মিউজিকে এগিয়ে গেছে সামনে; শিল্পের অদ্ভুত এক দুনিয়া যে এনিম প্রকাশ করে সবার সামনে, সেটা হচ্ছে ইওর লাই ইন এপ্রিল।
@@ -15,14 +16,14 @@ showToc: false
 
 আমার প্রিয় কিছু উক্তিঃ
 
-“A lump of steel, like a shooting star. Just seeing the same sky as you make the familiar scenery look different. I swing between hope and despair at your slightest gesture, and my heart starts to play a melody. What kind of feeling is this again? What do they call this kind of feeling? I think it's probably... Called Love. I'm sure this is what they call love.”
+> “A lump of steel, like a shooting star. Just seeing the same sky as you make the familiar scenery look different. I swing between hope and despair at your slightest gesture, and my heart starts to play a melody. What kind of feeling is this again? What do they call this kind of feeling? I think it's probably... Called Love. I'm sure this is what they call love.”
 
-“You know, I discovered something. Everyone has something.. Something deep inside their hearts. For some, it might have been enmity. For others, admiration. Wishes, a craving for the spotlight, feelings that one wants to deliver, feelings for one's mother. Everyone was supported by their own feelings. I realize now that, perhaps, no one can stand alone on stage.
+> “You know, I discovered something. Everyone has something.. Something deep inside their hearts. For some, it might have been enmity. For others, admiration. Wishes, a craving for the spotlight, feelings that one wants to deliver, feelings for one's mother. Everyone was supported by their own feelings. I realize now that, perhaps, no one can stand alone on stage.
+>
+> \- So what did you have in your heart?
+>
+> \- I had.. you.”
 
-\- So what did you have in your heart?
+> "You exist inside a spring that can't be replaced.”
 
-\- I had.. you.”
-
-"You exist inside a spring that can't be replaced.”
-
-"Hold on. Don't go! Let's argue again. I'll bribe you with a canelé. I'll call you to kill time. I don't mind being Friend A. Please don't go. Please don't go. Please don't go.. please don't leave me behind..”
+> "Hold on. Don't go! Let's argue again. I'll bribe you with a canelé. I'll call you to kill time. I don't mind being Friend A. Please don't go. Please don't go. Please don't go.. please don't leave me behind..”

@@ -27,9 +27,9 @@ params:
 
   # Home page: "build" first (logs and explorations, newest first).
   # Stories, poems and reViews live under "write"; journal and memories under "more".
-  mainSections: ["logs", "explorations"]
+  mainSections: ["logs", "explorations", "wiki"]
   # The archive lists these.
-  archiveSections: ["logs", "explorations", "review", "stories", "poems", "extra", "til", "journal"]
+  archiveSections: ["logs", "explorations", "wiki", "review", "stories", "poems", "extra", "til", "journal"]
   # Never in the home page feed or the site-wide RSS feed. "extra" is also not in the menu:
   # music, anime, football… reachable through tags, the archive, search and memories.
   hiddenSections: ["journal", "interns", "extra"]
@@ -62,6 +62,7 @@ params:
     favicon16x16: "/icons/favicon-16.png"
     favicon32x32: "/icons/favicon-32.png"
     apple_touch_icon: "/icons/apple-touch-icon.png"
+    safari_pinned_tab: "/icons/safari-pinned-tab.svg"
     # Icons live in /icons/ with new file names so browsers drop the old cached "loki" icon
 
   label:
@@ -80,7 +81,7 @@ params:
       name: "Inter"
       weights: "400;500;700"
     bengali:
-      name: "Noto Sans Bengali"
+      name: "Noto Serif Bengali"
       weights: "400;500;700"
     code:
       name: "JetBrains Mono"

@@ -239,3 +239,42 @@ code, pre, kbd, samp, .highlight, .chroma {
     border-top: 1px solid var(--border);
     padding-top: 10px;
 }
+
+/* ---------- YouTube previews ({{< yt "ID" >}}) ---------- */
+.yt { margin: 16px auto 24px; max-width: 560px; }
+.yt-play, .yt iframe {
+    display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 10px;
+    background: #111 center / cover no-repeat; cursor: pointer; position: relative;
+}
+.yt-icon {
+    position: absolute; top: 50%; left: 50%; width: 64px; height: 44px; transform: translate(-50%, -50%);
+    background: rgba(35, 43, 54, 0.85); border-radius: 12px;
+}
+.yt-icon::after {
+    content: ""; position: absolute; top: 50%; left: 54%; transform: translate(-50%, -50%);
+    border-style: solid; border-width: 10px 0 10px 17px; border-color: transparent transparent transparent #E7A75B;
+}
+.yt-play:hover .yt-icon { background: #232B36; }
+.post-content .yt-link { display: inline-block; margin-top: 6px; font-size: 13px; color: var(--secondary); box-shadow: none; }
+
+/* ---------- Quotes in the writing sections: a centered box ---------- */
+:is(.sec-review, .sec-journal, .sec-stories, .sec-poems, .sec-extra) .post-content blockquote {
+    max-width: 34em;
+    margin: 28px auto;
+    padding: 14px 22px;
+    text-align: center;
+    border: 1px solid var(--border);
+    border-top: 3px solid #E7A75B;
+    border-radius: 10px;
+    background: var(--code-bg);
+    color: var(--primary);
+}
+:is(.sec-review, .sec-journal, .sec-stories, .sec-poems, .sec-extra) .post-content blockquote p { margin: 6px 0; }
+
+/* ---------- Review: link to IMDb / Goodreads under the title ---------- */
+.post-ref { margin-top: 8px; font-size: 14px; }
+.post-ref a {
+    display: inline-block; padding: 2px 10px; border: 1px solid var(--border); border-radius: 999px;
+    color: var(--secondary); text-decoration: none; box-shadow: none;
+}
+.post-ref a:hover { color: var(--primary); border-color: #E7A75B; }
