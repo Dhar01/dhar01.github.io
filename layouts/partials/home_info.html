@@ -1,13 +1,20 @@
-{{- /* Override of PaperMod's home_info.html: photo + one line. No name or social links (those live on /about/). */ -}}
+{{- /* Home intro: photo + a little terminal session. No name or social links (those live on /about/). */ -}}
 {{- with site.Params.homeInfoParams }}
-<article class="first-entry home-info">
-    <div class="home-info-row">
-        {{- with .imageUrl }}
-        <img class="home-info-photo" src="{{ . | absURL }}" alt="" width="96" height="96">
-        {{- end }}
-        <div class="entry-content">
-            {{ .Content | markdownify }}
+<article class="first-entry home-info home-term">
+    {{- with .imageUrl }}
+    <img class="home-info-photo" src="{{ . | absURL }}" alt="" width="96" height="96">
+    {{- end }}
+    <div class="term" role="group" aria-label="intro">
+        <div class="term-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div><span class="term-p">~</span> <span class="term-d">$</span> whoami</div>
+        <div class="term-out">{{ .Content | markdownify }}</div>
+        {{- with .ls }}
+        <div class="term-gap"><span class="term-p">~</span> <span class="term-d">$</span> ls</div>
+        <div class="term-out term-ls">
+            {{- range . }}<a href="{{ printf "/%s/" . | absURL }}">{{ . }}/</a>{{ end }}
         </div>
+        {{- end }}
+        <div class="term-gap"><span class="term-p">~</span> <span class="term-d">$</span> <span class="term-cursor" aria-hidden="true"></span></div>
     </div>
 </article>
 {{- end -}}

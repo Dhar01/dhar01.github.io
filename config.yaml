@@ -32,6 +32,10 @@ params:
   archiveSections: ["logs", "explorations", "til", "journal"]
   # Never in the home page feed or the site-wide RSS feed.
   hiddenSections: ["journal"]
+  # Journal posts with these tags also show up in Logs and on the home page.
+  # Override per post in its front matter with  showInLogs: true  or  showInLogs: false
+  promoteToLogs:
+    tags: ["Stories (গল্প)", "ReView (রিভিউ)"]
 
   ShowReadingTime: false
   ShowShareButtons: false
@@ -57,16 +61,15 @@ params:
   assets:
     disableHLJS: true # to disable highlight.js
     disableFingerprinting: false # new CSS filename on every change, so browsers never use a stale copy
-    favicon: "/images/favicon.ico"
+    favicon: "/favicon.ico"
     favicon16x16: "/images/favicon-16x16.png"
     favicon32x32: "/images/favicon-32x32.png"
     apple_touch_icon: "/images/apple-touch-icon.png"
 
   label:
     text: "Gopher's log"
-    icon: /images/apple-touch-icon.png
-    iconHeight: 23
-    iconWidth: 23
+    # Logo: a tilde wave. "~" is home in the shell, and it is also a wave.
+    iconSVG: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="24" height="24" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#232B36"/><path d="M7 18c2.2-4.2 5.3-4.6 8-2.2s5.8 2 8-2.2" stroke="#E7A75B" stroke-width="3.2" fill="none" stroke-linecap="round"/></svg>' 
 
   # Fonts: any family from fonts.google.com. Change "name" to switch;
   # "weights" must be ones the font actually has (check its Google Fonts page).
@@ -88,8 +91,10 @@ params:
   # Home page: photo + one line, then the latest logs and explorations.
   # (No name or contact links here on purpose; those live on the about page.)
   homeInfoParams:
-    Content: "A backend engineer living in the Linux shell, writing Go for humans and machines."
+    Content: "a backend engineer living in the Linux shell, writing Go for humans and machines."
     imageUrl: "/images/profile.jpg"
+    # Folders listed after `ls` in the home terminal
+    ls: ["logs", "explorations", "wiki", "til"]
 
   # Not shown on the home page; kept for the site's structured data.
   socialIcons:
