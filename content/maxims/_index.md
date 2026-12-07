@@ -1,4 +1,4 @@
 ---
 title: "Maxims"
-description: "wisdom and observations."
+description: "wisdom & observations."
 ---

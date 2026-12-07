@@ -1,4 +1,4 @@
 ---
 title: "ReView"
-description: "books, movies, series, anime and music."
+description: "books, movies, series, anime & music."
 ---
