@@ -1,4 +1,5 @@
 ---
 title: "Logs"
-description: "Long-form write-ups: how things work, and what I learned building them."
+description: "Today I learned. Small, dated notes: one idea, or one new word, each."
+aliases: ["/til/", "/interns/"]
 ---

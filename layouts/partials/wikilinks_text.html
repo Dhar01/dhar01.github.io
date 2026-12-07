@@ -1,6 +1,6 @@
 {{- /* Replaces each [[...]] in a piece of HTML text (see wikilinks.html). */ -}}
 {{- $s := string . }}
-{{- $concepts := where site.RegularPages "Section" "interns" }}
+{{- $concepts := where site.RegularPages "Section" "logs" }}
 {{- range (findRE `\[\[[^\[\]\n<>]+?\]\]` $s | uniq) }}
   {{- $inner := strings.TrimSuffix "]]" (strings.TrimPrefix "[[" .) }}
   {{- $target := $inner }}
@@ -28,7 +28,7 @@
       {{- $link = printf `<a class="concept" href="%s" title="%s">%s</a>` .RelPermalink $tip $label }}
     {{- end }}
   {{- else }}
-    {{- warnf "Unknown concept [[%s]]: add content/interns/%s.md" $target (urlize $target) }}
+    {{- warnf "Unknown concept [[%s]]: add content/logs/%s.md" $target (urlize $target) }}
     {{- $link = printf `<span class="concept-missing">%s</span>` $label }}
   {{- end }}
   {{- $s = replace $s . $link }}

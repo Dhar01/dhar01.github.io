@@ -14,51 +14,49 @@ Logs of a Gopher living in the Linux shell...
 The header menu has three dropdowns and two links:
 
 ```
-build ▾      explorations · interns · logs · til · wiki      (technical writing)
-write ▾      poems · reView · stories                         (creative writing)
+build ▾      digs · logs · wiki                (technical writing)
+write ▾      poems · reView · stories          (creative writing)
 maxims
-search
-more ▾       me:   journal · memories
-             find: archive · tags
+grep
+/etc ▾       me:   margins · rewind
+             find: timeline · index
 ```
 
-The home page shows a terminal-style intro, then the latest posts from **logs**, **explorations** and **wiki** (`mainSections` in `config.yaml`).
+The home page shows a terminal-style intro, then the latest posts from **digs**, **logs** and **wiki** (`mainSections` in `config.yaml`).
 
 ## Sections
 
 | Section | Folder | What goes here | Home page | Site RSS |
 |---|---|---|---|---|
-| Logs | `content/logs/` | Long technical posts | yes | yes |
-| Explorations | `content/explorations/` | Deep dives outside day-to-day code | yes | yes |
+| Digs | `content/digs/` | Long, deep write-ups about code and about the world | yes | yes |
+| Logs | `content/logs/` | Today I learned: small dated notes, one idea or one new word each. Any post can link a log with `[[word]]` | yes | yes |
 | Wiki | `content/wiki/` | Living reference pages for tools (systemctl, journalctl…) | yes | yes |
-| TIL | `content/til/` | Small dated discoveries | no | yes |
-| Interns | `content/interns/` | Short concept definitions, linked from any post with `[[word]]` | no | no |
 | Maxims | `content/maxims/` | One-line principles (optional `source:`) | no | yes |
 | ReView | `content/review/` | Books, movies, series, anime and music | no | yes |
 | Stories | `content/stories/` | Fiction | no | yes |
 | Poems | `content/poems/` | Poems | no | yes |
-| Journal | `content/journal/` | Writing about me and my own life only | no | no (has its own `/journal/index.xml`) |
+| Margins | `content/margins/` | Writing about me and my own life only | no | no (has its own `/margins/index.xml`) |
 | Extra | `content/extra/` | Things close to me but not about me (anime essays, football…) | no | no |
 
-Single pages: `content/about.md`, `content/archive.md`, `content/search.md`, `content/memories.md` ("on this day" from past years).
+Single pages: `content/about.md`, `content/timeline.md` (every post by year), `content/grep.md` (search), `content/rewind.md` ("on this day" from past years). Tags live at `/index/`.
 
-Sections listed in `hiddenSections` (journal, interns, extra) are left out of the site-wide RSS feed. `archiveSections` decides what shows on the archive page.
+Sections listed in `hiddenSections` (margins, extra) are left out of the site-wide RSS feed. `archiveSections` decides what shows on the timeline.
+
+Old addresses from before the December 2026 rename (`/journal/`, `/explorations/`, `/til/`, `/interns/`, `/archives/`, `/memories/`, `/search/`, `/tags/`) still work: posts and section pages redirect through `aliases:`, and `layouts/404.html` catches the rest.
 
 # Writing
 
 Every section has an archetype in `archetypes/`, so `hugo new` fills in the front matter:
 
 ```sh
-hugo new logs/my-post.md            # starts as a draft
-hugo new explorations/my-topic.md   # starts as a draft
+hugo new digs/my-topic.md           # starts as a draft
+hugo new logs/my-thing.md
 hugo new wiki/my-tool.md
-hugo new til/my-thing.md
-hugo new interns/my-concept.md      # title starts with a small letter
 hugo new maxims/my-maxim.md
 hugo new review/my-review.md        # starts as a draft
 hugo new stories/my-story.md        # starts as a draft
 hugo new poems/my-poem.md
-hugo new journal/my-entry.md        # starts as a draft
+hugo new margins/my-entry.md        # starts as a draft
 hugo new extra/my-thing.md          # starts as a draft
 ```
 
@@ -66,9 +64,9 @@ Set `draft: false` when a post is ready.
 
 ## Things you can use inside posts
 
-- **Concept links:** `[[reliability]]` or `[[reliability|shown text]]` links to the page in `content/interns/`, with its `description` as a tooltip. Unknown words stay plain text, and code blocks are left alone. Interns never point to outside sites; put outside links in the post itself as normal Markdown links.
+- **Concept links:** `[[reliability]]` or `[[reliability|shown text]]` links to the log with that title (or with that word in its `terms:`), with its `description` as a tooltip. The log lists every post that links to it under "Mentioned in". Unknown words stay plain text, and code blocks are left alone.
 - **YouTube:** `{{< yt "VIDEO_ID" >}}` shows a thumbnail that plays the video inside the post (youtube-nocookie, nothing loads until it is clicked).
-- **Quotes:** start each line with `>`. In review, journal, stories, poems and extra the quote becomes a card in the middle of the post, text on the left. To name who said it, make the last line start with an em dash `—`; it goes to the bottom right inside the card:
+- **Quotes:** start each line with `>`. In review, margins, stories, poems and extra the quote becomes a card in the middle of the post, text on the left. To name who said it, make the last line start with an em dash `—`; it goes to the bottom right inside the card:
 
   ```text
   > I want to know what 'I love you' means.
@@ -92,10 +90,10 @@ Set `draft: false` when a post is ready.
    convert photo.jpg -auto-orient -resize '1600x1600>' -quality 82 -strip cover.jpg
    ```
 
-2. Put it in `static/images/<section>/<post-file-name>/`. For `content/logs/my-post.md`:
+2. Put it in `static/images/<section>/<post-file-name>/`. For `content/digs/my-post.md`:
 
    ```text
-   static/images/logs/my-post/cover.jpg
+   static/images/digs/my-post/cover.jpg
    ```
 
 3. Use the shortcode in the post (alt text matters for screen readers and search; the caption is optional and can use Markdown):
@@ -136,7 +134,7 @@ If the theme folder is empty after cloning: `git submodule update --init`.
 | Menus, sections, fonts, home intro | `config.yaml` |
 | Fonts per role (English, headings, Bengali, code) | `config.yaml` → `params.fonts` (any Google Font) |
 | Custom CSS | `assets/css/extended/custom.css` |
-| Template overrides | `layouts/` (header, home intro, lists, single page, archive, memories, interns, RSS, search index) |
+| Template overrides | `layouts/` (header, home intro, lists, single page, timeline, rewind, 404 redirects, RSS, search index) |
 | Shortcodes | `layouts/shortcodes/` |
 | AI crawler rules | `layouts/robots.txt` |
 | Favicons and images | `static/` |

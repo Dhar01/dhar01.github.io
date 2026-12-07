@@ -1,4 +1,4 @@
-{{- /* Memories: "on this day" across every section and tag.
+{{- /* Rewind: "on this day" across every section and tag.
        The list of all posts is built when the site is built; the browser picks today's date,
        so the page changes by itself every day without a rebuild. */ -}}
 {{- define "main" }}
@@ -13,11 +13,11 @@
   <button type="button" id="mem-next" aria-label="Next day">›</button>
 </div>
 <div id="mem-list"></div>
-<noscript><p class="mem-empty">Memories needs JavaScript to know today's date.</p></noscript>
+<noscript><p class="mem-empty">Rewind needs JavaScript to know today's date.</p></noscript>
 
 {{- $items := slice }}
 {{- range site.RegularPages }}
-  {{- if and (not .Date.IsZero) (ne .Section "") (ne .Section "interns") }}
+  {{- if and (not .Date.IsZero) (ne .Section "") }}
     {{- $items = $items | append (dict "d" (.Date.Format "01-02") "y" .Date.Year "t" .Title "u" .RelPermalink "s" .Section) }}
   {{- end }}
 {{- end }}

@@ -50,7 +50,33 @@
     {{- if not (.Param "disableAnchoredHeadings") }}
     {{- partial "anchored_headings.html" $content -}}
     {{- else }}{{ $content | safeHTML }}{{ end }}
+    {{- /* Optional extras, used by logs that explain a word: an official link and further reading. */ -}}
+    {{- with .Params.link }}<p><a href="{{ . }}" target="_blank" rel="noopener">Official site ↗</a></p>{{ end }}
+    {{- with .Params.sources }}
+    <h3>Read more</h3>
+    <ul>{{ range . }}<li>{{ . | markdownify }}</li>{{ end }}</ul>
+    {{- end }}
   </div>
+  {{- end }}
+  {{- /* A log can be linked from any post with [[its title]] (or a word in `terms:`); list the posts that do. */ -}}
+  {{- if eq .Section "logs" }}
+  {{- $names := slice (lower .Title) .File.ContentBaseName }}
+  {{- range (.Params.terms | default slice) }}{{ $names = $names | append (lower .) }}{{ end }}
+  {{- $back := slice }}
+  {{- range site.RegularPages }}
+    {{- $raw := lower .RawContent }}
+    {{- $hit := false }}
+    {{- range $names }}
+      {{- if or (in $raw (printf "[[%s]]" .)) (in $raw (printf "[[%s|" .)) }}{{ $hit = true }}{{ end }}
+    {{- end }}
+    {{- if $hit }}{{ $back = $back | append . }}{{ end }}
+  {{- end }}
+  {{- with $back }}
+  <section class="concept-backlinks">
+    <h3>Mentioned in</h3>
+    <ul>{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <span>{{ .Section }}</span></li>{{ end }}</ul>
+  </section>
+  {{- end }}
   {{- end }}
   {{- /* Posts drafted by Claude carry `claude: true`; `reviewed: true` once tested and edited by me. */ -}}
   {{- if .Params.claude }}

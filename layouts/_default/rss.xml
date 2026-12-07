@@ -38,7 +38,7 @@
 {{- else }}
 {{- $pages = $pctx.Pages }}
 {{- end }}
-{{- /* Override: the site-wide feed leaves out sections listed in params.hiddenSections (the journal). Its own /journal/index.xml still works. */ -}}
+{{- /* Override: the site-wide feed leaves out sections listed in params.hiddenSections (margins, extra). Its own /margins/index.xml still works. */ -}}
 {{- if .IsHome }}{{ $pages = where $pages "Section" "not in" (site.Params.hiddenSections | default slice) }}{{ end }}
 {{- $limit := site.Config.Services.RSS.Limit }}
 {{- if ge $limit 1 }}

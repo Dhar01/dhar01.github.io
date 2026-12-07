@@ -23,7 +23,7 @@ params:
   imagesBaseURL: "/images"
   env: production # to enable google analytics, opengraph, twitter-cards and schema.
   title: Gopher's log
-  description: "Loknath Dhar, a backend engineer writing about Go, Linux and backend systems, plus explorations beyond code."
+  description: "Loknath Dhar, a backend engineer writing about Go, Linux and backend systems, plus deep dives beyond code."
   keywords: [Loknath Dhar, Go, Golang, Backend, Linux, TIL, Wiki, Blog, Portfolio]
   author: Loknath Dhar
   images: ["/images/share-card.png"] # link-preview card, 1200x630
@@ -31,14 +31,14 @@ params:
   defaultTheme: light # dark, light
   disableThemeToggle: true
 
-  # Home page: "build" first (logs and explorations, newest first).
-  # Stories, poems and reViews live under "write"; journal and memories under "more".
-  mainSections: ["logs", "explorations", "wiki"]
+  # Home page: "build" first (digs, logs and wiki, newest first).
+  # Stories, poems and reViews live under "write"; margins and rewind under "/etc".
+  mainSections: ["digs", "logs", "wiki"]
   # The archive lists these.
-  archiveSections: ["logs", "explorations", "wiki", "review", "stories", "poems", "extra", "til", "journal"]
+  archiveSections: ["digs", "logs", "wiki", "review", "stories", "poems", "extra", "margins"]
   # Never in the home page feed or the site-wide RSS feed. "extra" is also not in the menu:
-  # music, anime, football… reachable through tags, the archive, search and memories.
-  hiddenSections: ["journal", "interns", "extra"]
+  # music, anime, football… reachable through the index, the timeline, grep and rewind.
+  hiddenSections: ["margins", "extra"]
 
   ShowReadingTime: false
   ShowShareButtons: false
@@ -59,7 +59,7 @@ params:
   hideFooter: false
 
   footer:
-    text: "[about](/about/) · [tags](/tags/) · [rss](/index.xml)"
+    text: "[about](/about/) · [index](/index/) · [rss](/index.xml)"
 
   assets:
     disableHLJS: true # to disable highlight.js
@@ -93,13 +93,13 @@ params:
       name: "JetBrains Mono"
       weights: "400;700"
 
-  # Home page: photo + one line, then the latest logs and explorations.
+  # Home page: photo + one line, then the latest digs, logs and wiki pages.
   # (No name or contact links here on purpose; those live on the about page.)
   homeInfoParams:
     Content: "a backend engineer living in the Linux shell."
     imageUrl: "/images/profile.jpg"
     # Folders listed after `ls` in the home terminal
-    ls: ["logs", "explorations", "wiki", "til"]
+    ls: ["digs", "logs", "wiki"]
 
   # Not shown on the home page; kept for the site's structured data.
   socialIcons:
@@ -138,8 +138,15 @@ outputs:
     - RSS
     - JSON
 
-# Header: build ▾ · write ▾ · maxims · search · more ▾
+# Header: build ▾ · write ▾ · maxims · grep · /etc ▾
 # Items inside each dropdown are a–z. `heading` starts a small group title inside a dropdown.
+# Tags live at /index/ (the menu calls them "index"); old /tags/ links redirect (static/404.html).
+permalinks:
+  taxonomy:
+    tags: /index/
+  term:
+    tags: /index/:slug/
+
 menu:
   main:
     - identifier: build
@@ -152,31 +159,29 @@ menu:
       name: maxims
       url: /maxims/
       weight: 3
-    - identifier: search
-      name: search
-      url: /search/
+    - identifier: grep
+      name: grep
+      url: /grep/
       weight: 4
-    - identifier: more
-      name: more
+    - identifier: etc
+      name: /etc
       weight: 5
 
     # build: technical writing
-    - {identifier: explorations, name: explorations, url: /explorations/, parent: build, weight: 1}
-    - {identifier: interns, name: interns, url: /interns/, parent: build, weight: 2}
-    - {identifier: logs, name: logs, url: /logs/, parent: build, weight: 3}
-    - {identifier: til, name: til, url: /til/, parent: build, weight: 4}
-    - {identifier: wiki, name: wiki, url: /wiki/, parent: build, weight: 5}
+    - {identifier: digs, name: digs, url: /digs/, parent: build, weight: 1}
+    - {identifier: logs, name: logs, url: /logs/, parent: build, weight: 2}
+    - {identifier: wiki, name: wiki, url: /wiki/, parent: build, weight: 3}
 
     # write: creative writing
     - {identifier: poems, name: poems, url: /poems/, parent: write, weight: 1}
     - {identifier: review, name: reView, url: /review/, parent: write, weight: 2}
     - {identifier: stories, name: stories, url: /stories/, parent: write, weight: 3}
 
-    # more: me, then tools to find things
-    - {identifier: journal, name: journal, url: /journal/, parent: more, weight: 1, params: {heading: me}}
-    - {identifier: memories, name: memories, url: /memories/, parent: more, weight: 2}
-    - {identifier: archive, name: archive, url: /archives/, parent: more, weight: 3, params: {heading: find}}
-    - {identifier: tags, name: tags, url: /tags/, parent: more, weight: 4}
+    # /etc: me, then tools to find things
+    - {identifier: margins, name: margins, url: /margins/, parent: etc, weight: 1, params: {heading: me}}
+    - {identifier: rewind, name: rewind, url: /rewind/, parent: etc, weight: 2}
+    - {identifier: timeline, name: timeline, url: /timeline/, parent: etc, weight: 3, params: {heading: find}}
+    - {identifier: index, name: index, url: /index/, parent: etc, weight: 4}
 
 markup:
   goldmark:

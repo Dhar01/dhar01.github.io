@@ -1,0 +1,18 @@
+{{- /* 404, plus redirects for old addresses after the menu rename (Dec 2026).
+       Posts and section pages already redirect through `aliases:`; this catches the rest,
+       such as old tag pages (/tags/x/ is now /index/x/). */ -}}
+{{- define "main" }}
+<div class="not-found">404</div>
+<script>
+(function () {
+  var p = location.pathname, map = [
+    ["/tags/", "/index/"], ["/journal/", "/margins/"], ["/explorations/", "/digs/"],
+    ["/til/", "/logs/"], ["/interns/", "/logs/"], ["/archives/", "/timeline/"],
+    ["/memories/", "/rewind/"], ["/search/", "/grep/"]
+  ];
+  for (var i = 0; i < map.length; i++) {
+    if (p.indexOf(map[i][0]) === 0) { location.replace(map[i][1] + p.slice(map[i][0].length) + location.search + location.hash); return; }
+  }
+})();
+</script>
+{{- end }}

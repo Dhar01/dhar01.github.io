@@ -1,19 +1,21 @@
 ---
-title: "{{ replace .File.ContentBaseName "-" " " | title }}"
+title: "{{ replace .File.ContentBaseName "-" " " | humanize }}"
 date: {{ .Date }}
-draft: true
-showToc: true
-TocOpen: false
-description: ""
+draft: false
+showToc: false
 tags: []
+# Optional, for a log that explains a word or concept:
+# description: ""   # one line; the tooltip on [[links]] to this log
+# terms: []         # other words that should link here, e.g. ["reliable"]
+# link: ""          # send [[links]] straight to an outside site instead
+# sources: []       # where to read more
 ---
 
 <!--
-Write it the Go-blog way:
-1. One question per post.
-2. Start from the problem or pain, not the definition.
-3. Build up from the smallest working example.
-4. Explain why, not just what.
-5. End with takeaways and links.
-Set draft: false when it's ready.
+Today I learned. One idea, or one new word, per log.
+1-2 lines of context: what were you doing?
+The smallest example.
+One line on why it matters / the gotcha.
+A source link.
+Other posts can link here with [[title]] or [[title|shown text]].
 -->
