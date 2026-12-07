@@ -1,11 +1,11 @@
 ---
-title: "TIL: man pages"
+title: "man pages"
 date: 2022-10-13T11:30:03+06:00
 showToc: true
 TocOpen: false
 draft: false
 tags: ["linux"]
-aliases: ["/posts/all_about_man-pages/"]
+aliases: ["/posts/all_about_man-pages/", "/til/man-pages/"]
 ---
 
 `man` - display a program's manual page.

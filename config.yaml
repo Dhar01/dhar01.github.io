@@ -5,6 +5,7 @@ pluralizelisttitles: false
 theme: PaperMod
 
 enableRobotsTXT: true
+enableGitInfo: true # "last updated" dates come from git
 buildDrafts: false
 buildFuture: false
 buildExpired: false
@@ -16,17 +17,21 @@ minify:
 params:
   env: production # to enable google analytics, opengraph, twitter-cards and schema.
   title: Gopher's log
-  description: "Loknath Dhar, a backend engineer writing about Go, Linux and backend systems: daily TILs, one-liners and longer posts."
-  keywords: [Loknath Dhar, Go, Golang, Backend, Linux, TIL, Blog, Portfolio]
+  description: "Loknath Dhar, a backend engineer writing about Go, Linux and backend systems, plus explorations beyond code."
+  keywords: [Loknath Dhar, Go, Golang, Backend, Linux, TIL, Wiki, Blog, Portfolio]
   author: Loknath Dhar
   images: ["/images/cover.png"]
   DateFormat: "January 2, 2006"
   defaultTheme: light # dark, light
   disableThemeToggle: true
 
-  # Only long posts show up on the home page and in the archive.
-  # TILs live under /til/ and one-liners under /lines/.
-  mainSections: ["posts"]
+  # Only long-form writing shows up on the home page and in the archive.
+  # TIL, wiki and maxims live in their own sections (see the "more" menu).
+  mainSections: ["logs", "explorations"]
+  # The archive also lists TIL and the journal.
+  archiveSections: ["logs", "explorations", "til", "journal"]
+  # Never in the home page feed or the site-wide RSS feed.
+  hiddenSections: ["journal"]
 
   ShowReadingTime: false
   ShowShareButtons: false
@@ -46,6 +51,9 @@ params:
   tocopen: false
   hideFooter: false
 
+  footer:
+    text: "[about](/about/) · [tags](/tags/) · [rss](/index.xml)"
+
   assets:
     disableHLJS: true # to disable highlight.js
     disableFingerprinting: true
@@ -60,14 +68,30 @@ params:
     iconHeight: 23
     iconWidth: 23
 
-  # Home page: short intro + latest posts (replaces profile mode)
+  # Fonts: any family from fonts.google.com. Change "name" to switch;
+  # "weights" must be ones the font actually has (check its Google Fonts page).
+  # Bengali alternatives: "Hind Siliguri", "Noto Serif Bengali", "Tiro Bangla" (weights "400"), "Anek Bangla".
+  fonts:
+    english:
+      name: "Inter"
+      weights: "400;500;700"
+    headings:
+      name: "Inter"
+      weights: "400;500;700"
+    bengali:
+      name: "Noto Sans Bengali"
+      weights: "400;500;700"
+    code:
+      name: "JetBrains Mono"
+      weights: "400;700"
+
+  # Home page: photo + one line, then the latest logs and explorations.
+  # (No name or contact links here on purpose; those live on the about page.)
   homeInfoParams:
-    Title: "Hi, I'm Loknath 👋"
-    Content: >
-      A backend engineer living in the Linux shell, writing Go for humans and machines.
-      Longer posts are below; quick daily notes live in [TIL](/til/) and short thoughts in [one-liners](/lines/).
+    Content: "A backend engineer living in the Linux shell, writing Go for humans and machines."
     imageUrl: "/images/profile.jpg"
 
+  # Not shown on the home page; kept for the site's structured data.
   socialIcons:
     - name: LinkedIn
       url: "https://www.linkedin.com/in/dhar01/"
@@ -104,36 +128,50 @@ outputs:
     - RSS
     - JSON
 
+# Header: logs · explorations · more ▾ (til, wiki, maxims, journal, archive, search). About lives in the footer.
 menu:
   main:
-    - identifier: posts
-      name: posts
-      url: /posts/
+    - identifier: logs
+      name: logs
+      url: /logs/
       weight: 1
+    - identifier: explorations
+      name: explorations
+      url: /explorations/
+      weight: 2
+    - identifier: more
+      name: more
+      weight: 3
     - identifier: til
       name: til
       url: /til/
+      parent: more
+      weight: 1
+    - identifier: wiki
+      name: wiki
+      url: /wiki/
+      parent: more
       weight: 2
-    - identifier: lines
-      name: lines
-      url: /lines/
+    - identifier: maxims
+      name: maxims
+      url: /maxims/
+      parent: more
       weight: 3
-    - identifier: tags
-      name: tags
-      url: /tags/
+    - identifier: journal
+      name: journal
+      url: /journal/
+      parent: more
       weight: 4
     - identifier: archive
       name: archive
       url: /archives/
+      parent: more
       weight: 5
     - identifier: search
       name: search
       url: /search/
+      parent: more
       weight: 6
-    - identifier: about
-      name: about
-      url: /about/
-      weight: 7
 
 markup:
   highlight:

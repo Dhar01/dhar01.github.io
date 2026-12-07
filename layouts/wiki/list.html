@@ -1,0 +1,18 @@
+{{- /* Wiki: reference pages sorted A–Z, with the last-updated date. */ -}}
+{{- define "main" }}
+<header class="page-header">
+  {{- partial "breadcrumbs.html" . }}
+  <h1>{{ .Title }}</h1>
+  {{- with .Description }}<div class="post-description">{{ . | markdownify }}</div>{{ end }}
+</header>
+<ul class="wiki-list">
+  {{- range .RegularPages.ByTitle }}
+  <li>
+    <a href="{{ .Permalink }}">{{ .Title }}</a>
+    <span class="wiki-updated">updated {{ .Lastmod | time.Format "Jan 2, 2006" }}</span>
+  </li>
+  {{- else }}
+  <li class="wiki-empty">Nothing here yet.</li>
+  {{- end }}
+</ul>
+{{- end }}

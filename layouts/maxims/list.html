@@ -1,4 +1,4 @@
-{{- /* One-liners: show each line in full instead of title + summary. */ -}}
+{{- /* Maxims: show each one in full, with an optional source line. */ -}}
 {{- define "main" }}
 <header class="page-header">
   {{- partial "breadcrumbs.html" . }}
@@ -22,14 +22,15 @@
 
 {{- $paginator := .Paginate .RegularPages }}
 {{- range $paginator.Pages }}
-<article class="post-entry one-liner">
+<article class="post-entry maxim">
   <div class="entry-content">{{ .Content }}</div>
+  {{- with .Params.source }}<div class="maxim-source">— {{ . }}</div>{{ end }}
   <footer class="entry-footer">
     <a href="{{ .Permalink }}" title="Permalink">{{ .Date | time.Format (default "January 2, 2006" site.Params.DateFormat) }}</a>
   </footer>
 </article>
 {{- else }}
-<p class="one-liner-empty">Nothing here yet. The first line is loading…</p>
+<p class="maxim-empty">Nothing here yet. The first maxim is loading…</p>
 {{- end }}
 
 {{- if gt $paginator.TotalPages 1 }}

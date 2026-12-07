@@ -3,7 +3,7 @@ title: "{{ replace .File.ContentBaseName "-" " " | humanize }}"
 date: {{ .Date }}
 draft: false
 showToc: false
-tags: []
+source: ""   # optional, e.g. "The Pragmatic Programmer"
 ---
 
-<!-- Write the one line here. -->
+<!-- Write the maxim here. One line or a few, your call. -->

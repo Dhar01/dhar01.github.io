@@ -18,20 +18,21 @@
     }
 }
 
-/* One-liners list */
-.one-liner .entry-content {
-    font-size: 18px;
+/* Maxims list */
+.maxim .entry-content {
+    font-size: 19px;
+    color: var(--primary);
     line-height: 1.6;
     -webkit-line-clamp: unset;
     display: block;
 }
-.one-liner .entry-content p {
+.maxim .entry-content p {
     margin: 0;
 }
-.one-liner .entry-footer a {
+.maxim .entry-footer a {
     color: var(--secondary);
 }
-.one-liner-empty {
+.maxim-empty {
     color: var(--secondary);
 }
 
@@ -40,3 +41,85 @@
     text-decoration: underline;
     text-underline-offset: 3px;
 }
+
+/* ---------- Fonts (names come from config.yaml → params.fonts) ----------
+   English text uses the English font; any Bengali letters automatically fall
+   back to the Bengali font, character by character. */
+body {
+    font-family: var(--font-english), var(--font-bengali), system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+h1, h2, h3, h4, h5, h6,
+.entry-header h2, .post-title, .page-header h1, .logo a {
+    font-family: var(--font-headings), var(--font-bengali), system-ui, sans-serif;
+}
+code, pre, kbd, samp, .highlight, .chroma {
+    font-family: var(--font-code), ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+/* Bengali letters are taller; give whole Bengali pages a bit more room. */
+:lang(bn) .post-content, :lang(bn).post-content {
+    line-height: 1.9;
+}
+
+/* ---------- Header "more ▾" dropdown ---------- */
+#menu { overflow: visible; }
+.menu-more { position: relative; }
+.menu-more details > summary {
+    list-style: none;
+    cursor: pointer;
+    font-size: 16px;
+    line-height: var(--header-height);
+    padding: 0;
+}
+.menu-more details > summary::-webkit-details-marker { display: none; }
+.menu-more .caret { font-size: 12px; color: var(--secondary); }
+.menu-more .menu-more-list {
+    position: absolute;
+    right: 0;
+    top: calc(var(--header-height) - 8px);
+    z-index: 10;
+    min-width: 150px;
+    margin: 0;
+    padding: 6px 0;
+    list-style: none;
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+#menu .menu-more-list li, #menu .menu-more-list li + li { margin: 0; }
+.menu-more .menu-more-list a {
+    display: block;
+    padding: 0 16px;
+    line-height: 40px;
+    font-size: 16px;
+}
+.menu-more .menu-more-list a:hover { background: var(--code-bg); }
+
+/* ---------- Home feed: small section label above each title ---------- */
+.entry-section {
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--secondary);
+    margin-bottom: 4px;
+}
+
+/* ---------- Wiki list ---------- */
+.wiki-list { list-style: none; padding: 0; margin: 0; }
+.wiki-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border);
+}
+.wiki-list a { font-size: 18px; font-weight: 500; }
+.wiki-updated { font-size: 13px; color: var(--secondary); white-space: nowrap; }
+
+/* ---------- Maxims ---------- */
+.maxim-source { margin-top: 8px; font-size: 15px; color: var(--secondary); font-style: italic; }
+.maxim-single { font-size: 22px; line-height: 1.6; }
+
+/* ---------- Footer links ---------- */
+.footer a { text-decoration: underline; text-underline-offset: 3px; }

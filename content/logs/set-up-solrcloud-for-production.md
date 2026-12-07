@@ -3,6 +3,7 @@ title: "Setting Up SolrCloud for Production"
 date: 2022-07-28
 tags: ["how to"]
 draft: false
+aliases: ["/posts/set-up-solrcloud-for-production/"]
 ---
 
 I wasn't familiar with SolrCloud when I started working with this. When I started to learn it and working directly with it - I had done so many mistakes. Even setting up SolrCloud for production was a hassle for me (*I'm a slow learner*). But overtime, I got a hang of it and I think writing an up-to-date guide to set up SolrCloud on production server is a good idea.
