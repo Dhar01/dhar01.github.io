@@ -1,31 +1,33 @@
-{{- /* Poster / book cover at the top of a review, with a line linking to its details page.
+{{- /* Poster / book cover at the top of a review, with a line under it linking to the details page.
        Front matter:
-         tmdb: "movie/198375" or "tv/61663"   -> poster from TMDB (needs HUGO_TMDB_KEY at build time)
-         isbn: "1573222453" + openlibrary: "OL5781992W" -> book cover from Open Library
-       The image is shown straight from those sites (not stored here). If nothing is found,
-       nothing is shown. */ -}}
+         poster: "poster.jpg"   -> static/images/<section>/<post-file-name>/poster.jpg
+                                   (served from params.imagesBaseURL, like the {{< img >}} shortcode)
+         isbn: "..." + openlibrary: "OL...W"  -> book cover from Open Library
+       The line under the picture links to `ref:` (IMDb / Goodreads) when there is one. */ -}}
 {{- $img := "" }}{{ $link := "" }}{{ $label := "" }}
-{{- with .Params.tmdb }}
-  {{- $link = printf "https://www.themoviedb.org/%s" . }}
-  {{- $label = "Poster and details on TMDB" }}
-  {{- with os.Getenv "HUGO_TMDB_KEY" }}
-    {{- $api := printf "https://api.themoviedb.org/3/%s?api_key=%s" $.Params.tmdb . }}
-    {{- with try (resources.GetRemote $api) }}
-      {{- with .Err }}{{ warnf "TMDB lookup failed for %s" $.Params.tmdb }}
-      {{- else with .Value }}
-        {{- with (. | transform.Unmarshal).poster_path }}{{ $img = printf "https://image.tmdb.org/t/p/w500%s" . }}{{ end }}
-      {{- end }}
+{{- with .Params.ref }}
+  {{- $link = . }}
+  {{- $label = printf "Details on %s" (cond (in . "goodreads.com") "Goodreads" (cond (in . "imdb.com") "IMDb" "the web")) }}
+{{- end }}
+{{- with .Params.poster }}
+  {{- $base := strings.TrimSuffix "/" (site.Params.imagesBaseURL | default "/images") }}
+  {{- $img = printf "%s/%s/%s/%s" $base $.Section $.File.ContentBaseName . }}
+{{- else }}
+  {{- with .Params.isbn }}
+    {{- $img = printf "https://covers.openlibrary.org/b/isbn/%s-L.jpg?default=false" . }}
+    {{- if not $link }}
+      {{- $link = printf "https://openlibrary.org/works/%s" ($.Params.openlibrary | default "") }}
+      {{- $label = "Details on Open Library" }}
     {{- end }}
   {{- end }}
 {{- end }}
-{{- with .Params.isbn }}
-  {{- $img = printf "https://covers.openlibrary.org/b/isbn/%s-L.jpg?default=false" . }}
-  {{- $link = printf "https://openlibrary.org/works/%s" ($.Params.openlibrary | default "") }}
-  {{- $label = "Cover and details on Open Library" }}
-{{- end }}
 {{- if $img }}
 <figure class="review-cover">
-  <a href="{{ $link }}" target="_blank" rel="noopener"><img src="{{ $img }}" alt="{{ .Title }}" loading="eager" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></a>
-  <figcaption><a href="{{ $link }}" target="_blank" rel="noopener">{{ $label }} ↗</a></figcaption>
+  {{- if $link }}<a href="{{ $link }}" target="_blank" rel="noopener">{{ end -}}
+  <img src="{{ $img }}" alt="{{ .Title }}" width="600" height="900" loading="eager" onerror="this.closest('figure').remove()">
+  {{- if $link }}</a>{{ end }}
+  {{- with $link }}
+  <figcaption><a href="{{ . }}" target="_blank" rel="noopener">{{ $label }} ↗</a></figcaption>
+  {{- end }}
 </figure>
 {{- end }}

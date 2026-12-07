@@ -73,7 +73,7 @@ Set `draft: false` when a post is ready.
 - **Questions:** a `questions:` block in the front matter, with `starter`, `intermediate` and `professional` lists, is shown after the post (after the Claude line, if there is one) as a "Questions" section. They are concept questions for building the basics, not "which command does X".
 - **Last-updated date:** wiki pages show the date of their last git commit. A `lastmod:` in the front matter overrides it.
 - **Links between posts:** `{{< relref "file-name.md" >}}`.
-- **Review posters:** `tmdb: "movie/198375"` (or `"tv/61663"`) shows the TMDB poster at the top of a review, with a line under it linking to its TMDB page. It needs the `TMDB_API_KEY` repo secret (a free key from themoviedb.org), used only at build time. For a book, `isbn: "…"` plus `openlibrary: "OL…W"` shows the Open Library cover. Images are shown straight from those sites, nothing is stored here; if none is found, nothing is shown.
+- **Review posters:** save the poster as `static/images/review/<post-file-name>/poster.jpg` (about 600x900, shrunk as in "Images in posts") and add `poster: "poster.jpg"` to the front matter. It shows at the top of the review, with a line under it linking to the `ref:` page (IMDb / Goodreads). For a book with no poster file, `isbn: "…"` plus `openlibrary: "OL…W"` shows the Open Library cover instead.
 - **Reviews:** add `ref: "https://www.imdb.com/title/…"` or a Goodreads URL to the front matter to show an IMDb / Goodreads button under the title.
 
 ## Images in posts

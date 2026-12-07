@@ -44,4 +44,4 @@ A big part of my backend foundation comes from [Boot.dev](https://www.boot.dev/)
 
 ### Credits
 
-Movie and series posters come from [TMDB](https://www.themoviedb.org/). This site uses the TMDB API but is not endorsed or certified by TMDB. Book covers come from [Open Library](https://openlibrary.org/).
+Movie and series posters come from [TMDB](https://www.themoviedb.org/), book covers from [Open Library](https://openlibrary.org/). They belong to their studios and publishers and are shown with the reviews for reference.

@@ -4,7 +4,7 @@ date: 2019-05-25T20:09:00+06:00
 tags: ["ReView", "movies", "anime"]
 showToc: false
 ref: "https://www.imdb.com/title/tt2591814/"
-tmdb: "movie/198375"
+poster: "poster.jpg"
 ---
 
 এই ব্লগের নামটি খেয়াল করেছেন?

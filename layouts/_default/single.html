@@ -29,9 +29,12 @@
     </div>
     {{- end }}
     {{- /* Reviews: link to the work on IMDb / Goodreads (front matter `ref:`). */ -}}
+    {{- /* With a poster or cover, the link sits under the picture instead (review_cover.html). */ -}}
+    {{- if not (or .Params.poster .Params.isbn) }}
     {{- with .Params.ref }}
     {{- $site := cond (in . "goodreads.com") "Goodreads" (cond (in . "imdb.com") "IMDb" "More info") }}
     <div class="post-ref"><a href="{{ . }}" target="_blank" rel="noopener">{{ $site }} ↗</a></div>
+    {{- end }}
     {{- end }}
     {{- partial "review_cover.html" . }}
   </header>
