@@ -15,6 +15,6 @@ I wish you the night sky full of stars that makes me go insane.
 
 I wish you moments filled with ease.
 
-I wish you the beauty of the truth of this universe that I will never be able to reach, I wish your eyes to be filled with dreams. I wish you the light that will guide you where you want to go.
+I wish you the beauty of the truth of this universe that I will never be able to reach. I wish your eyes to be filled with dreams. I wish you the light that will guide you where you want to go.
 
 I wish you The Life.
