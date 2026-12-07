@@ -61,10 +61,11 @@ params:
   assets:
     disableHLJS: true # to disable highlight.js
     disableFingerprinting: false # new CSS filename on every change, so browsers never use a stale copy
-    favicon: "/favicon.ico"
-    favicon16x16: "/images/favicon-16x16.png"
-    favicon32x32: "/images/favicon-32x32.png"
-    apple_touch_icon: "/images/apple-touch-icon.png"
+    favicon: "/icons/favicon.ico"
+    favicon16x16: "/icons/favicon-16.png"
+    favicon32x32: "/icons/favicon-32.png"
+    apple_touch_icon: "/icons/apple-touch-icon.png"
+    # Icons live in /icons/ with new file names so browsers drop the old cached "loki" icon
 
   label:
     text: "Gopher's log"
