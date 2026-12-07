@@ -113,7 +113,7 @@ Don't use plain `![](...)` Markdown images for post photos: the shortcode is wha
 1. Create an R2 bucket and connect it to a subdomain such as `img.yourdomain.com`.
 2. Copy `static/images/` into the bucket, keeping the same folders (`logs/my-post/cover.jpg`). `rclone` or the AWS CLI work with R2.
 3. In `config.yaml`, change `imagesBaseURL: "/images"` to `imagesBaseURL: "https://img.yourdomain.com"`.
-4. Check a few posts, then delete the post photos from `static/images/` (keep site files like `cover.png`).
+4. Check a few posts, then delete the post photos from `static/images/` (keep site files like `share-card.png`).
 
 ## Tags
 
