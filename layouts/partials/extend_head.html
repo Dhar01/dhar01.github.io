@@ -1,0 +1,27 @@
+{{- /* Ask AI tools not to use this site's text or images (non-standard signal; robots.txt does the main work). */ -}}
+<meta name="robots" content="noai, noimageai">
+
+{{- /* Fonts: chosen in config.yaml under params.fonts. Each font gets its own <link>,
+       so one typo can't break the others. */ -}}
+{{- with site.Params.fonts }}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+{{- $seen := slice }}
+{{- range $role := slice "english" "headings" "bengali" "code" }}
+{{- with index site.Params.fonts $role }}
+{{- if and .name (not (in $seen .name)) }}
+{{- $seen = $seen | append .name }}
+{{- $href := printf "https://fonts.googleapis.com/css2?family=%s:wght@%s&display=swap" (replace .name " " "+") (.weights | default "400;700") }}
+<link rel="stylesheet" href="{{ $href | safeURL }}">
+{{- end }}
+{{- end }}
+{{- end }}
+<style>
+  :root {
+    --font-english: "{{ .english.name | default "Inter" }}";
+    --font-headings: "{{ .headings.name | default .english.name | default "Inter" }}";
+    --font-bengali: "{{ .bengali.name | default "Noto Sans Bengali" }}";
+    --font-code: "{{ .code.name | default "JetBrains Mono" }}";
+  }
+</style>
+{{- end }}

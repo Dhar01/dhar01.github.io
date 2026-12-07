@@ -1,11 +1,10 @@
 ---
-title: "TIL: The hybrid architecture"
+title: "The hybrid architecture"
 date: 2025-11-16T01:10:03+06:00
 showToc: true
 TocOpen: false
 draft: false
 tags: ["architecture", "system design"]
-aliases: ["/posts/til_hybrid_architecture/"]
 ---
 
 Yesterday, one of my seniors, who is working as a senior ML engineer, approached me with a problem. He has started an e-commerce business where an AI model will help visitors make their decisions. As he has started the startup and is doing everything by himself, while hosting the project in a cloud server, he needs a cloud server with a GPU. The cost is the issue here. He approached me with the question: *Can we host an e-commerce application in a gaming laptop, with the AI model, while serving the users effectively?*

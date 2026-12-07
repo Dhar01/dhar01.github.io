@@ -6,4 +6,9 @@ showToc: false
 tags: []
 ---
 
-<!-- What did you learn today? A few lines and maybe a snippet is enough. -->
+<!--
+1-2 lines of context: what were you doing?
+The smallest example.
+One line on why it matters / the gotcha.
+A source link.
+-->

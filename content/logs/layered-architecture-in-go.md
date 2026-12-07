@@ -1,11 +1,10 @@
 ---
-title: "TIL: The layered architecture approach in Go projects"
+title: "The layered architecture approach in Go projects"
 date: 2025-11-13T11:30:03+06:00
 showToc: true
 TocOpen: false
 draft: false
 tags: ["go", "architecture"]
-aliases: ["/posts/til_layered_architecture/"]
 ---
 
 I started writing Golang code professionally for six months. I am building a push-based monitoring system. The basic idea is that a client will be installed on a server, collect metrics defined by the user, and send the data to the monitoring server.

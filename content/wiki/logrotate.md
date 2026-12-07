@@ -1,11 +1,10 @@
 ---
-title: "TIL: logrotate"
+title: "logrotate: rotating log files"
 date: 2023-05-10T11:30:03+06:00
 showToc: true
 TocOpen: false
 draft: false
 tags: ["linux"]
-aliases: ["/posts/all_about_logrotate/"]
 ---
 
 **Logrotate** is a system utility that manages the automatic rotation and compression of log files.

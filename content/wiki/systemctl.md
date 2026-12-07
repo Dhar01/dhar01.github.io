@@ -1,11 +1,10 @@
 ---
-title: "TIL: systemctl"
+title: "systemctl: managing services"
 date: 2023-03-20T11:30:03+06:00
 showToc: true
 TocOpen: false
 draft: false
 tags: ["linux"]
-aliases: ["/posts/all_about_systemctl/"]
 ---
 
 # Service management

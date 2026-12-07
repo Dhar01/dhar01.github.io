@@ -1,11 +1,10 @@
 ---
-title: "TIL: journalctl"
+title: "journalctl: reading systemd logs"
 date: 2023-04-30T11:30:03+06:00
 showToc: true
 TocOpen: false
 draft: false
 tags: ["linux"]
-aliases: ["/posts/all-about-journalctl/"]
 ---
 
 `jounralctl` is the command line tool that let us interact with the journal logs. Default location of `journald` logs is `/var/log/journal` directory.

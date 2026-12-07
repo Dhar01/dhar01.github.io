@@ -1,0 +1,16 @@
+{{- /* A single maxim: the text, its source, and the date. */ -}}
+{{- define "main" }}
+<article class="post-single">
+  <header class="post-header">
+    {{ partial "breadcrumbs.html" . }}
+  </header>
+  <div class="post-content maxim-single">
+    {{ .Content }}
+    {{- with .Params.source }}<p class="maxim-source">— {{ . }}</p>{{ end }}
+  </div>
+  <footer class="post-footer">
+    <div class="post-meta">{{ .Date | time.Format (default "January 2, 2006" site.Params.DateFormat) }}</div>
+    {{- if site.Params.ShowPostNavLinks }}{{ partial "post_nav_links.html" . }}{{ end }}
+  </footer>
+</article>
+{{- end }}
