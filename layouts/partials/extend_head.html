@@ -18,6 +18,9 @@
 {{- end }}
 {{- end }}
 {{- end }}
+{{- /* Colour emoji for devices without an emoji font. Google splits it by character range,
+       so a page only downloads the emoji it actually uses. */}}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&display=swap">
 <style>
   :root {
     --font-english: "{{ .english.name | default "Inter" }}";

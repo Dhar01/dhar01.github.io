@@ -46,11 +46,11 @@
    English text uses the English font; any Bengali letters automatically fall
    back to the Bengali font, character by character. */
 body {
-    font-family: var(--font-english), var(--font-bengali), system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-family: var(--font-english), var(--font-bengali), system-ui, -apple-system, "Segoe UI", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji";
 }
 h1, h2, h3, h4, h5, h6,
 .entry-header h2, .post-title, .page-header h1, .logo a {
-    font-family: var(--font-headings), var(--font-bengali), system-ui, sans-serif;
+    font-family: var(--font-headings), var(--font-bengali), system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji";
 }
 code, pre, kbd, samp, .highlight, .chroma {
     font-family: var(--font-code), ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
