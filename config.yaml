@@ -91,7 +91,7 @@ params:
   # Home page: photo + one line, then the latest logs and explorations.
   # (No name or contact links here on purpose; those live on the about page.)
   homeInfoParams:
-    Content: "a backend engineer living in the Linux shell, writing Go for humans and machines."
+    Content: "a backend engineer living in the Linux shell."
     imageUrl: "/images/profile.jpg"
     # Folders listed after `ls` in the home terminal
     ls: ["logs", "explorations", "wiki", "til"]
@@ -133,50 +133,61 @@ outputs:
     - RSS
     - JSON
 
-# Header: logs · explorations · more ▾ (til, wiki, maxims, journal, archive, search). About lives in the footer.
+# Header: maxims · search · more ▾ (archive, explorations, journal, logs, memories, tags, til, wiki). About lives in the footer.
 menu:
   main:
-    - identifier: logs
-      name: logs
-      url: /logs/
+    - identifier: maxims
+      name: maxims
+      url: /maxims/
       weight: 1
-    - identifier: explorations
-      name: explorations
-      url: /explorations/
+    - identifier: search
+      name: search
+      url: /search/
       weight: 2
     - identifier: more
       name: more
       weight: 3
-    - identifier: til
-      name: til
-      url: /til/
-      parent: more
-      weight: 1
-    - identifier: wiki
-      name: wiki
-      url: /wiki/
-      parent: more
-      weight: 2
-    - identifier: maxims
-      name: maxims
-      url: /maxims/
-      parent: more
-      weight: 3
-    - identifier: journal
-      name: journal
-      url: /journal/
-      parent: more
-      weight: 4
+    # "more" is kept in a–z order
     - identifier: archive
       name: archive
       url: /archives/
       parent: more
+      weight: 1
+    - identifier: explorations
+      name: explorations
+      url: /explorations/
+      parent: more
+      weight: 2
+    - identifier: journal
+      name: journal
+      url: /journal/
+      parent: more
+      weight: 3
+    - identifier: logs
+      name: logs
+      url: /logs/
+      parent: more
+      weight: 4
+    - identifier: memories
+      name: memories
+      url: /memories/
+      parent: more
       weight: 5
-    - identifier: search
-      name: search
-      url: /search/
+    - identifier: tags
+      name: tags
+      url: /tags/
       parent: more
       weight: 6
+    - identifier: til
+      name: til
+      url: /til/
+      parent: more
+      weight: 7
+    - identifier: wiki
+      name: wiki
+      url: /wiki/
+      parent: more
+      weight: 8
 
 markup:
   highlight:

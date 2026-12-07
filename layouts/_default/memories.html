@@ -1,0 +1,67 @@
+{{- /* Memories: "on this day" across every section and tag.
+       The list of all posts is built when the site is built; the browser picks today's date,
+       so the page changes by itself every day without a rebuild. */ -}}
+{{- define "main" }}
+<header class="page-header">
+  <h1>{{ .Title }}</h1>
+  {{- with .Description }}<div class="post-description">{{ . }}</div>{{ end }}
+</header>
+
+<div class="mem-nav">
+  <button type="button" id="mem-prev" aria-label="Previous day">‹</button>
+  <div class="mem-day"><span id="mem-date"></span><button type="button" id="mem-today" hidden>today</button></div>
+  <button type="button" id="mem-next" aria-label="Next day">›</button>
+</div>
+<div id="mem-list"></div>
+<noscript><p class="mem-empty">Memories needs JavaScript to know today's date.</p></noscript>
+
+{{- $items := slice }}
+{{- range site.RegularPages }}
+  {{- if and (not .Date.IsZero) (ne .Section "") }}
+    {{- $items = $items | append (dict "d" (.Date.Format "01-02") "y" .Date.Year "t" .Title "u" .RelPermalink "s" .Section) }}
+  {{- end }}
+{{- end }}
+<script id="mem-data" type="application/json">{{ $items | jsonify | safeJS }}</script>
+<script>
+(function () {
+  var data = JSON.parse(document.getElementById('mem-data').textContent);
+  var list = document.getElementById('mem-list');
+  var label = document.getElementById('mem-date');
+  var todayBtn = document.getElementById('mem-today');
+  var now = new Date();
+  var day = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  var months = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function esc(s) { var d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+  function render() {
+    var key = pad(day.getMonth() + 1) + '-' + pad(day.getDate());
+    var isToday = day.getMonth() === now.getMonth() && day.getDate() === now.getDate();
+    label.textContent = (isToday ? 'Today, ' : '') + day.getDate() + ' ' + months[day.getMonth()];
+    todayBtn.hidden = isToday;
+    var hits = data.filter(function (p) { return p.d === key; })
+                   .sort(function (a, b) { return b.y - a.y; });
+    if (!hits.length) {
+      list.innerHTML = '<p class="mem-empty">Nothing written on this day, yet.</p>';
+      return;
+    }
+    var html = '', lastYear = null;
+    hits.forEach(function (p) {
+      if (p.y !== lastYear) {
+        var ago = now.getFullYear() - p.y;
+        html += '<h2 class="mem-year">' + p.y + '<span>' +
+          (ago === 0 ? 'this year' : ago === 1 ? '1 year ago' : ago + ' years ago') + '</span></h2>';
+        lastYear = p.y;
+      }
+      html += '<a class="mem-item" href="' + p.u + '"><span class="mem-title">' + esc(p.t) +
+              '</span><span class="mem-section">' + esc(p.s) + '</span></a>';
+    });
+    list.innerHTML = html;
+  }
+  function shift(n) { day.setDate(day.getDate() + n); render(); }
+  document.getElementById('mem-prev').onclick = function () { shift(-1); };
+  document.getElementById('mem-next').onclick = function () { shift(1); };
+  todayBtn.onclick = function () { day = new Date(now.getFullYear(), now.getMonth(), now.getDate()); render(); };
+  render();
+})();
+</script>
+{{- end }}
