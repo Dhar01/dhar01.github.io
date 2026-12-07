@@ -2,10 +2,10 @@
        as the author until they are marked `reviewed: true`; `author:` always wins. */ -}}
 {{- $author := .Params.author | default (cond (and (eq .Params.claude true) (ne .Params.reviewed true)) "Claude" site.Params.author) }}
 {{- with $author }}
-{{- $author_type := (printf "%T" .) }}
-{{- if (or (eq $author_type "[]string") (eq $author_type "[]interface {}")) }}
-{{- (delimit . ", " ) }}
-{{- else }}
-{{- . }}
-{{- end }}
+    {{- $author_type := (printf "%T" .) }}
+    {{- if (or (eq $author_type "[]string") (eq $author_type "[]interface {}")) }}
+        {{- (delimit . ", " ) }}
+    {{- else }}
+        {{- . }}
+    {{- end }}
 {{- end -}}
