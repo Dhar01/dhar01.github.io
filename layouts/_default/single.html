@@ -33,6 +33,7 @@
     {{- $site := cond (in . "goodreads.com") "Goodreads" (cond (in . "imdb.com") "IMDb" "More info") }}
     <div class="post-ref"><a href="{{ . }}" target="_blank" rel="noopener">{{ $site }} ↗</a></div>
     {{- end }}
+    {{- partial "review_cover.html" . }}
   </header>
   {{- $isHidden := (.Param "cover.hiddenInSingle") | default (.Param "cover.hidden") | default false }}
   {{- partial "cover.html" (dict "cxt" . "IsSingle" true "isHidden" $isHidden) }}

@@ -1,0 +1,31 @@
+{{- /* Poster / book cover at the top of a review, with a line linking to its details page.
+       Front matter:
+         tmdb: "movie/198375" or "tv/61663"   -> poster from TMDB (needs HUGO_TMDB_KEY at build time)
+         isbn: "1573222453" + openlibrary: "OL5781992W" -> book cover from Open Library
+       The image is shown straight from those sites (not stored here). If nothing is found,
+       nothing is shown. */ -}}
+{{- $img := "" }}{{ $link := "" }}{{ $label := "" }}
+{{- with .Params.tmdb }}
+  {{- $link = printf "https://www.themoviedb.org/%s" . }}
+  {{- $label = "Poster and details on TMDB" }}
+  {{- with os.Getenv "HUGO_TMDB_KEY" }}
+    {{- $api := printf "https://api.themoviedb.org/3/%s?api_key=%s" $.Params.tmdb . }}
+    {{- with try (resources.GetRemote $api) }}
+      {{- with .Err }}{{ warnf "TMDB lookup failed for %s" $.Params.tmdb }}
+      {{- else with .Value }}
+        {{- with (. | transform.Unmarshal).poster_path }}{{ $img = printf "https://image.tmdb.org/t/p/w500%s" . }}{{ end }}
+      {{- end }}
+    {{- end }}
+  {{- end }}
+{{- end }}
+{{- with .Params.isbn }}
+  {{- $img = printf "https://covers.openlibrary.org/b/isbn/%s-L.jpg?default=false" . }}
+  {{- $link = printf "https://openlibrary.org/works/%s" ($.Params.openlibrary | default "") }}
+  {{- $label = "Cover and details on Open Library" }}
+{{- end }}
+{{- if $img }}
+<figure class="review-cover">
+  <a href="{{ $link }}" target="_blank" rel="noopener"><img src="{{ $img }}" alt="{{ .Title }}" loading="eager" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></a>
+  <figcaption><a href="{{ $link }}" target="_blank" rel="noopener">{{ $label }} ↗</a></figcaption>
+</figure>
+{{- end }}
