@@ -1,5 +1,5 @@
 ---
-title: "চিঠি - ৪৪ : Can I call you mine?"
+title: "চিঠি - ৪৮ : Can I call you mine?"
 date: 2019-12-17T22:58:00+06:00
 tags: ["চন্দ্রা", "চিঠি"]
 showToc: false

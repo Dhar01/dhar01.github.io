@@ -1,5 +1,5 @@
 ---
-title: "চিঠি - ৩৩ : I will lay down my heart!"
+title: "চিঠি - ৩৪ : I will lay down my heart!"
 date: 2019-06-16T00:08:00+06:00
 tags: ["চন্দ্রা", "চিঠি"]
 showToc: false
