@@ -2,25 +2,98 @@ Logs of a Gopher living in the Linux shell...
 
 [Gopher's log](https://dhar01.github.io/)
 
+# About the blog
 
-# About Blog
+- Static site generator: [Hugo](https://gohugo.io/) (extended, 0.152.0)
+- Theme: [hugo-PaperMod](https://github.com/adityatelange/hugo-PaperMod), a git submodule in `themes/PaperMod/`. The theme files are never edited; every change is an override in `layouts/` or `assets/`.
+- Hosting: GitHub Pages, built and deployed by `.github/workflows/hugo.yaml` on every push to `main`.
+- Icons: [Simple Icons](https://simpleicons.org/)
 
-- Static website generator: [Hugo](https://gohugo.io/)
-- Theme of the website: [hugo-PaperMod](https://github.com/adityatelange/hugo-PaperMod)
-- Host: [GitHub](https://github.com/Dhar01/dhar01.github.io)
-- Blog is deployed with GitHub Pages.
-- For icons: [Simple Icons](https://simpleicons.org/)
+# Site structure
 
-# Sections
+The header menu has three dropdowns and two links:
 
-| Section | Folder | On home page | New file |
-|---|---|---|---|
-| Logs (long technical posts) | `content/logs/` | yes | `hugo new logs/my-post.md` (starts as a draft) |
-| Explorations (deep dives outside code) | `content/explorations/` | yes | `hugo new explorations/my-topic.md` (starts as a draft) |
-| TIL (small dated discoveries) | `content/til/` | no | `hugo new til/my-thing.md` |
-| Wiki (living reference pages) | `content/wiki/` | no | `hugo new wiki/my-tool.md` |
-| Maxims | `content/maxims/` | no | `hugo new maxims/my-maxim.md` (optional `source:`) |
-| Journal (personal writing) | `content/journal/` | no, and not in the main RSS feed | `hugo new journal/my-entry.md` (starts as a draft) |
+```
+build ▾      explorations · interns · logs · til · wiki      (technical writing)
+write ▾      poems · reView · stories                         (creative writing)
+maxims
+search
+more ▾       me:   journal · memories
+             find: archive · tags
+```
 
-Fonts are set in `config.yaml` under `params.fonts` (any Google Font).
-AI crawler rules live in `layouts/robots.txt`.
+The home page shows a terminal-style intro, then the latest posts from **logs**, **explorations** and **wiki** (`mainSections` in `config.yaml`).
+
+## Sections
+
+| Section | Folder | What goes here | Home page | Site RSS |
+|---|---|---|---|---|
+| Logs | `content/logs/` | Long technical posts | yes | yes |
+| Explorations | `content/explorations/` | Deep dives outside day-to-day code | yes | yes |
+| Wiki | `content/wiki/` | Living reference pages for tools (systemctl, journalctl…) | yes | yes |
+| TIL | `content/til/` | Small dated discoveries | no | yes |
+| Interns | `content/interns/` | Short concept definitions, linked from any post with `[[word]]` | no | no |
+| Maxims | `content/maxims/` | One-line principles (optional `source:`) | no | yes |
+| ReView | `content/review/` | Books, movies, series, anime and music | no | yes |
+| Stories | `content/stories/` | Fiction | no | yes |
+| Poems | `content/poems/` | Poems | no | yes |
+| Journal | `content/journal/` | Writing about me and my own life only | no | no (has its own `/journal/index.xml`) |
+| Extra | `content/extra/` | Things close to me but not about me (anime essays, football…) | no | no |
+
+Single pages: `content/about.md`, `content/archive.md`, `content/search.md`, `content/memories.md` ("on this day" from past years).
+
+Sections listed in `hiddenSections` (journal, interns, extra) are left out of the site-wide RSS feed. `archiveSections` decides what shows on the archive page.
+
+# Writing
+
+Every section has an archetype in `archetypes/`, so `hugo new` fills in the front matter:
+
+```sh
+hugo new logs/my-post.md            # starts as a draft
+hugo new explorations/my-topic.md   # starts as a draft
+hugo new wiki/my-tool.md
+hugo new til/my-thing.md
+hugo new interns/my-concept.md      # title starts with a small letter
+hugo new maxims/my-maxim.md
+hugo new review/my-review.md        # starts as a draft
+hugo new stories/my-story.md        # starts as a draft
+hugo new poems/my-poem.md
+hugo new journal/my-entry.md        # starts as a draft
+hugo new extra/my-thing.md          # starts as a draft
+```
+
+Set `draft: false` when a post is ready.
+
+## Things you can use inside posts
+
+- **Concept links:** `[[reliability]]` or `[[reliability|shown text]]` links to the page in `content/interns/`, with its `description` as a tooltip. Unknown words stay plain text, and code blocks are left alone. Interns never point to outside sites; put outside links in the post itself as normal Markdown links.
+- **YouTube:** `{{< yt "VIDEO_ID" >}}` shows a thumbnail that plays the video inside the post (youtube-nocookie, nothing loads until it is clicked).
+- **Quotes:** a Markdown blockquote (`> …`) in review, journal, stories, poems or extra is shown as a centered box. In the technical sections it keeps the normal style.
+- **Links between posts:** `{{< relref "file-name.md" >}}`.
+- **Reviews:** add `ref: "https://www.imdb.com/title/…"` or a Goodreads URL to the front matter to show an IMDb / Goodreads button under the title.
+
+## Tags
+
+Tags are plain lowercase English where possible (`music`, `movies`, `books`, `anime`, `tour`, `convo`…) and Bengali where the name is Bengali (`চিঠি`, `চন্দ্রা`…). Check `/tags/` before inventing a new one.
+
+# Running it locally
+
+```sh
+git clone --recurse-submodules https://github.com/Dhar01/dhar01.github.io.git
+cd dhar01.github.io
+hugo server -D        # http://localhost:1313, -D also shows drafts
+```
+
+If the theme folder is empty after cloning: `git submodule update --init`.
+
+# Where things live
+
+| What | Where |
+|---|---|
+| Menus, sections, fonts, home intro | `config.yaml` |
+| Fonts per role (English, headings, Bengali, code) | `config.yaml` → `params.fonts` (any Google Font) |
+| Custom CSS | `assets/css/extended/custom.css` |
+| Template overrides | `layouts/` (header, home intro, lists, single page, archive, memories, interns, RSS, search index) |
+| Shortcodes | `layouts/shortcodes/` |
+| AI crawler rules | `layouts/robots.txt` |
+| Favicons and images | `static/` |
