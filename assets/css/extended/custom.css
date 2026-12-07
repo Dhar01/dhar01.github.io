@@ -1,0 +1,36 @@
+/* Home intro with profile photo */
+.home-info-row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.home-info-photo {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+@media (max-width: 500px) {
+    .home-info-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* One-liners list */
+.one-liner .entry-content {
+    font-size: 18px;
+    line-height: 1.6;
+    -webkit-line-clamp: unset;
+    display: block;
+}
+.one-liner .entry-content p {
+    margin: 0;
+}
+.one-liner .entry-footer a {
+    color: var(--secondary);
+}
+.one-liner-empty {
+    color: var(--secondary);
+}
