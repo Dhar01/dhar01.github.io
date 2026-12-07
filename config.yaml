@@ -32,10 +32,10 @@ params:
   disableThemeToggle: true
 
   # Home page: "build" first (digs, logs and wiki, newest first).
-  # Stories, poems and reViews live under "write"; margins and rewind under "/etc".
+  # Musings, poems, reViews and stories live under "write"; margins and rewind under "/etc".
   mainSections: ["digs", "logs", "wiki"]
   # The archive lists these.
-  archiveSections: ["digs", "logs", "wiki", "review", "stories", "poems", "extra", "margins"]
+  archiveSections: ["digs", "logs", "wiki", "musings", "review", "stories", "poems", "extra", "margins"]
   # Never in the home page feed or the site-wide RSS feed. "extra" is also not in the menu:
   # music, anime, football… reachable through the index, the timeline, grep and rewind.
   hiddenSections: ["margins", "extra"]
@@ -173,9 +173,10 @@ menu:
     - {identifier: wiki, name: wiki, url: /wiki/, parent: build, weight: 3}
 
     # write: creative writing
-    - {identifier: poems, name: poems, url: /poems/, parent: write, weight: 1}
-    - {identifier: review, name: reView, url: /review/, parent: write, weight: 2}
-    - {identifier: stories, name: stories, url: /stories/, parent: write, weight: 3}
+    - {identifier: musings, name: musings, url: /musings/, parent: write, weight: 1}
+    - {identifier: poems, name: poems, url: /poems/, parent: write, weight: 2}
+    - {identifier: review, name: reView, url: /review/, parent: write, weight: 3}
+    - {identifier: stories, name: stories, url: /stories/, parent: write, weight: 4}
 
     # /etc: me, then tools to find things
     - {identifier: margins, name: margins, url: /margins/, parent: etc, weight: 1, params: {heading: me}}

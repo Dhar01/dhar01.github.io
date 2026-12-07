@@ -258,7 +258,7 @@ code, pre, kbd, samp, .highlight, .chroma {
 .post-content .yt-link { display: inline-block; margin-top: 6px; font-size: 13px; color: var(--secondary); box-shadow: none; }
 
 /* ---------- Quotes in the writing sections: a centered box ---------- */
-:is(.sec-review, .sec-margins, .sec-stories, .sec-poems, .sec-extra) .post-content blockquote {
+:is(.sec-review, .sec-musings, .sec-margins, .sec-stories, .sec-poems, .sec-extra) .post-content blockquote {
     max-width: 34em;
     margin: 28px auto;
     padding: 14px 22px;
@@ -269,7 +269,7 @@ code, pre, kbd, samp, .highlight, .chroma {
     background: var(--code-bg);
     color: var(--primary);
 }
-:is(.sec-review, .sec-margins, .sec-stories, .sec-poems, .sec-extra) .post-content blockquote p { margin: 6px 0; }
+:is(.sec-review, .sec-musings, .sec-margins, .sec-stories, .sec-poems, .sec-extra) .post-content blockquote p { margin: 6px 0; }
 
 /* ---------- Review: link to IMDb / Goodreads under the title ---------- */
 .post-ref { margin-top: 8px; font-size: 14px; }
@@ -301,7 +301,7 @@ code, pre, kbd, samp, .highlight, .chroma {
 .post-content .post-img figcaption { margin-top: 6px; font-size: 13px; color: var(--secondary); }
 
 /* Speaker / source inside a quote card: last line starting with "—", bottom right */
-:is(.sec-review, .sec-margins, .sec-stories, .sec-poems, .sec-extra) .post-content blockquote p.quote-by {
+:is(.sec-review, .sec-musings, .sec-margins, .sec-stories, .sec-poems, .sec-extra) .post-content blockquote p.quote-by {
     text-align: right; margin-top: 10px; font-size: 14px; color: var(--secondary);
 }
 .review-cover figcaption, .review-cover .review-credit { color: var(--secondary); }

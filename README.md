@@ -15,7 +15,7 @@ The header menu has three dropdowns and two links:
 
 ```
 build ▾      digs · logs · wiki                (technical writing)
-write ▾      poems · reView · stories          (creative writing)
+write ▾      musings · poems · reView · stories   (creative writing)
 maxims
 grep
 /etc ▾       me:   margins · rewind
@@ -32,6 +32,7 @@ The home page shows a terminal-style intro, then the latest posts from **digs**,
 | Logs | `content/logs/` | Today I learned: small dated notes, one idea or one new word each. Any post can link a log with `[[word]]` | yes | yes |
 | Wiki | `content/wiki/` | Living reference pages for tools (systemctl, journalctl…) | yes | yes |
 | Maxims | `content/maxims/` | One-line principles (optional `source:`) | no | yes |
+| Musings | `content/musings/` | Short pieces: thoughts, puja times, writing that isn't addressed to anyone. Tag: `musings` | no | yes |
 | ReView | `content/review/` | Books, movies, series, anime and music | no | yes |
 | Stories | `content/stories/` | Fiction | no | yes |
 | Poems | `content/poems/` | Poems | no | yes |
@@ -53,6 +54,7 @@ hugo new digs/my-topic.md           # starts as a draft
 hugo new logs/my-thing.md
 hugo new wiki/my-tool.md
 hugo new maxims/my-maxim.md
+hugo new musings/my-piece.md        # starts as a draft
 hugo new review/my-review.md        # starts as a draft
 hugo new stories/my-story.md        # starts as a draft
 hugo new poems/my-poem.md
@@ -66,7 +68,7 @@ Set `draft: false` when a post is ready.
 
 - **Concept links:** `[[reliability]]` or `[[reliability|shown text]]` links to the log with that title (or with that word in its `terms:`), with its `description` as a tooltip. The log lists every post that links to it under "Mentioned in". Unknown words stay plain text, and code blocks are left alone.
 - **YouTube:** `{{< yt "VIDEO_ID" >}}` shows a thumbnail that plays the video inside the post (youtube-nocookie, nothing loads until it is clicked).
-- **Quotes:** start each line with `>`. In review, margins, stories, poems and extra the quote becomes a card in the middle of the post, text on the left. To name who said it, make the last line start with an em dash `—`; it goes to the bottom right inside the card:
+- **Quotes:** start each line with `>`. In musings, review, margins, stories, poems and extra the quote becomes a card in the middle of the post, text on the left. To name who said it, make the last line start with an em dash `—`; it goes to the bottom right inside the card:
 
   ```text
   > I want to know what 'I love you' means.
