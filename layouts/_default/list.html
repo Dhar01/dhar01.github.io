@@ -45,6 +45,13 @@
 {{- $pages = where site.RegularPages "Type" "in" site.Params.mainSections }}
 {{- $pages = where $pages "Params.hiddenInHomeList" "!=" "true"  }}
 {{- end }}
+{{- /* Selected journal posts (see partials/promoted_pages.html) also appear on the home page and in Logs. */ -}}
+{{- if or .IsHome (and (eq .Kind "section") (eq .Section "logs")) }}
+{{- $promoted := partial "promoted_pages.html" . }}
+{{- if $promoted }}
+{{- $pages = sort ($pages | append $promoted) "Date" "desc" }}
+{{- end }}
+{{- end }}
 
 {{- $paginator := .Paginate $pages }}
 

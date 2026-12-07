@@ -1,0 +1,12 @@
+{{- /* Journal posts that also show up in Logs (and on the home page).
+       Rules, in order:
+       1. a post's own front matter wins:  showInLogs: true / false
+       2. otherwise: it has one of the tags in params.promoteToLogs.tags */ -}}
+{{- $tags := site.Params.promoteToLogs.tags | default slice }}
+{{- $out := slice }}
+{{- range where site.RegularPages "Section" "journal" }}
+  {{- $show := gt (len (intersect $tags (.Params.tags | default slice))) 0 }}
+  {{- if isset .Params "showinlogs" }}{{ $show = .Params.showinlogs }}{{ end }}
+  {{- if $show }}{{ $out = $out | append . }}{{ end }}
+{{- end }}
+{{- return $out }}
