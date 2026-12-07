@@ -27,9 +27,9 @@ params:
 
   # Sections that show up on the home page (newest first, each with a small label).
   # TIL, wiki, maxims and the journal live only in their own sections (see the "more" menu).
-  mainSections: ["logs", "explorations", "review", "stories", "poems"]
+  mainSections: ["logs", "explorations", "review", "stories", "poems", "music"]
   # The archive lists these.
-  archiveSections: ["logs", "explorations", "review", "stories", "poems", "til", "journal"]
+  archiveSections: ["logs", "explorations", "review", "stories", "poems", "music", "til", "journal"]
   # Never in the home page feed or the site-wide RSS feed.
   hiddenSections: ["journal", "interns"]
 
@@ -130,7 +130,7 @@ outputs:
     - RSS
     - JSON
 
-# Header: maxims · search · more ▾ (archive, explorations, interns, journal, logs, memories, poems, reView, stories, tags, til, wiki). About lives in the footer.
+# Header: maxims · search · more ▾ (archive, explorations, interns, journal, logs, memories, music, poems, reView, stories, tags, til, wiki). About lives in the footer.
 menu:
   main:
     - identifier: maxims
@@ -175,36 +175,41 @@ menu:
       url: /memories/
       parent: more
       weight: 6
+    - identifier: music
+      name: music
+      url: /music/
+      parent: more
+      weight: 7
     - identifier: poems
       name: poems
       url: /poems/
       parent: more
-      weight: 7
+      weight: 8
     - identifier: review
       name: reView
       url: /review/
       parent: more
-      weight: 8
+      weight: 9
     - identifier: stories
       name: stories
       url: /stories/
       parent: more
-      weight: 9
+      weight: 10
     - identifier: tags
       name: tags
       url: /tags/
       parent: more
-      weight: 10
+      weight: 11
     - identifier: til
       name: til
       url: /til/
       parent: more
-      weight: 11
+      weight: 12
     - identifier: wiki
       name: wiki
       url: /wiki/
       parent: more
-      weight: 12
+      weight: 13
 
 markup:
   highlight:
