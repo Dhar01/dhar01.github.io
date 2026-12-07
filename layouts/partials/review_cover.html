@@ -2,7 +2,8 @@
        Front matter:
          poster: "poster.jpg"   -> static/images/<section>/<post-file-name>/poster.jpg
                                    (served from params.imagesBaseURL, like the {{< img >}} shortcode)
-         isbn: "..." + openlibrary: "OL...W"  -> book cover from Open Library
+         poster_source: "https://www.themoviedb.org/..."  -> credited under the picture
+         isbn: "..." + openlibrary: "OL...W"  -> book cover from Open Library (credited too)
        The line under the picture links to `ref:` (IMDb / Goodreads) when there is one. */ -}}
 {{- $img := "" }}{{ $link := "" }}{{ $label := "" }}
 {{- with .Params.ref }}
@@ -26,8 +27,21 @@
   {{- if $link }}<a href="{{ $link }}" target="_blank" rel="noopener">{{ end -}}
   <img src="{{ $img }}" alt="{{ .Title }}" width="600" height="900" loading="eager" onerror="this.closest('figure').remove()">
   {{- if $link }}</a>{{ end }}
-  {{- with $link }}
-  <figcaption><a href="{{ . }}" target="_blank" rel="noopener">{{ $label }} ↗</a></figcaption>
+  {{- /* Credit the picture's source on the page itself. */ -}}
+  {{- $credit := "" }}
+  {{- with .Params.poster_source }}
+    {{- $credit = printf `Poster: <a href="%s" target="_blank" rel="noopener">TMDB ↗</a>` . }}
+  {{- else }}
+    {{- if and (not .Params.poster) .Params.isbn }}
+      {{- $credit = printf `Cover: <a href="https://openlibrary.org/works/%s" target="_blank" rel="noopener">Open Library ↗</a>` (.Params.openlibrary | default "") }}
+    {{- end }}
+  {{- end }}
+  {{- if or $link $credit }}
+  <figcaption>
+    {{- with $link }}<a href="{{ . }}" target="_blank" rel="noopener">{{ $label }} ↗</a>{{ end }}
+    {{- if and $link $credit }} · {{ end }}
+    {{- with $credit }}<span class="review-credit">{{ . | safeHTML }}</span>{{ end -}}
+  </figcaption>
   {{- end }}
 </figure>
 {{- end }}

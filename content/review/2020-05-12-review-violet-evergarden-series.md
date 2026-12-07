@@ -5,6 +5,7 @@ tags: ["ReView", "series", "anime"]
 showToc: false
 ref: "https://www.imdb.com/title/tt7078180/"
 poster: "poster.jpg"
+poster_source: "https://www.themoviedb.org/tv/75214"
 ---
 
 > ### I want to know what 'I love you' means.

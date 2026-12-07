@@ -5,6 +5,7 @@ tags: ["ReView", "movies", "anime"]
 showToc: false
 ref: "https://www.imdb.com/title/tt8076344/"
 poster: "poster.jpg"
+poster_source: "https://www.themoviedb.org/movie/508422"
 ---
 
 আনিমে কেন ভালো লাগে?

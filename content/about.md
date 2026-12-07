@@ -41,7 +41,3 @@ A big part of my backend foundation comes from [Boot.dev](https://www.boot.dev/)
 - [GitHub](https://github.com/Dhar01)
 - [LinkedIn](https://www.linkedin.com/in/dhar01/)
 - [Telegram](https://t.me/Dhar01)
-
-### Credits
-
-Movie and series posters come from [TMDB](https://www.themoviedb.org/), book covers from [Open Library](https://openlibrary.org/). They belong to their studios and publishers and are shown with the reviews for reference.

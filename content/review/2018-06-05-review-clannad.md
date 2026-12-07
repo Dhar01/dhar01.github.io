@@ -5,6 +5,7 @@ tags: ["ReView", "series", "anime"]
 showToc: false
 ref: "https://www.imdb.com/title/tt1298820/"
 poster: "poster.jpg"
+poster_source: "https://www.themoviedb.org/tv/24835"
 ---
 
 পরপর এখানে দেয়া দুটি স্ক্রিনশট (একটি নিচে) নেয়া হয়েছে [IMDB](https://www.imdb.com/title/tt1298820/reviews?ref_=tt_urv) -এর *Clannad : After Story* এর রিভিউ থেকে। ৩২ জন ইউজার এর রিভিউ দিয়েছেন এবং এর প্রায় প্রতিটা মানুষেরই রেটিং ৯ বা ১০! এমনকি আমিও স্ক্রিনশট নিয়ে লিখতে বসলাম কিছু এই এনিম সিরিজ নিয়ে। ঠিক কি আছে এতে?

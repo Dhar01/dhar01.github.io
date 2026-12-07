@@ -5,6 +5,7 @@ tags: ["ReView", "series", "anime"]
 showToc: false
 ref: "https://www.imdb.com/title/tt2703720/"
 poster: "poster.jpg"
+poster_source: "https://www.themoviedb.org/tv/65676"
 ---
 
 এত বড় নাম পড়তে পড়তে কাহিল; যদিও পরে ছোট করে আরেকটা নাম জানতে পারলাম, [oregairu](https://myanimelist.net/anime/14813/Yahari_Ore_no_Seishun_Love_Comedy_wa_Machigatteiru). এমনিতে অত বড় জাপানিজ নামের অর্থ হচ্ছে *My Youth Romantic Comedy Is Wrong, As I Expected*. নাম শুনে যদিও রোমান্টিক জনরার টিপিক্যাল আরেকটা আনিমে হতে পারে বলে মনে হচ্ছে, হচ্ছিল; ওরেগাইরু তার এক্সপেক্টেশন ছাড়িয়ে গিয়েছে।

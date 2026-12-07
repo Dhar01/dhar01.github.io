@@ -5,6 +5,7 @@ tags: ["ReView", "movies", "anime"]
 showToc: false
 ref: "https://www.imdb.com/title/tt2591814/"
 poster: "poster.jpg"
+poster_source: "https://www.themoviedb.org/movie/198375"
 ---
 
 এই ব্লগের নামটি খেয়াল করেছেন?

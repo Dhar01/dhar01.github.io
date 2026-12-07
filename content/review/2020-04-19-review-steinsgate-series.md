@@ -5,6 +5,7 @@ tags: ["ReView", "series", "anime"]
 showToc: false
 ref: "https://www.imdb.com/title/tt1910272/"
 poster: "poster.jpg"
+poster_source: "https://www.themoviedb.org/tv/42509"
 ---
 
 TuTuru!

@@ -5,6 +5,7 @@ tags: ["ReView", "series", "anime"]
 showToc: false
 ref: "https://www.imdb.com/title/tt5839732/"
 poster: "poster.jpg"
+poster_source: "https://www.themoviedb.org/tv/66958"
 ---
 
 রাত জেগে একটা আনিমে দেখে শেষ করলাম। আনিমের নাম [Orange](https://myanimelist.net/anime/32729/Orange) - এক সিজনের ১৩ পর্ব আর সাথে একটা মুভি। মুভিটা না দেখলেও চলে, এক্সট্রা দশ বারো মিনিটের জন্য একদম শেষে টেনে এনে দেখা যাইতে পারে।
