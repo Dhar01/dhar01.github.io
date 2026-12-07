@@ -86,6 +86,8 @@
         {{- $page_url := $currentPage.Permalink | absLangURL }}
         <ul id="menu" class="menu">
             {{- range site.Menus.main }}
+            {{- /* The landing page stays quiet: /etc (margins, rewind, timeline, index) shows on every other page. */}}
+            {{- if and $currentPage.IsHome (eq .Identifier "etc") }}{{ continue }}{{ end }}
             {{- if .HasChildren }}
             {{- $active := false }}
             {{- range .Children }}{{ if strings.HasPrefix $page_url (.URL | absLangURL) }}{{ $active = true }}{{ end }}{{ end }}
