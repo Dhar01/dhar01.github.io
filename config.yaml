@@ -100,7 +100,7 @@ params:
   profileMode:
     enabled: true
     title: "Gopher's log"
-    subtitle: "a gopher living in the Linux shell."
+    subtitle: "..a gopher living in the Linux shell.."
     imageUrl: "/images/profile.jpg"
     imageWidth: 140
     imageHeight: 140
