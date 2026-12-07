@@ -4,7 +4,7 @@ date: 2025-11-16T01:10:03+06:00
 showToc: true
 TocOpen: false
 draft: false
-tags: ["architecture", "system design"]
+tags: ["architecture", "system-design"]
 aliases: ["/logs/hybrid-architecture/"]
 ---
 

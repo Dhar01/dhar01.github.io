@@ -1,7 +1,7 @@
 ---
 title: "বিষাদ রঙে আঁকা.."
 date: 2017-06-24T10:30:00+06:00
-tags: ["শঙ্খ - নীর"]
+tags: ["শঙ্খ-নীর"]
 showToc: false
 aliases: ["/journal/2017-06-24-normal-0-false-false-false-en-us-x-none/"]
 ---

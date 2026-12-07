@@ -2,7 +2,7 @@
 
 title: "Setting up Codeblocks with Freeglut on Linux"
 date: 2021-02-06T01:34:53+06:00
-tags: ["how to"]
+tags: ["how-to"]
 draft: false
 
 aliases: ["/logs/codeblocks-with-freeglut-linux/"]

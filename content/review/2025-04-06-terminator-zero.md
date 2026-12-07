@@ -1,7 +1,7 @@
 ---
 title: "Terminator Zero"
 date: 2025-04-06T12:00:00+06:00
-tags: ["ReView", "series", "anime"]
+tags: ["review", "series", "anime"]
 showToc: false
 ref: "https://www.imdb.com/title/tt14153236/"
 poster: "poster.jpg"

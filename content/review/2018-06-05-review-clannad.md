@@ -1,7 +1,7 @@
 ---
 title: "Clannad"
 date: 2018-06-05T01:44:00+06:00
-tags: ["ReView", "series", "anime"]
+tags: ["review", "series", "anime"]
 showToc: false
 ref: "https://www.imdb.com/title/tt1298820/"
 poster: "poster.jpg"

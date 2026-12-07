@@ -1,7 +1,7 @@
 ---
 title: "হাইবারনেশন - উপমা অধিকারী"
 date: 2026-07-04T12:00:00+06:00
-tags: ["ReView", "books"]
+tags: ["review", "books"]
 showToc: false
 poster: "poster.jpg"
 ---

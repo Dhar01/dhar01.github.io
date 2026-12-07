@@ -118,7 +118,7 @@ Don't use plain `![](...)` Markdown images for post photos: the shortcode is wha
 
 ## Tags
 
-Tags are plain lowercase English where possible (`music`, `movies`, `books`, `anime`, `tour`, `convo`…) and Bengali where the name is Bengali (`চিঠি`, `চন্দ্রা`…). Check `/tags/` before inventing a new one.
+Tags are plain lowercase English where possible (`music`, `movies`, `books`, `anime`, `tour`, `convo`…) and Bengali where the name is Bengali (`চিঠি`, `চন্দ্রা`…). Two words are joined with a hyphen and no spaces (`happy-birthday`, `শঙ্খ-নীর`); English is always lowercase. Check `/index/` before inventing a new one.
 
 # Running it locally
 

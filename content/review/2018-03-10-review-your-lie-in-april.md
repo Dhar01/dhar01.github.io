@@ -1,7 +1,7 @@
 ---
 title: "Your lie in april"
 date: 2018-03-10T11:30:00+06:00
-tags: ["ReView", "series", "anime"]
+tags: ["review", "series", "anime"]
 showToc: false
 ref: "https://www.imdb.com/title/tt3895150/"
 poster: "poster.jpg"

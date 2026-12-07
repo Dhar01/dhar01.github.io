@@ -1,7 +1,7 @@
 ---
 title: "I want to eat your pancreas."
 date: 2020-05-08T12:25:00+06:00
-tags: ["ReView", "movies", "anime"]
+tags: ["review", "movies", "anime"]
 showToc: false
 ref: "https://www.imdb.com/title/tt7236034/"
 poster: "poster.jpg"

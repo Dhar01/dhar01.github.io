@@ -1,7 +1,7 @@
 ---
 title: "Weathering with you!"
 date: 2020-04-29T16:17:00+06:00
-tags: ["ReView", "movies", "anime"]
+tags: ["review", "movies", "anime"]
 showToc: false
 ref: "https://www.imdb.com/title/tt9426210/"
 poster: "poster.jpg"

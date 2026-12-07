@@ -1,7 +1,7 @@
 ---
 title: "নীল পাহাড় - ওবায়েদ হক"
 date: 2026-06-02T12:00:00+06:00
-tags: ["ReView", "books"]
+tags: ["review", "books"]
 showToc: false
 ref: "https://www.goodreads.com/book/show/29086710"
 poster: "poster.jpg"

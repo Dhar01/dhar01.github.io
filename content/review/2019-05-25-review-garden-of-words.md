@@ -1,7 +1,7 @@
 ---
 title: "Garden of Words!"
 date: 2019-05-25T20:09:00+06:00
-tags: ["ReView", "movies", "anime"]
+tags: ["review", "movies", "anime"]
 showToc: false
 ref: "https://www.imdb.com/title/tt2591814/"
 poster: "poster.jpg"

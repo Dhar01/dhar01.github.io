@@ -1,7 +1,7 @@
 ---
 title: "Steins;Gate"
 date: 2020-04-19T22:46:00+06:00
-tags: ["ReView", "series", "anime"]
+tags: ["review", "series", "anime"]
 showToc: false
 ref: "https://www.imdb.com/title/tt1910272/"
 poster: "poster.jpg"

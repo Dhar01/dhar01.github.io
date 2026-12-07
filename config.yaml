@@ -2,6 +2,7 @@ baseURL: https://dhar01.github.io/
 languageCode: en-us
 title: Gopher's log
 pluralizelisttitles: false
+capitalizeListTitles: false # tags show as written (lowercase)
 theme: PaperMod
 
 enableRobotsTXT: true

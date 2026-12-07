@@ -1,7 +1,7 @@
 ---
 title: "The Kite Runner"
 date: 2024-09-10T15:55:00+06:00
-tags: ["ReView", "books"]
+tags: ["review", "books"]
 showToc: false
 ref: "https://www.goodreads.com/book/show/77203"
 poster: "poster.jpg"

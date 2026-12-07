@@ -1,7 +1,7 @@
 ---
 title: "Demon Slayer"
 date: 2020-04-14T22:56:00+06:00
-tags: ["ReView", "series", "anime"]
+tags: ["review", "series", "anime"]
 showToc: false
 ref: "https://www.imdb.com/title/tt9335498/"
 poster: "poster.jpg"

@@ -1,7 +1,7 @@
 ---
 title: "Setting Up SolrCloud for Production"
 date: 2022-07-28
-tags: ["how to"]
+tags: ["how-to"]
 draft: false
 aliases: ["/logs/set-up-solrcloud-for-production/"]
 ---

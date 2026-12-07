@@ -1,7 +1,7 @@
 ---
 title: "Making custom badges using shields.io"
 date: 2022-03-18
-tags: ["how to"]
+tags: ["how-to"]
 draft: false
 aliases: ["/logs/custom-badges-github-profile/"]
 ---

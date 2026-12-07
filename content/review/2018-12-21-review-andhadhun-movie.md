@@ -1,7 +1,7 @@
 ---
 title: "Andhadhun"
 date: 2018-12-21T05:30:00+06:00
-tags: ["ReView", "movies"]
+tags: ["review", "movies"]
 showToc: false
 ref: "https://www.imdb.com/title/tt8108198/"
 poster: "poster.jpg"

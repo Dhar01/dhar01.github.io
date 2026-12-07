@@ -1,7 +1,7 @@
 ---
 title: "Yahari Ore no Seishun Love Comedy wa Machigatteiru"
 date: 2020-05-06T17:49:00+06:00
-tags: ["ReView", "series", "anime"]
+tags: ["review", "series", "anime"]
 showToc: false
 ref: "https://www.imdb.com/title/tt2703720/"
 poster: "poster.jpg"

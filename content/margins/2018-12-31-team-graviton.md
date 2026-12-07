@@ -1,7 +1,7 @@
 ---
 title: "Team GRAVITON..."
 date: 2018-12-31T04:09:00+06:00
-tags: ["Friends"]
+tags: ["friends"]
 showToc: false
 aliases: ["/journal/2018-12-31-team-graviton/"]
 ---

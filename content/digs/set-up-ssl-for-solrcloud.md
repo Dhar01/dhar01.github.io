@@ -1,7 +1,7 @@
 ---
 title: "Set up SSL for SolrCloud"
 date: 2023-03-13
-tags: ["how to"]
+tags: ["how-to"]
 draft: false
 aliases: ["/logs/set-up-ssl-for-solrcloud/"]
 ---

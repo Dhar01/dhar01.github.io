@@ -1,7 +1,7 @@
 ---
 title: "Orange & আমার কিছু ভাবনা।"
 date: 2019-11-10T12:31:00+06:00
-tags: ["ReView", "series", "anime"]
+tags: ["review", "series", "anime"]
 showToc: false
 ref: "https://www.imdb.com/title/tt5839732/"
 poster: "poster.jpg"
