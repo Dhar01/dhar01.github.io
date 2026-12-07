@@ -16,13 +16,16 @@ minify:
 params:
   env: production # to enable google analytics, opengraph, twitter-cards and schema.
   title: Gopher's Log
-  description: "logs of a Gopher"
-  keywords: [Blog, Portfolio]
-  author: The typist
+  description: "Loknath Dhar, a backend engineer writing about Go, Linux and backend systems: daily TILs, one-liners and longer posts."
+  keywords: [Loknath Dhar, Go, Golang, Backend, Linux, TIL, Blog, Portfolio]
+  author: Loknath Dhar
   images: ["/images/cover.png"]
   DateFormat: "January 2, 2006"
   defaultTheme: light # dark, light
   disableThemeToggle: true
+
+  # Sections that show up on the home page, in the archive and in prev/next links.
+  mainSections: ["posts", "til", "lines"]
 
   ShowReadingTime: false
   ShowShareButtons: false
@@ -34,7 +37,8 @@ params:
   UseHugoToc: true
   disableSpecial1stPost: true
   disableScrollToTop: false
-  comments: true
+  # Turn on once a comment system (e.g. Giscus) is set up in layouts/partials/comments.html
+  comments: false
   hidemeta: false
   hideSummary: false
   showtoc: true
@@ -48,28 +52,20 @@ params:
     favicon16x16: "/images/favicon-16x16.png"
     favicon32x32: "/images/favicon-32x32.png"
     apple_touch_icon: "/images/apple-touch-icon.png"
-    safari_pinned_tab: "<link / abs url>"
 
   label:
     text: "#typist"
-    icon: /apple-touch-icon.png
+    icon: /images/apple-touch-icon.png
     iconHeight: 23
     iconWidth: 23
 
-  # profile-mode
-  profileMode:
-    enabled: true
-    title: Gopher's Log
-    subtitle: "..logs of a Gopher living in the Linux shell.."
+  # Home page: short intro + latest posts (replaces profile mode)
+  homeInfoParams:
+    Title: "Hi, I'm Loknath 👋"
+    Content: >
+      A backend engineer living in the Linux shell, writing Go for humans and machines.
+      Here I log what I learn: daily **TILs**, short **one-liners**, and longer posts.
     imageUrl: "/images/profile.jpg"
-    imageWidth: 120
-    imageHeight: 120
-    imageTitle: loknath
-    buttons:
-      - name: Posts
-        url: posts
-      - name: Tags
-        url: tags
 
   socialIcons:
     - name: LinkedIn
@@ -81,15 +77,7 @@ params:
     - name: email
       url: "mailto:loknathdhar66@gmail.com"
     - name: RSS
-      url: "index.html"
-
-  analytics:
-    google:
-      SiteVerificationTag: "XYZabc"
-    bing:
-      SiteVerificationTag: "XYZabc"
-    yandex:
-      SiteVerificationTag: "XYZabc"
+      url: "/index.xml"
 
   cover:
     hidden: true # hide everywhere but not in structured data
@@ -108,28 +96,47 @@ params:
     limit: 10 # refer: https://www.fusejs.io/api/methods.html#search
     keys: ["title", "permalink", "summary", "content"]
 
+# Search page needs the JSON index
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
 menu:
-
   main:
-
+    - identifier: posts
+      name: posts
+      url: /posts/
+      weight: 1
+    - identifier: til
+      name: til
+      url: /til/
+      weight: 2
+    - identifier: lines
+      name: lines
+      url: /lines/
+      weight: 3
     - identifier: tags
       name: tags
       url: /tags/
-      weight: 1
-
+      weight: 4
+    - identifier: archive
+      name: archive
+      url: /archives/
+      weight: 5
+    - identifier: search
+      name: search
+      url: /search/
+      weight: 6
     - identifier: about
       name: about
       url: /about/
-      weight: 2
-
-# pygmentsUseClasses: true
+      weight: 7
 
 markup:
   highlight:
     noClasses: false
-    # anchorLineNos: true
-    # codeFences: true
-    # guessSyntax: true
     lineNos: true
     tabWidth: 4
     style: monokai

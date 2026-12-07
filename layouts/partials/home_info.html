@@ -1,0 +1,21 @@
+{{- /* Override of PaperMod's home_info.html: adds the profile photo next to the intro. */ -}}
+{{- with site.Params.homeInfoParams }}
+<article class="first-entry home-info">
+    <div class="home-info-row">
+        {{- with .imageUrl }}
+        <img class="home-info-photo" src="{{ . | absURL }}" alt="Loknath Dhar" width="96" height="96">
+        {{- end }}
+        <div>
+            <header class="entry-header">
+                <h1>{{ .Title | markdownify }}</h1>
+            </header>
+            <div class="entry-content">
+                {{ .Content | markdownify }}
+            </div>
+        </div>
+    </div>
+    <footer class="entry-footer">
+        {{ partial "social_icons.html" (dict "align" site.Params.homeInfoParams.AlignSocialIconsTo) }}
+    </footer>
+</article>
+{{- end -}}
