@@ -3,6 +3,7 @@ title: "git: undo, rescue and look back"
 date: 2025-07-21T11:30:03+06:00
 lastmod: 2025-07-21T11:30:03+06:00
 claude: true
+reviewed: true
 questions:
   starter:
     - "What is the difference between the working folder, the staging area and a commit?"

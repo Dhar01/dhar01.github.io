@@ -3,6 +3,7 @@ title: "mongosh: looking inside MongoDB from the terminal"
 date: 2025-12-11T11:30:03+06:00
 lastmod: 2025-12-11T11:30:03+06:00
 claude: true
+reviewed: true
 questions:
   starter:
     - "What is a document, and how is a collection of documents different from a table of rows?"

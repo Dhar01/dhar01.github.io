@@ -3,6 +3,7 @@ title: "curl and jq: talking to APIs from the terminal"
 date: 2025-10-27T11:30:03+06:00
 lastmod: 2025-10-27T11:30:03+06:00
 claude: true
+reviewed: true
 questions:
   starter:
     - "What are the parts of an HTTP request and an HTTP response?"

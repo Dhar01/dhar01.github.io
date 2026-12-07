@@ -3,6 +3,7 @@ title: "ImageMagick: resizing photos from the terminal"
 date: 2026-04-22T11:30:03+06:00
 lastmod: 2026-04-22T11:30:03+06:00
 claude: true
+reviewed: true
 questions:
   starter:
     - "What is a pixel, and what do an image's width and height actually measure?"

@@ -3,6 +3,7 @@ title: "Go CI: the checks every Go project should run"
 date: 2026-12-01T11:30:03+06:00
 lastmod: 2026-12-01T11:30:03+06:00
 claude: true
+reviewed: true
 questions:
   starter:
     - "What is continuous integration, and what problem does it solve for a team?"

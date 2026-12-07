@@ -3,6 +3,7 @@ title: "cron: running things on a schedule"
 date: 2026-08-09T11:30:03+06:00
 lastmod: 2026-08-09T11:30:03+06:00
 claude: true
+reviewed: true
 questions:
   starter:
     - "What is a daemon, and why does scheduling need one running all the time?"

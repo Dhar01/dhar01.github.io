@@ -3,6 +3,7 @@ title: "ss and lsof: what is using that port (or file)?"
 date: 2026-01-15T11:30:03+06:00
 lastmod: 2026-01-15T11:30:03+06:00
 claude: true
+reviewed: true
 questions:
   starter:
     - "What is a port, and why can only one process listen on the same address and port at a time?"

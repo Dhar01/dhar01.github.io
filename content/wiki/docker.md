@@ -3,6 +3,7 @@ title: "docker: looking inside containers"
 date: 2025-06-14T11:30:03+06:00
 lastmod: 2025-06-14T11:30:03+06:00
 claude: true
+reviewed: true
 questions:
   starter:
     - "What is the difference between an image and a container?"

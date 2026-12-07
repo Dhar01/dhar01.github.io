@@ -3,6 +3,7 @@ title: "psql: looking inside Postgres from the terminal"
 date: 2025-09-03T11:30:03+06:00
 lastmod: 2025-09-03T11:30:03+06:00
 claude: true
+reviewed: true
 questions:
   starter:
     - "What is the difference between a database, a schema and a table in Postgres?"
