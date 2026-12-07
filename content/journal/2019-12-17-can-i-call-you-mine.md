@@ -9,11 +9,11 @@ showToc: false
 
 হাতটা ঠান্ডা হয়ে আছে যখন কিবোর্ডে হাতটা রাখলাম। পরীক্ষা চলছে কিন্তু ঠিক এমূহুর্তে ঠিক পড়তে ইচ্ছে করছে না। আমার টেবিলের সামনে জানালাটা দিয়ে মৃদু ঠান্ডা বাতাস আসছে, অনেকটা ছিটকে ছিটকে; পাতলা শার্টের ভেতর হালকা আভাস পেলে মৃদু কেঁপেও উঠছি। লাগছে মৃদু উষ্ণতাও, একটা গান শুনছি, কান থেকে বুকের ভেতর উষ্ণতা ছড়িয়ে দিচ্ছৈ। মৃদু কেঁপে উঠার সাথে উষ্ণতা, ঘরের হালকা আলো - ব্যাখ্যা করা সম্ভব না চন্দ্রা। গানের নাম জুলাই ফ্লেইম।
 
-July flame\
-Sweet summer peach\
-High up in the branch\
-Just out of my reach\
-Can I call you mine?
+> July flame\
+> Sweet summer peach\
+> High up in the branch\
+> Just out of my reach\
+> Can I call you mine?
 
 গানটা আমায় কেমন একটা শান্ত ঘোরের ভেতর বসিয়ে রেখেছে। আমার মনে হলো, ঠিক এই সময়ে তোমার সাথে আমার একটু কথা বলা উচিত। হাহাহা, তুমি, এখন, কোথাও নাই তবুও কথা তো বলি চিঠিতেই, নাকি। আর তাছাড়া এই ঘোরটা ভাঙতে ইচ্ছে করছে না। একটুও না। মনে হলো, তোমাকে লিখতে বসে যাওয়াই ভালো। বসে গেলাম, তাই গানের প্রশ্নটা করা, can I call you mine?
 
@@ -41,18 +41,18 @@ Can I call you mine?
 
 আর চন্দ্রা, যখন তুমি এই চিঠিটা পড়বে, সেই সময়টার জন্য, উত্তর দাও: Can I call you mine?
 
-July flame\
-I'm seeing fireworks\
-They're so beautiful\
-Tell me why it hurts
-
-July flame\
-Ashes of a secret heart\
-Falling in my lemonade\
-Unslakable thirsting in the backyard
-
-Can I call you mine?\
-Can I call you mine?
+> July flame\
+> I'm seeing fireworks\
+> They're so beautiful\
+> Tell me why it hurts
+>
+> July flame\
+> Ashes of a secret heart\
+> Falling in my lemonade\
+> Unslakable thirsting in the backyard
+>
+> Can I call you mine?\
+> Can I call you mine?
 
 হাহাহাহা, হাহাহাহা, হাহাহাহহা, হাহাহাহা, কেন যেন হাসি পাচ্ছে খুব!
 

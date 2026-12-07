@@ -3,6 +3,7 @@ title: "The Kite Runner"
 date: 2024-09-10T15:55:00+06:00
 tags: ["ReView", "books"]
 showToc: false
+ref: "https://www.goodreads.com/book/show/77203"
 ---
 
 আফগানিস্তানকে মূল পটভূমি হিসেবে রেখে, শিয়া এবং সুন্নি নামক দুটো ভিন্ন বিশ্বাসকে এক মানবিক আদর্শের সাথে দাঁড় করিয়ে এগিয়ে চলা গল্প শুরু দুই আফগান বালককে দিয়ে। খবরের কাগজে জমে থাকা মৃত্যুর বিভীষিকা দিয়ে মনে মনে যদি ছবি আঁকা হয়েও থাকে - রুক্ষ, যুদ্ধবিধ্বস্ত একটা দেশের কথা, খালেদ হোসাইনি তার লেখনীতে শিহরণ বইয়ে দিয়ে গেছে আফগানিস্তানের অন্য এক ছবি আঁকতে আঁকতে, যেখানে সন্ধ্যের বাজারের উপর দিয়ে কেটে আসা ঘুড়ি গোত্তা খেতে খেতে এগিয়ে যায় আর বিজয়ের স্মারক হিসেবে সংগ্রহে রাখতে ছুটে চলে একঝাঁক কিশোর, ভীড় ও বাজারকে সযতনে অক্ষত রেখে। প্রভু কিংবা ভৃত্যর টানাপোড়ন ছাপিয়ে প্রকাশ হয় বন্ধুত্ব, মুখ ফুটে বের হয়ে আসে- **for you, a thousand times over.**
@@ -17,6 +18,6 @@ showToc: false
 
 বইয়ের সবচেয়ে প্রিয় লাইনগুলো দিয়ে শেষ করি-
 
-**“There is no act more wretched than stealing. When you kill a man, you steal a life. You steal his wife's right to a husband, and rob his children of a father. When you tell a lie, you steal someone's right to the truth, you steal the right to fairness.
-
-Do you see, Amir?”**
+> **“There is no act more wretched than stealing. When you kill a man, you steal a life. You steal his wife's right to a husband, and rob his children of a father. When you tell a lie, you steal someone's right to the truth, you steal the right to fairness.
+>
+> Do you see, Amir?”**

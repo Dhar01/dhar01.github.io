@@ -1,0 +1,26 @@
+{{- /* YouTube preview: shows the video thumbnail with a play button; the video only loads
+       (from youtube-nocookie.com) when the reader taps it. Usage: {{< yt "VIDEO_ID" >}} */ -}}
+{{- $id := .Get 0 }}
+<div class="yt" data-id="{{ $id }}">
+  <button type="button" class="yt-play" aria-label="Play video"
+          style="background-image:url('https://i.ytimg.com/vi/{{ $id }}/hqdefault.jpg')">
+    <span class="yt-icon" aria-hidden="true"></span>
+  </button>
+  <a class="yt-link" href="https://www.youtube.com/watch?v={{ $id }}" target="_blank" rel="noopener">Open on YouTube ↗</a>
+</div>
+{{- if not (.Page.Scratch.Get "yt-script") }}
+{{- .Page.Scratch.Set "yt-script" true }}
+<script>
+document.addEventListener('click', function (e) {
+  var btn = e.target.closest && e.target.closest('.yt-play');
+  if (!btn) return;
+  var box = btn.parentElement, id = box.getAttribute('data-id');
+  var f = document.createElement('iframe');
+  f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1';
+  f.title = 'YouTube video';
+  f.allow = 'autoplay; encrypted-media; picture-in-picture';
+  f.allowFullscreen = true;
+  btn.replaceWith(f);
+});
+</script>
+{{- end }}

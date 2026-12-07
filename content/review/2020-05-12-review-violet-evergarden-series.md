@@ -1,8 +1,9 @@
 ---
-title: "ReView: Violet Evergarden"
+title: "Violet Evergarden"
 date: 2020-05-12T13:25:00+06:00
 tags: ["ReView", "series", "anime"]
 showToc: false
+ref: "https://www.imdb.com/title/tt7078180/"
 ---
 
 > ### I want to know what 'I love you' means.

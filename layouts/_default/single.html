@@ -1,7 +1,7 @@
 {{- /* Override of PaperMod's single.html: [[concept]] links (partials/wikilinks.html). */ -}}
 {{- define "main" }}
 
-<article class="post-single">
+<article class="post-single sec-{{ .Section }}">
   <header class="post-header">
     {{ partial "breadcrumbs.html" . }}
     <h1 class="post-title entry-hint-parent">
@@ -27,6 +27,11 @@
       {{- partial "edit_post.html" . -}}
       {{- partial "post_canonical.html" . -}}
     </div>
+    {{- end }}
+    {{- /* Reviews: link to the work on IMDb / Goodreads (front matter `ref:`). */ -}}
+    {{- with .Params.ref }}
+    {{- $site := cond (in . "goodreads.com") "Goodreads" (cond (in . "imdb.com") "IMDb" "More info") }}
+    <div class="post-ref"><a href="{{ . }}" target="_blank" rel="noopener">{{ $site }} ↗</a></div>
     {{- end }}
   </header>
   {{- $isHidden := (.Param "cover.hiddenInSingle") | default (.Param "cover.hidden") | default false }}

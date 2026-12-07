@@ -1,8 +1,9 @@
 ---
-title: "ReView: Weathering with you!"
+title: "Weathering with you!"
 date: 2020-04-29T16:17:00+06:00
 tags: ["ReView", "movies", "anime"]
 showToc: false
+ref: "https://www.imdb.com/title/tt9426210/"
 ---
 
 আনিমের এই জগতে আমার পা রাখাই মাকাতো শিনকাই -এর হাত ধরে এবং অবশ্যই সেই আনিমের নাম ছিলোঃ [Your name](https://myanimelist.net/anime/32281/Kimi_no_Na_wa). এরপর আর পেছন ফিরে তাকানো হয় নি, একের পর এক আনিমে দেখছি, মাকাতো শিনকাই -এর কাজগুলোকে আনিমে ইউনিভার্সের অভিজাত এলাকার সদস্য বলে দাবি করতে করতে তার মুভিগুলো দেখেছি। এবং তিনি আবারো ফিরে এলেন তার মুভি [weathering with you](https://myanimelist.net/anime/38826/Tenki_no_Ko) দিয়ে; এই রিভিউটি মাকাতো শিনকাই, মুভির ভালো এবং খারাপ এবং আমার কিছু ব্যক্তিগত ভাবনা মিলিয়েই।

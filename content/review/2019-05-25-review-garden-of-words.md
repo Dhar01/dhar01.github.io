@@ -1,8 +1,9 @@
 ---
-title: "ReView : Garden of Words!"
+title: "Garden of Words!"
 date: 2019-05-25T20:09:00+06:00
 tags: ["ReView", "movies", "anime"]
 showToc: false
+ref: "https://www.imdb.com/title/tt2591814/"
 ---
 
 এই ব্লগের নামটি খেয়াল করেছেন?
@@ -26,7 +27,7 @@ Clouded skies,
 
 Perhaps rain comes,
 
-If so, will you stay with me?
+> If so, will you stay with me?
 
 এ এক খেয়ালী প্রশ্ন যেন। এক জাপানিজ প্রাচীন কবিতা।\
 চাই এর খেয়ালী সঠিক উত্তর।\
@@ -49,26 +50,26 @@ If so, will you stay with me?
 
 বৃষ্টি আর বৃষ্টি।
 
-“A faint clap of thunder\
-Clouded skies,\
-Perhaps rain comes,\
-If so, will you stay... with me?”
+> “A faint clap of thunder\
+> Clouded skies,\
+> Perhaps rain comes,\
+> If so, will you stay... with me?”
 
-To me, she represents nothing less than the very secrets of the world.
-
-She represents every secrets the world holds...
-
-It's just happened..\
-It wasn't like walking anymore\
-It's more like falling.
-
-\- I'm sorry. Are talking about your jobs?
+> To me, she represents nothing less than the very secrets of the world.
+>
+> She represents every secrets the world holds...
+>
+> It's just happened..\
+> It wasn't like walking anymore\
+> It's more like falling.
+>
+> \- I'm sorry. Are talking about your jobs?
 
 \- Lot of things.
 
 *The distance between them... a whole different world*
 
-In the evenings, before I went to sleep, and in the mornings, in the moment I woke up, I realized I was praying for rain..
+> In the evenings, before I went to sleep, and in the mornings, in the moment I woke up, I realized I was praying for rain..
 
 Where is the answer?
 
@@ -76,9 +77,9 @@ Where is the answer?
 
 Answer:
 
-**“A faint clap of thunder\
-Even if rain comes not\
-I will stay here,\
-Together with you”**
+> **“A faint clap of thunder\
+> Even if rain comes not\
+> I will stay here,\
+> Together with you”**
 
 *Together with you...*

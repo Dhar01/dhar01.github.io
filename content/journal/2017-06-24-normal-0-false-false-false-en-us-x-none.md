@@ -7,11 +7,11 @@ showToc: false
 
 হুমায়ূন সাহেব এক বইতে বলেছিলেন, “মহৎ কোনো সুর আমাদের বিষণ্ণ করে দেয় খুব।” - আমি যখনই ভীষণ সুন্দর কোনো গান, বিশেষ করে কথা ছাড়া কেবল সুর শুনি, ধীরে ধীরে আমার বিষণ্ণ লাগে; আমার গভীরে তখন টের পাই কথার। এত কথা জমা রাখি ইদানিং - টের পাওয়া যায়। তবু বন্ধুর কথা পড়ে আবারও স্রোত আসে - কিছু তোমাকে বলার,
 
-“একদিন আমি থাকবো না। প্রিয় মানুষ থাকবে না।
-
-প্রিয় কথা, প্রিয় ব্যাথা, প্রিয় চোখ, সুখের মুহূর্ত থাকবে না।
-
-তার সাথে আমার এই মিল্কিওয়ে গ্যালাক্সীর কমলা আকৃতির পৃথিবীটাতে আর কখনো দেখা নাও হতে পারে। আমি যে ধর্মে বিশ্বাসী, তাতে আর কখনো এই মাটির ধরাতে জন্ম নেয়া হবে না। এই প্রথম, শেষ এবং একমাত্র জন্ম ও মৃত্যু। একদিন, একরাত্রিতে, বেহিসাবী হয়ে যদি হাজার রাত্রি বেচে থাকার অনুভূতি নিয়ে মরতে পারি। ক্ষতি কি!”
+> “একদিন আমি থাকবো না। প্রিয় মানুষ থাকবে না।
+>
+> প্রিয় কথা, প্রিয় ব্যাথা, প্রিয় চোখ, সুখের মুহূর্ত থাকবে না।
+>
+> তার সাথে আমার এই মিল্কিওয়ে গ্যালাক্সীর কমলা আকৃতির পৃথিবীটাতে আর কখনো দেখা নাও হতে পারে। আমি যে ধর্মে বিশ্বাসী, তাতে আর কখনো এই মাটির ধরাতে জন্ম নেয়া হবে না। এই প্রথম, শেষ এবং একমাত্র জন্ম ও মৃত্যু। একদিন, একরাত্রিতে, বেহিসাবী হয়ে যদি হাজার রাত্রি বেচে থাকার অনুভূতি নিয়ে মরতে পারি। ক্ষতি কি!”
 
 **শঙ্খবতী,**
 
@@ -27,7 +27,7 @@ showToc: false
 
 তোমার জন্য আমি শব্দ জমিয়েছি টিভি শো গবলিন থেকে, তুমি দেখো, এখানে, এরকম করে - খাপছাড়া ভঙ্গিতে,
 
-“Your smile reflected the light of the sun when it is the brightest. Every moment I spent with you… shined. Because the weather was good, because the weather was bad and because the weather was good enough. I loved every moment of it. I loved everything about you. All the time I've spent with you were all blindingly bright. One day after many years when the weather is good enough, I will be able to tell you that you were my first love. Entitled with our dearest names, I'm just happy by seeing your face. I'm just happy by seeing your face...”
+> “Your smile reflected the light of the sun when it is the brightest. Every moment I spent with you… shined. Because the weather was good, because the weather was bad and because the weather was good enough. I loved every moment of it. I loved everything about you. All the time I've spent with you were all blindingly bright. One day after many years when the weather is good enough, I will be able to tell you that you were my first love. Entitled with our dearest names, I'm just happy by seeing your face. I'm just happy by seeing your face...”
 
 — নীর।\
 রাত ৯টা ৪৫...\

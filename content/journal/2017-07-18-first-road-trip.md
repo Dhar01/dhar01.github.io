@@ -1,7 +1,7 @@
 ---
 title: "First road trip!"
 date: 2017-07-18T00:59:00+06:00
-tags: ["Tour (ভ্রমণ)"]
+tags: ["tour"]
 showToc: false
 ---
 

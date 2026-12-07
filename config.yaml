@@ -27,9 +27,9 @@ params:
 
   # Home page: "build" first (logs and explorations, newest first).
   # Stories, poems and reViews live under "write"; journal and memories under "more".
-  mainSections: ["logs", "explorations"]
+  mainSections: ["logs", "explorations", "wiki"]
   # The archive lists these.
-  archiveSections: ["logs", "explorations", "review", "stories", "poems", "extra", "til", "journal"]
+  archiveSections: ["logs", "explorations", "wiki", "review", "stories", "poems", "extra", "til", "journal"]
   # Never in the home page feed or the site-wide RSS feed. "extra" is also not in the menu:
   # music, anime, football… reachable through tags, the archive, search and memories.
   hiddenSections: ["journal", "interns", "extra"]
