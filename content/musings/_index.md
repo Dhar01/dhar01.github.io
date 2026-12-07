@@ -1,4 +1,4 @@
 ---
 title: "Musings"
-description: "thoughts, musings, times, waves."
+description: "thoughts and waves."
 ---
