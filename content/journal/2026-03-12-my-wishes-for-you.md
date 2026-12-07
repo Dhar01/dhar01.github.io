@@ -1,7 +1,7 @@
 ---
 title: "My wishes for you."
 date: 2026-03-12T22:30:00+06:00
-tags: ["মিষ্টি চড়ুই"]
+tags: ["পার্বতী"]
 showToc: false
 ---
 
