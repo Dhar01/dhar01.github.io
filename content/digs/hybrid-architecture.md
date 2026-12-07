@@ -17,7 +17,7 @@ From the problem, I began to form a hypothesis:
 Serving a web server from a consumer computer for testing purposes is okay. But having 100 visitors visiting the website will have different outcomes. The problems he may run into:
 - Consumer laptops aren't meant to be used 24/7. Laptops will have sleep/hibernate issues, sudden shutdowns, etc.
 - Thermal throttling = server load + background processes.
-- Network [[reliability]] issues. A lot will depend on the ISP. As he is operating the whole process from his home, he will face network issues a lot.
+- Network reliability issues. A lot will depend on the ISP. As he is operating the whole process from his home, he will face network issues a lot.
 - Storage reliability issues. Server-grade NVMes are totally different from consumer-grade SSDs. There are differences in write endurance and redundant backups. A laptop SSD will die faster in heavy writes.
 - Security weaknesses, managing all of the firewall rules, and OS updates. Also, physical theft!
 - A lot of heating issues.

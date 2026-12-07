@@ -31,7 +31,7 @@ $ cd $solr_home    # will take to /opt/solr
 
 ## Zookeeper
 
-To bring the SolrCloud into production, we need an external zookeeper (*not the embedded one*) server to manage our configuration and coordination centrally. We're going to work with 3 servers. We will install zookeeper and [[Apache Solr]] on all servers with the same configuration.
+To bring the SolrCloud into production, we need an external zookeeper (*not the embedded one*) server to manage our configuration and coordination centrally. We're going to work with 3 servers. We will install zookeeper and Apache Solr on all servers with the same configuration.
 
 First, let's configure our [Apache Zookeeper](https://zookeeper.apache.org/). Install the desired Java version according to the official documentation. At the time of writing, the latest Zookeeper and Solr both need Java 11.
 
