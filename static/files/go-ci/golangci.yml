@@ -1,0 +1,12 @@
+version: "2"
+linters:
+  default: standard
+  enable:
+    - errorlint   # errors compared with == instead of errors.Is
+    - bodyclose   # HTTP response bodies left open
+    - gosec       # common security mistakes
+    - revive      # style and naming
+formatters:
+  enable:
+    - gofumpt     # stricter gofmt
+    - goimports   # import grouping
