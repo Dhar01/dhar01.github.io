@@ -1,0 +1,36 @@
+{{- /* Replaces each [[...]] in a piece of HTML text (see wikilinks.html). */ -}}
+{{- $s := string . }}
+{{- $concepts := where site.RegularPages "Section" "interns" }}
+{{- range (findRE `\[\[[^\[\]\n<>]+?\]\]` $s | uniq) }}
+  {{- $inner := strings.TrimSuffix "]]" (strings.TrimPrefix "[[" .) }}
+  {{- $target := $inner }}
+  {{- $label := $inner }}
+  {{- if in $inner "|" }}
+    {{- $bits := split $inner "|" }}
+    {{- $target = index $bits 0 | strings.TrimSpace }}
+    {{- $label = index $bits 1 | strings.TrimSpace }}
+  {{- end }}
+  {{- $want := lower (htmlUnescape $target) }}
+  {{- $match := false }}
+  {{- range $concepts }}
+    {{- if not $match }}
+      {{- $names := slice (lower .Title) (path.Base .File.ContentBaseName) }}
+      {{- range (.Params.terms | default slice) }}{{ $names = $names | append (lower .) }}{{ end }}
+      {{- if in $names $want }}{{ $match = . }}{{ end }}
+    {{- end }}
+  {{- end }}
+  {{- $link := "" }}
+  {{- with $match }}
+    {{- $tip := .Description | default (.Summary | plainify | htmlUnescape) | truncate 180 }}
+    {{- if .Params.link }}
+      {{- $link = printf `<a class="concept concept-ext" href="%s" title="%s" target="_blank" rel="noopener">%s</a>` .Params.link $tip $label }}
+    {{- else }}
+      {{- $link = printf `<a class="concept" href="%s" title="%s">%s</a>` .RelPermalink $tip $label }}
+    {{- end }}
+  {{- else }}
+    {{- warnf "Unknown concept [[%s]]: add content/interns/%s.md" $target (urlize $target) }}
+    {{- $link = printf `<span class="concept-missing">%s</span>` $label }}
+  {{- end }}
+  {{- $s = replace $s . $link }}
+{{- end }}
+{{- return $s }}

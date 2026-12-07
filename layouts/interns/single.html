@@ -1,0 +1,37 @@
+{{- /* An interns page (one word or concept): definition, optional external link, and every page that links here. */ -}}
+{{- define "main" }}
+<article class="post-single">
+  <header class="post-header">
+    {{ partial "breadcrumbs.html" . }}
+    <h1 class="post-title">{{ .Title }}</h1>
+    {{- with .Description }}<div class="post-description">{{ . }}</div>{{ end }}
+  </header>
+  <div class="post-content">
+    {{ partial "wikilinks.html" .Content | safeHTML }}
+    {{- with .Params.link }}<p><a href="{{ . }}" target="_blank" rel="noopener">Official site ↗</a></p>{{ end }}
+    {{- with .Params.sources }}
+    <h3>Read more</h3>
+    <ul>{{ range . }}<li>{{ . | markdownify }}</li>{{ end }}</ul>
+    {{- end }}
+  </div>
+  {{- $names := slice (lower .Title) .File.ContentBaseName }}
+  {{- range (.Params.terms | default slice) }}{{ $names = $names | append (lower .) }}{{ end }}
+  {{- $back := slice }}
+  {{- range site.RegularPages }}
+    {{- if ne .Section "interns" }}
+      {{- $raw := lower .RawContent }}
+      {{- $hit := false }}
+      {{- range $names }}
+        {{- if or (in $raw (printf "[[%s]]" .)) (in $raw (printf "[[%s|" .)) }}{{ $hit = true }}{{ end }}
+      {{- end }}
+      {{- if $hit }}{{ $back = $back | append . }}{{ end }}
+    {{- end }}
+  {{- end }}
+  {{- with $back }}
+  <footer class="post-footer concept-backlinks">
+    <h3>Mentioned in</h3>
+    <ul>{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <span>{{ .Section }}</span></li>{{ end }}</ul>
+  </footer>
+  {{- end }}
+</article>
+{{- end }}

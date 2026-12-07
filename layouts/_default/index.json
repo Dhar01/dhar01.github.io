@@ -2,8 +2,9 @@
 {{- $.Scratch.Add "index" slice -}}
 {{- range site.RegularPages -}}
     {{- if and (not .Params.searchHidden) (ne .Layout `archives`) (ne .Layout `search`) }}
-    {{- $content := cond (eq .Section "journal") "" .Plain }}
-    {{- $.Scratch.Add "index" (dict "title" .Title "content" $content "permalink" .Permalink "summary" .Summary) -}}
+    {{- $content := cond (eq .Section "journal") "" .Plain | replaceRE `\[\[(?:[^\]|]*\|)?([^\]]+)\]\]` "$1" }}
+    {{- $summary := .Summary | plainify | replaceRE `\[\[(?:[^\]|]*\|)?([^\]]+)\]\]` "$1" }}
+    {{- $.Scratch.Add "index" (dict "title" .Title "content" $content "permalink" .Permalink "summary" $summary) -}}
     {{- end }}
 {{- end -}}
 {{- $.Scratch.Get "index" | jsonify -}}

@@ -31,7 +31,7 @@ params:
   # The archive lists these.
   archiveSections: ["logs", "explorations", "review", "stories", "poems", "til", "journal"]
   # Never in the home page feed or the site-wide RSS feed.
-  hiddenSections: ["journal"]
+  hiddenSections: ["journal", "interns"]
 
   ShowReadingTime: false
   ShowShareButtons: false
@@ -130,7 +130,7 @@ outputs:
     - RSS
     - JSON
 
-# Header: maxims · search · more ▾ (archive, explorations, journal, logs, memories, poems, reView, stories, tags, til, wiki). About lives in the footer.
+# Header: maxims · search · more ▾ (archive, explorations, interns, journal, logs, memories, poems, reView, stories, tags, til, wiki). About lives in the footer.
 menu:
   main:
     - identifier: maxims
@@ -155,51 +155,56 @@ menu:
       url: /explorations/
       parent: more
       weight: 2
+    - identifier: interns
+      name: interns
+      url: /interns/
+      parent: more
+      weight: 3
     - identifier: journal
       name: journal
       url: /journal/
       parent: more
-      weight: 3
+      weight: 4
     - identifier: logs
       name: logs
       url: /logs/
       parent: more
-      weight: 4
+      weight: 5
     - identifier: memories
       name: memories
       url: /memories/
       parent: more
-      weight: 5
+      weight: 6
     - identifier: poems
       name: poems
       url: /poems/
       parent: more
-      weight: 6
+      weight: 7
     - identifier: review
       name: reView
       url: /review/
       parent: more
-      weight: 7
+      weight: 8
     - identifier: stories
       name: stories
       url: /stories/
       parent: more
-      weight: 8
+      weight: 9
     - identifier: tags
       name: tags
       url: /tags/
       parent: more
-      weight: 9
+      weight: 10
     - identifier: til
       name: til
       url: /til/
       parent: more
-      weight: 10
+      weight: 11
     - identifier: wiki
       name: wiki
       url: /wiki/
       parent: more
-      weight: 11
+      weight: 12
 
 markup:
   highlight:
