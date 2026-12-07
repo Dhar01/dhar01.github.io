@@ -278,3 +278,6 @@ code, pre, kbd, samp, .highlight, .chroma {
     color: var(--secondary); text-decoration: none; box-shadow: none;
 }
 .post-ref a:hover { color: var(--primary); border-color: #E7A75B; }
+
+/* ---------- "prepared and produced by" line on posts written by Claude ---------- */
+.made-by { margin: 28px 0 0; text-align: right; font-size: 13px; font-style: italic; color: var(--secondary); }

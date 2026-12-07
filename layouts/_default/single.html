@@ -48,6 +48,10 @@
     {{- else }}{{ $content | safeHTML }}{{ end }}
   </div>
   {{- end }}
+  {{- /* Posts written start to end by Claude carry `claude: true` in front matter. */ -}}
+  {{- if .Params.claude }}
+  <p class="made-by">prepared and produced by The Mighty Claude 😉</p>
+  {{- end }}
 
   <footer class="post-footer">
     {{- $tags := .Language.Params.Taxonomies.tag | default "tags" }}
