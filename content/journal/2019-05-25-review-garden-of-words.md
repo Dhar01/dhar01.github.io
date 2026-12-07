@@ -1,7 +1,7 @@
 ---
 title: "ReView : Garden of Words!"
 date: 2019-05-25T20:09:00+06:00
-tags: ["ReView", "movies"]
+tags: ["ReView", "movies", "anime"]
 showToc: false
 ---
 

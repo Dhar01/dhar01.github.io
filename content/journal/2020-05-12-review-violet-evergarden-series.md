@@ -1,7 +1,7 @@
 ---
 title: "ReView: Violet Evergarden (Series)"
 date: 2020-05-12T13:25:00+06:00
-tags: ["ReView", "series"]
+tags: ["ReView", "series", "anime"]
 showToc: false
 ---
 

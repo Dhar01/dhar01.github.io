@@ -1,7 +1,7 @@
 ---
 title: "ReView: Yahari Ore no Seishun Love Comedy wa Machigatteiru (Series)"
 date: 2020-05-06T17:49:00+06:00
-tags: ["ReView", "series"]
+tags: ["ReView", "series", "anime"]
 showToc: false
 ---
 

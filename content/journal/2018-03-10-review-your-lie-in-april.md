@@ -1,7 +1,7 @@
 ---
 title: "ReView : Your lie in april"
 date: 2018-03-10T11:30:00+06:00
-tags: ["ReView", "series"]
+tags: ["ReView", "series", "anime"]
 showToc: false
 ---
 

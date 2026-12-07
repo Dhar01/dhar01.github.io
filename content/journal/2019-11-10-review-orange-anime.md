@@ -1,7 +1,7 @@
 ---
 title: "ReView : Orange (anime) & আমার কিছু ভাবনা।"
 date: 2019-11-10T12:31:00+06:00
-tags: ["ReView", "series"]
+tags: ["ReView", "series", "anime"]
 showToc: false
 ---
 
