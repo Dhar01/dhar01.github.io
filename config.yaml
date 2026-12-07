@@ -80,6 +80,9 @@ params:
   # Fonts: any family from fonts.google.com. Change "name" to switch;
   # "weights" must be ones the font actually has (check its Google Fonts page).
   # Bengali alternatives: "Hind Siliguri", "Noto Serif Bengali", "Tiro Bangla" (weights "400"), "Anek Bangla".
+  # Served from static/fonts instead of Google (faster, no text redraw between pages).
+  # Changing a name under `fonts` to one not in this list loads it from Google again.
+  selfHostedFonts: ["Inter", "Noto Serif Bengali", "JetBrains Mono"]
   fonts:
     english:
       name: "Inter"

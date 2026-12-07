@@ -1,0 +1,30 @@
+/* Self-hosted fonts (static/fonts/), so pages don't wait on Google Fonts and the text doesn't
+   redraw on every page change. Trimmed to weights 400–700 and the characters this site uses.
+   Licences: static/fonts/licenses/ (SIL Open Font License). */
+@font-face {
+    font-family: "Inter";
+    src: url("/fonts/inter.woff2") format("woff2");
+    font-weight: 400 700;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Noto Serif Bengali";
+    src: url("/fonts/noto-serif-bengali.woff2") format("woff2");
+    font-weight: 400 700;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0964-0965, U+0980-09FF, U+200C-200D, U+20B9, U+25CC;
+}
+@font-face {
+    font-family: "JetBrains Mono";
+    src: url("/fonts/jetbrains-mono.woff2") format("woff2");
+    font-weight: 400 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Cross-fade between pages instead of a blank flash (Chrome, Edge, Safari; others ignore it). */
+@media (prefers-reduced-motion: no-preference) {
+    @view-transition { navigation: auto; }
+}

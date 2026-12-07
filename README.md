@@ -135,7 +135,8 @@ If the theme folder is empty after cloning: `git submodule update --init`.
 | What | Where |
 |---|---|
 | Menus, sections, fonts, home intro | `config.yaml` |
-| Fonts per role (English, headings, Bengali, code) | `config.yaml` → `params.fonts` (any Google Font) |
+| Fonts per role (English, headings, Bengali, code) | `config.yaml` → `params.fonts`. Inter, Noto Serif Bengali and JetBrains Mono are self-hosted in `static/fonts/` (`assets/css/extended/fonts.css`); any other Google Font name loads from Google |
+| Smooth page changes | `fonts.css` (cross-fade between pages) and `layouts/_partials/extend_head.html` (next page prepared on hover) |
 | Custom CSS | `assets/css/extended/custom.css` |
 | Template overrides | `layouts/` (header, home intro, lists, single page, timeline, rewind, 404 redirects, RSS, search index) |
 | Partials (pieces used inside pages) | `layouts/_partials/` |
