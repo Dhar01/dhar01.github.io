@@ -222,3 +222,20 @@ code, pre, kbd, samp, .highlight, .chroma {
 .concept-backlinks h3 { font-size: 16px; margin-bottom: 8px; }
 .concept-backlinks ul { padding-inline-start: 18px; }
 .concept-backlinks li span { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--secondary); margin-inline-start: 6px; }
+
+/* ---------- Several dropdowns (build / write / more) ---------- */
+.menu-more .menu-more-list { left: 0; right: auto; }
+#menu > li.menu-more:last-child .menu-more-list { left: auto; right: 0; }
+#menu .menu-more-list li.menu-heading {
+    padding: 8px 16px 2px;
+    line-height: 1.4;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--secondary);
+}
+#menu .menu-more-list li.menu-heading:not(:first-child) {
+    margin-top: 6px;
+    border-top: 1px solid var(--border);
+    padding-top: 10px;
+}
