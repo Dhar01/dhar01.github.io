@@ -1,5 +1,5 @@
 ---
 title: "Logs"
-description: "Today I learned. Small, dated notes: one idea, or one new word, each."
+description: "Today I learned."
 aliases: ["/til/", "/interns/"]
 ---

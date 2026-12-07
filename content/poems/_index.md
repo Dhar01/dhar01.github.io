@@ -1,4 +1,3 @@
 ---
 title: "Poems"
-description: "কবিতা."
 ---
