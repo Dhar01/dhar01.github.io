@@ -1,0 +1,9 @@
+{{- /* Override of PaperMod's search index: journal entries are searchable by title and summary only, which keeps the index small. */ -}}
+{{- $.Scratch.Add "index" slice -}}
+{{- range site.RegularPages -}}
+    {{- if and (not .Params.searchHidden) (ne .Layout `archives`) (ne .Layout `search`) }}
+    {{- $content := cond (eq .Section "journal") "" .Plain }}
+    {{- $.Scratch.Add "index" (dict "title" .Title "content" $content "permalink" .Permalink "summary" .Summary) -}}
+    {{- end }}
+{{- end -}}
+{{- $.Scratch.Get "index" | jsonify -}}

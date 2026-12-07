@@ -71,6 +71,7 @@ code, pre, kbd, samp, .highlight, .chroma {
     padding: 0;
 }
 .menu-more details > summary::-webkit-details-marker { display: none; }
+.menu-more details > summary::marker { content: ""; }
 .menu-more .caret { font-size: 12px; color: var(--secondary); }
 .menu-more .menu-more-list {
     position: absolute;

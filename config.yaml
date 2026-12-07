@@ -56,7 +56,7 @@ params:
 
   assets:
     disableHLJS: true # to disable highlight.js
-    disableFingerprinting: true
+    disableFingerprinting: false # new CSS filename on every change, so browsers never use a stale copy
     favicon: "/images/favicon.ico"
     favicon16x16: "/images/favicon-16x16.png"
     favicon32x32: "/images/favicon-32x32.png"
