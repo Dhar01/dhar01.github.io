@@ -1,5 +1,5 @@
 ---
-title: "journalctl"
+title: "journalctl: reading systemd logs"
 date: 2023-04-30T11:30:03+06:00
 showToc: true
 TocOpen: false

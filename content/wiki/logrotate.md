@@ -1,5 +1,5 @@
 ---
-title: "logrotate"
+title: "logrotate: rotating log files"
 date: 2023-05-10T11:30:03+06:00
 showToc: true
 TocOpen: false
