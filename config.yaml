@@ -179,6 +179,9 @@ menu:
     - {identifier: tags, name: tags, url: /tags/, parent: more, weight: 4}
 
 markup:
+  goldmark:
+    renderer:
+      unsafe: true # allow inline HTML in posts, e.g. <ins>**underlined bold**</ins>
   highlight:
     noClasses: false
     lineNos: true

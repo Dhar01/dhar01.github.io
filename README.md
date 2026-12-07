@@ -68,7 +68,6 @@ Set `draft: false` when a post is ready.
 
 - **Concept links:** `[[reliability]]` or `[[reliability|shown text]]` links to the page in `content/interns/`, with its `description` as a tooltip. Unknown words stay plain text, and code blocks are left alone. Interns never point to outside sites; put outside links in the post itself as normal Markdown links.
 - **YouTube:** `{{< yt "VIDEO_ID" >}}` shows a thumbnail that plays the video inside the post (youtube-nocookie, nothing loads until it is clicked).
-- **Asides in brackets:** text inside `( )` is always italic (house style): write `*(like this)*`. After a word with no space, put the stars inside instead: `word(*like this*)`, because Markdown needs a space or punctuation outside the stars.
 - **Quotes:** start each line with `>`. In review, journal, stories, poems and extra the quote becomes a card in the middle of the post, text on the left. To name who said it, make the last line start with an em dash `—`; it goes to the bottom right inside the card:
 
   ```text

@@ -13,6 +13,8 @@
 {{- with .Params.poster }}
   {{- $base := strings.TrimSuffix "/" (site.Params.imagesBaseURL | default "/images") }}
   {{- $img = printf "%s/%s/%s/%s" $base $.Section $.File.ContentBaseName . }}
+  {{- $local := printf "static/images/%s/%s/%s" $.Section $.File.ContentBaseName . }}
+  {{- if fileExists $local }}{{ with imageConfig $local }}{{ $.Scratch.Set "cover-size" (printf ` width="%d" height="%d"` .Width .Height) }}{{ end }}{{ end }}
 {{- else }}
   {{- with .Params.isbn }}
     {{- $img = printf "https://covers.openlibrary.org/b/isbn/%s-L.jpg?default=false" . }}
@@ -25,12 +27,14 @@
 {{- if $img }}
 <figure class="review-cover">
   {{- if $link }}<a href="{{ $link }}" target="_blank" rel="noopener">{{ end -}}
-  <img src="{{ $img }}" alt="{{ .Title }}" width="600" height="900" loading="eager" onerror="this.closest('figure').remove()">
+  <img src="{{ $img }}" alt="{{ .Title }}"{{ (.Scratch.Get "cover-size") | default "" | safeHTMLAttr }} loading="eager" onerror="this.closest('figure').remove()">
   {{- if $link }}</a>{{ end }}
   {{- /* Credit the picture's source on the page itself. */ -}}
   {{- $credit := "" }}
   {{- with .Params.poster_source }}
-    {{- $credit = printf `Poster: <a href="%s" target="_blank" rel="noopener">TMDB ↗</a>` . }}
+    {{- $src := cond (in . "goodreads.com") "Goodreads" (cond (in . "themoviedb.org") "TMDB" (cond (in . "imdb.com") "IMDb" (cond (in . "openlibrary.org") "Open Library" "source"))) }}
+    {{- $kind := cond (in ($.Params.tags | default slice) "books") "Cover" "Poster" }}
+    {{- $credit = printf `%s: <a href="%s" target="_blank" rel="noopener">%s ↗</a>` $kind . $src }}
   {{- else }}
     {{- if and (not .Params.poster) .Params.isbn }}
       {{- $credit = printf `Cover: <a href="https://openlibrary.org/works/%s" target="_blank" rel="noopener">Open Library ↗</a>` (.Params.openlibrary | default "") }}
