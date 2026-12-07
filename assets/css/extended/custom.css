@@ -294,3 +294,8 @@ code, pre, kbd, samp, .highlight, .chroma {
 .review-cover figcaption { margin-top: 8px; font-size: 13px; }
 .review-cover figcaption a { color: var(--secondary); box-shadow: none; }
 .review-cover figcaption a:hover { color: var(--primary); }
+
+/* ---------- Images in posts ({{< img >}}) ---------- */
+.post-content .post-img { margin: 24px auto; text-align: center; }
+.post-content .post-img img { margin: 0 auto; border-radius: 8px; }
+.post-content .post-img figcaption { margin-top: 6px; font-size: 13px; color: var(--secondary); }

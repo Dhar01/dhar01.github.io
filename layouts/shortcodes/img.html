@@ -1,0 +1,17 @@
+{{- /* Image in a post:  {{< img "cover.jpg" "alt text" "optional caption" >}}
+       The file lives in static/images/<section>/<post-file-name>/cover.jpg.
+       The address starts with params.imagesBaseURL ("/images" today), so moving
+       every image to Cloudflare R2 later is one change in config.yaml.
+       A full URL ("https://...") or a path starting with "/" is used as it is. */ -}}
+{{- $file := .Get 0 }}
+{{- $alt := .Get 1 | default "" }}
+{{- $caption := .Get 2 | default "" }}
+{{- $base := strings.TrimSuffix "/" (site.Params.imagesBaseURL | default "/images") }}
+{{- $src := printf "%s/%s/%s/%s" $base .Page.Section .Page.File.ContentBaseName $file }}
+{{- if or (hasPrefix $file "http://") (hasPrefix $file "https://") (hasPrefix $file "/") }}{{ $src = $file }}{{ end }}
+<figure class="post-img">
+  <img src="{{ $src }}" alt="{{ $alt }}" loading="lazy">
+  {{- with $caption }}
+  <figcaption>{{ . | markdownify }}</figcaption>
+  {{- end }}
+</figure>

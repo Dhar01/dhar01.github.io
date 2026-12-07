@@ -76,6 +76,37 @@ Set `draft: false` when a post is ready.
 - **Review posters:** `tmdb: "movie/198375"` (or `"tv/61663"`) shows the TMDB poster at the top of a review, with a line under it linking to its TMDB page. It needs the `TMDB_API_KEY` repo secret (a free key from themoviedb.org), used only at build time. For a book, `isbn: "…"` plus `openlibrary: "OL…W"` shows the Open Library cover. Images are shown straight from those sites, nothing is stored here; if none is found, nothing is shown.
 - **Reviews:** add `ref: "https://www.imdb.com/title/…"` or a Goodreads URL to the front matter to show an IMDb / Goodreads button under the title.
 
+## Images in posts
+
+1. Shrink the photo first (a phone photo goes from ~4 MB to ~200 KB):
+
+   ```sh
+   convert photo.jpg -auto-orient -resize '1600x1600>' -quality 82 -strip cover.jpg
+   ```
+
+2. Put it in `static/images/<section>/<post-file-name>/`. For `content/logs/my-post.md`:
+
+   ```text
+   static/images/logs/my-post/cover.jpg
+   ```
+
+3. Use the shortcode in the post (alt text matters for screen readers and search; the caption is optional and can use Markdown):
+
+   ```text
+   {{< img "cover.jpg" "Rack of servers in the office" "My first homelab, 2026" >}}
+   ```
+
+   A full URL (`https://...`) or a path starting with `/` is used as it is.
+
+Don't use plain `![](...)` Markdown images for post photos: the shortcode is what makes the move below a one-line change.
+
+### Moving images to Cloudflare R2 (after buying a domain)
+
+1. Create an R2 bucket and connect it to a subdomain such as `img.yourdomain.com`.
+2. Copy `static/images/` into the bucket, keeping the same folders (`logs/my-post/cover.jpg`). `rclone` or the AWS CLI work with R2.
+3. In `config.yaml`, change `imagesBaseURL: "/images"` to `imagesBaseURL: "https://img.yourdomain.com"`.
+4. Check a few posts, then delete the post photos from `static/images/` (keep site files like `cover.png`).
+
 ## Tags
 
 Tags are plain lowercase English where possible (`music`, `movies`, `books`, `anime`, `tour`, `convo`…) and Bengali where the name is Bengali (`চিঠি`, `চন্দ্রা`…). Check `/tags/` before inventing a new one.

@@ -18,6 +18,9 @@ minify:
   minifyOutput: true
 
 params:
+  # Images in posts ({{< img >}} shortcode). Files live in static/images/<section>/<post>/.
+  # After moving them to Cloudflare R2, change this to e.g. "https://img.yourdomain.com".
+  imagesBaseURL: "/images"
   env: production # to enable google analytics, opengraph, twitter-cards and schema.
   title: Gopher's log
   description: "Loknath Dhar, a backend engineer writing about Go, Linux and backend systems, plus explorations beyond code."
