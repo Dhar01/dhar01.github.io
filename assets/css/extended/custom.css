@@ -204,3 +204,21 @@ code, pre, kbd, samp, .highlight, .chroma {
 .maxim .entry-content ul { margin: 0; padding-inline-start: 20px; }
 .maxim .entry-content li { margin: 6px 0; font-size: 17px; line-height: 1.55; }
 .maxim-single ul li { font-size: 18px; }
+
+/* ---------- Concepts ([[links]]) ---------- */
+.post-content a.concept {
+    box-shadow: none;
+    text-decoration: underline dotted;
+    text-decoration-color: #E7A75B;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+}
+.post-content a.concept-ext::after { content: " ↗"; font-size: 0.8em; color: var(--secondary); }
+.concept-missing { border-bottom: 1px dashed var(--secondary); }
+.concept-list { list-style: none; padding: 0; margin: 0; }
+.concept-list li { padding: 14px 0; border-bottom: 1px solid var(--border); }
+.concept-list a { font-size: 18px; font-weight: 600; }
+.concept-list p { margin: 4px 0 0; color: var(--secondary); font-size: 15px; }
+.concept-backlinks h3 { font-size: 16px; margin-bottom: 8px; }
+.concept-backlinks ul { padding-inline-start: 18px; }
+.concept-backlinks li span { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--secondary); margin-inline-start: 6px; }

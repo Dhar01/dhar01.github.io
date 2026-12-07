@@ -17,7 +17,7 @@
 
 {{- $items := slice }}
 {{- range site.RegularPages }}
-  {{- if and (not .Date.IsZero) (ne .Section "") }}
+  {{- if and (not .Date.IsZero) (ne .Section "") (ne .Section "interns") }}
     {{- $items = $items | append (dict "d" (.Date.Format "01-02") "y" .Date.Year "t" .Title "u" .RelPermalink "s" .Section) }}
   {{- end }}
 {{- end }}

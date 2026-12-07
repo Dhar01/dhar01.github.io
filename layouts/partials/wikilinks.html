@@ -1,0 +1,22 @@
+{{- /* Obsidian-style links: turns [[term]] or [[term|label]] in rendered HTML into a link
+       to the matching page in /interns/ (or to its external `link`). Text inside <code>
+       is left alone, so bash's [[ -f file ]] stays untouched. Unknown terms stay plain
+       text and print a build warning. */ -}}
+{{- $html := string . }}
+{{- $out := "" }}
+{{- $parts := split $html "<code" }}
+{{- range $i, $p := $parts }}
+  {{- if eq $i 0 }}
+    {{- $out = printf "%s%s" $out (partial "wikilinks_text.html" $p) }}
+  {{- else }}
+    {{- $sub := split $p "</code>" }}
+    {{- if gt (len $sub) 1 }}
+      {{- $code := index $sub 0 }}
+      {{- $rest := delimit (after 1 $sub) "</code>" }}
+      {{- $out = printf "%s<code%s</code>%s" $out $code (partial "wikilinks_text.html" $rest) }}
+    {{- else }}
+      {{- $out = printf "%s<code%s" $out $p }}
+    {{- end }}
+  {{- end }}
+{{- end }}
+{{- return $out }}
