@@ -3,6 +3,24 @@ title: "cron: running things on a schedule"
 date: 2026-08-09T11:30:03+06:00
 lastmod: 2026-08-09T11:30:03+06:00
 claude: true
+questions:
+  starter:
+    - "What is a daemon, and why does scheduling need one running all the time?"
+    - "What is the difference between a user's crontab and the system-wide one?"
+    - "Which time zone does a scheduled job run in, and why does it matter?"
+    - "Where does a job's output go if you don't send it anywhere?"
+  intermediate:
+    - "Why does a job behave differently under cron than in your terminal?"
+    - "What does it mean for a job to be idempotent, and why should scheduled jobs be?"
+    - "What happens if a job is still running when its next run is due?"
+    - "What happens to a run that was due while the machine was switched off?"
+    - "What is an exit code, and how do you know a scheduled job failed?"
+  professional:
+    - "How do systemd timers differ from cron in logging, missed runs, dependencies and resource limits?"
+    - "How do daylight-saving-time changes affect scheduled jobs?"
+    - "If the same job is scheduled on several servers, how do you make sure only one of them runs it?"
+    - "How do you notice a job that silently stopped running?"
+    - "When should a scheduled job become a queue and a worker instead?"
 showToc: true
 TocOpen: false
 draft: false

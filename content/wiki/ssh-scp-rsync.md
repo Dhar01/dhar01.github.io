@@ -3,6 +3,22 @@ title: "ssh, scp and rsync: working on other machines"
 date: 2025-03-08T11:30:03+06:00
 lastmod: 2025-03-08T11:30:03+06:00
 claude: true
+questions:
+  starter:
+    - "What problem does SSH solve that older remote-login tools like Telnet did not?"
+    - "What is the difference between a public key and a private key, and which one goes on the server?"
+    - "What is a host key, and why does SSH ask you to trust it on the first connection?"
+    - "What is the difference between copying files and synchronising folders?"
+  intermediate:
+    - "How does public-key login prove who you are without ever sending your private key?"
+    - "What does an SSH tunnel do, and why is it often safer than opening a port to the internet?"
+    - "How does rsync work out which parts of a file have changed?"
+    - "What is an SSH agent, and what risk comes with agent forwarding?"
+  professional:
+    - "How do the two sides of an SSH connection agree on encryption keys, and what attacks does that protect against?"
+    - "What does each common SSH hardening step (no passwords, no root login, allowed users) defend against?"
+    - "What are SSH certificates, and why do larger teams prefer them to copying public keys around?"
+    - "How would you design backups so that a mistake or ransomware on the source machine cannot destroy the copies?"
 showToc: true
 TocOpen: false
 draft: false

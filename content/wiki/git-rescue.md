@@ -3,6 +3,24 @@ title: "git: undo, rescue and look back"
 date: 2025-07-21T11:30:03+06:00
 lastmod: 2025-07-21T11:30:03+06:00
 claude: true
+questions:
+  starter:
+    - "What is the difference between the working folder, the staging area and a commit?"
+    - "Does a commit store changes or a full snapshot of the project?"
+    - "What is a branch, and why is creating one so cheap in git?"
+    - "What is the difference between your local repository and a remote?"
+  intermediate:
+    - "What is HEAD, and what does a detached HEAD mean?"
+    - "What is the difference between merging and rebasing, and what does each do to history?"
+    - "Why is rewriting history fine on your own branch but harmful on a shared one?"
+    - "What is a fast-forward, and when can't git do one?"
+    - "How is a commit's hash calculated, and why does changing an old commit change every hash after it?"
+  professional:
+    - "How does git store data internally as blobs, trees and commits, and what does content-addressable mean?"
+    - "What happens in a three-way merge, and where do conflicts come from?"
+    - "When do unreachable commits really disappear, and what keeps them alive until then?"
+    - "How do branching strategies such as trunk-based development and git flow differ, and what does each cost a team?"
+    - "How can binary search through history find the commit that introduced a bug, and why is that fast even with thousands of commits?"
 showToc: true
 TocOpen: false
 draft: false

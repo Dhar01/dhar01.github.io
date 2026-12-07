@@ -3,6 +3,25 @@ title: "docker: looking inside containers"
 date: 2025-06-14T11:30:03+06:00
 lastmod: 2025-06-14T11:30:03+06:00
 claude: true
+questions:
+  starter:
+    - "What is the difference between an image and a container?"
+    - "Why does a container stop as soon as its main process exits?"
+    - "Containers share the host's kernel. How is that different from a virtual machine, and what does it mean for speed and isolation?"
+    - "What happens to data written inside a container when the container is removed?"
+    - "Why can't the host reach a port inside a container until that port is published?"
+  intermediate:
+    - "How do image layers work, and why does the order of instructions in a Dockerfile change how fast rebuilds are?"
+    - "What is the difference between a volume and a bind mount, and when would you choose each?"
+    - "How do containers on the same user-defined network find each other by name?"
+    - "Why does Docker collect what an app writes to stdout and stderr, and what does that mean for how an app should log?"
+    - "What happens to the processes in a container when it is asked to stop, and why does PID 1 matter there?"
+  professional:
+    - "Which Linux kernel features (namespaces, cgroups) make a container, and what does each one isolate or limit?"
+    - "Why is membership of the docker group as powerful as root, and what do rootless setups give up to avoid that?"
+    - "How do you keep images small and reproducible, and what goes wrong when you depend on the latest tag?"
+    - "How is a container being healthy different from it merely running, and how do orchestrators use that difference?"
+    - "What can go wrong when a database runs in a container, and how do you protect its data?"
 showToc: true
 TocOpen: false
 draft: false

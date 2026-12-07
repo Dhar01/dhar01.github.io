@@ -3,6 +3,25 @@ title: "psql: looking inside Postgres from the terminal"
 date: 2025-09-03T11:30:03+06:00
 lastmod: 2025-09-03T11:30:03+06:00
 claude: true
+questions:
+  starter:
+    - "What is the difference between a database, a schema and a table in Postgres?"
+    - "What is a primary key, and why does almost every table need one?"
+    - "What does NULL mean, and why is NULL = NULL not true?"
+    - "What is a role in Postgres, and how is it related to a user?"
+    - "Why does psql have its own backslash commands next to SQL?"
+  intermediate:
+    - "What is an index, and why does it make reads faster but writes slower?"
+    - "What is a transaction, and what do atomicity, consistency, isolation and durability each promise?"
+    - "Why might Postgres choose to read the whole table even when an index exists?"
+    - "Why is opening a new connection to Postgres expensive, and what does that mean for an app under load?"
+    - "How are DELETE, TRUNCATE and DROP different in what they remove and how they can be undone?"
+  professional:
+    - "How does MVCC let readers and writers avoid blocking each other, and why does it leave dead rows that VACUUM must clean up?"
+    - "What are the transaction isolation levels, and which anomalies does each one still allow?"
+    - "What is the write-ahead log, and how does it make crash recovery and replication possible?"
+    - "How do row and table locks work, and how can two transactions end up in a deadlock?"
+    - "What problem does a connection pooler solve, and what features break in transaction pooling mode?"
 showToc: true
 TocOpen: false
 draft: false

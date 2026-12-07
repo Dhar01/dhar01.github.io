@@ -3,6 +3,22 @@ title: "ImageMagick: resizing photos from the terminal"
 date: 2026-04-22T11:30:03+06:00
 lastmod: 2026-04-22T11:30:03+06:00
 claude: true
+questions:
+  starter:
+    - "What is a pixel, and what do an image's width and height actually measure?"
+    - "What is the difference between lossy compression (JPEG) and lossless compression (PNG)?"
+    - "Why does keeping the aspect ratio matter when resizing?"
+    - "What is image metadata (EXIF), and what personal information can it carry?"
+  intermediate:
+    - "Why does shrinking an image lose detail that enlarging it can never bring back?"
+    - "What does the JPEG quality setting change inside the file?"
+    - "When is PNG, JPEG or WebP the better choice, and why?"
+    - "Why do some phone photos appear sideways, and what is the orientation tag?"
+  professional:
+    - "How do resampling filters (for example Lanczos versus bilinear) affect sharpness and artefacts?"
+    - "What are colour spaces and colour profiles, and what goes wrong when a profile is stripped?"
+    - "Why can processing many large images run out of memory, and how do streaming libraries like libvips avoid it?"
+    - "How would you design the image pipeline of a website: sizes, formats, responsive images and caching?"
 showToc: true
 TocOpen: false
 draft: false

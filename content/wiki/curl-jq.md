@@ -3,6 +3,24 @@ title: "curl and jq: talking to APIs from the terminal"
 date: 2025-10-27T11:30:03+06:00
 lastmod: 2025-10-27T11:30:03+06:00
 claude: true
+questions:
+  starter:
+    - "What are the parts of an HTTP request and an HTTP response?"
+    - "What do GET, POST, PUT, PATCH and DELETE each mean?"
+    - "What do the status code families 2xx, 3xx, 4xx and 5xx tell you?"
+    - "What is JSON, and which data types can it hold?"
+  intermediate:
+    - "What is the Content-Type header for, and what happens when it doesn't match the body?"
+    - "What is the difference between authentication and authorisation, and where does a bearer token fit?"
+    - "What makes an HTTP method idempotent, and why does that matter when retrying?"
+    - "What happens during a redirect, and why might credentials be dropped on the way?"
+    - "What are caching headers such as Cache-Control and ETag for?"
+  professional:
+    - "What happens during a TLS handshake, and what does certificate verification protect against?"
+    - "How do HTTP/1.1, HTTP/2 and HTTP/3 differ in how they use connections?"
+    - "How would you design pagination and rate limiting for an API, and what must clients handle?"
+    - "What is CORS, and why does it apply to browsers but not to tools like curl?"
+    - "How do timeouts, retries and backoff interact, and how can retries make an outage worse?"
 showToc: true
 TocOpen: false
 draft: false
