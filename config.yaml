@@ -6,6 +6,9 @@ theme: PaperMod
 
 enableRobotsTXT: true
 enableGitInfo: true # "last updated" dates come from git
+frontmatter:
+  # A `lastmod:` in front matter wins over git; otherwise git decides.
+  lastmod: ["lastmod", ":git", "date"]
 buildDrafts: false
 buildFuture: false
 buildExpired: false

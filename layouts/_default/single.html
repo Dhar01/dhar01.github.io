@@ -49,6 +49,27 @@
     {{- else }}{{ $content | safeHTML }}{{ end }}
   </div>
   {{- end }}
+  {{- /* Posts written start to end by Claude carry `claude: true` in front matter. */ -}}
+  {{- if .Params.claude }}
+  <p class="made-by">prepared and produced by The Mighty Claude 😉</p>
+  {{- end }}
+  {{- /* Questions to build the basics, by level (front matter `questions:`). */ -}}
+  {{- with .Params.questions }}
+  {{- $q := . }}
+  <section class="questions">
+    <h2 id="questions">Questions</h2>
+    {{- range $level := slice "starter" "intermediate" "professional" }}
+    {{- with index $q $level }}
+    <h3 id="questions-{{ $level }}">{{ $level | title }}</h3>
+    <ol>
+      {{- range . }}
+      <li>{{ . | markdownify }}</li>
+      {{- end }}
+    </ol>
+    {{- end }}
+    {{- end }}
+  </section>
+  {{- end }}
 
   <footer class="post-footer">
     {{- $tags := .Language.Params.Taxonomies.tag | default "tags" }}

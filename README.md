@@ -69,6 +69,9 @@ Set `draft: false` when a post is ready.
 - **Concept links:** `[[reliability]]` or `[[reliability|shown text]]` links to the page in `content/interns/`, with its `description` as a tooltip. Unknown words stay plain text, and code blocks are left alone. Interns never point to outside sites; put outside links in the post itself as normal Markdown links.
 - **YouTube:** `{{< yt "VIDEO_ID" >}}` shows a thumbnail that plays the video inside the post (youtube-nocookie, nothing loads until it is clicked).
 - **Quotes:** a Markdown blockquote (`> …`) in review, journal, stories, poems or extra is shown as a centered box. In the technical sections it keeps the normal style.
+- **Written by Claude:** `claude: true` in the front matter adds "prepared and produced by The Mighty Claude 😉" at the end of the post.
+- **Questions:** a `questions:` block in the front matter, with `starter`, `intermediate` and `professional` lists, is shown after the post (after the Claude line, if there is one) as a "Questions" section. They are concept questions for building the basics, not "which command does X".
+- **Last-updated date:** wiki pages show the date of their last git commit. A `lastmod:` in the front matter overrides it.
 - **Links between posts:** `{{< relref "file-name.md" >}}`.
 - **Review posters:** `tmdb: "movie/198375"` (or `"tv/61663"`) shows the TMDB poster at the top of a review, with a line under it linking to its TMDB page. It needs the `TMDB_API_KEY` repo secret (a free key from themoviedb.org), used only at build time. For a book, `isbn: "…"` plus `openlibrary: "OL…W"` shows the Open Library cover. Images are shown straight from those sites, nothing is stored here; if none is found, nothing is shown.
 - **Reviews:** add `ref: "https://www.imdb.com/title/…"` or a Goodreads URL to the front matter to show an IMDb / Goodreads button under the title.
