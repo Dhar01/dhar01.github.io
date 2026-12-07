@@ -1,5 +1,5 @@
 ---
-title: "Reliability"
+title: "reliability"
 date: 2026-12-07
 description: "A system is reliable when it keeps working correctly even when things go wrong."
 terms: ["reliable"]

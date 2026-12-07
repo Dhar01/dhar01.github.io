@@ -1,5 +1,5 @@
 ---
-title: "{{ replace .File.ContentBaseName "-" " " | title }}"
+title: "{{ replace .File.ContentBaseName "-" " " }}"  # starts with a small letter, e.g. "reliability"
 date: {{ .Date }}
 # One line. Shown as the tooltip on [[links]] and in the Interns list.
 description: ""
