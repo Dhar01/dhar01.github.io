@@ -24,8 +24,9 @@ params:
   defaultTheme: light # dark, light
   disableThemeToggle: true
 
-  # Sections that show up on the home page, in the archive and in prev/next links.
-  mainSections: ["posts", "til", "lines"]
+  # Only long posts show up on the home page and in the archive.
+  # TILs live under /til/ and one-liners under /lines/.
+  mainSections: ["posts"]
 
   ShowReadingTime: false
   ShowShareButtons: false
@@ -64,7 +65,7 @@ params:
     Title: "Hi, I'm Loknath 👋"
     Content: >
       A backend engineer living in the Linux shell, writing Go for humans and machines.
-      Here I log what I learn: daily **TILs**, short **one-liners**, and longer posts.
+      Longer posts are below; quick daily notes live in [TIL](/til/) and short thoughts in [one-liners](/lines/).
     imageUrl: "/images/profile.jpg"
 
   socialIcons:

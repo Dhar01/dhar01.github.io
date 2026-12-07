@@ -34,3 +34,9 @@
 .one-liner-empty {
     color: var(--secondary);
 }
+
+/* Make links in the home intro look like links */
+.home-info .entry-content a {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
