@@ -1,7 +1,7 @@
 ---
 title: "ReView: Andhadhun (Movie)"
 date: 2018-12-21T05:30:00+06:00
-tags: ["ReView"]
+tags: ["ReView", "movies"]
 showToc: false
 ---
 

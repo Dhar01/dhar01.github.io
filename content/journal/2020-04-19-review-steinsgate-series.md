@@ -1,7 +1,7 @@
 ---
 title: "ReView: Steins;Gate (Series)"
 date: 2020-04-19T22:46:00+06:00
-tags: ["ReView"]
+tags: ["ReView", "series"]
 showToc: false
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "The Kite Runner"
 date: 2024-09-10T15:55:00+06:00
-tags: ["ReView"]
+tags: ["ReView", "books"]
 showToc: false
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "ReView: Penguin Highway (Movie)"
 date: 2020-04-07T16:23:00+06:00
-tags: ["ReView"]
+tags: ["ReView", "movies"]
 showToc: false
 ---
 
