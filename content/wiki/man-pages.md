@@ -7,44 +7,54 @@ draft: false
 tags: ["linux"]
 ---
 
-`man` - display a program's manual page.
+`man` displays a program's manual page.
 
 ```bash
-man program # program is the name of the command
+man program    # program is the name of the command, e.g. man ls
 ```
 
-On most Linux systems, `man` uses `less` to display manual page.
+On most Linux systems, `man` shows pages through the `less` pager (set `PAGER` or `MANPAGER` to change it). Inside it:
 
-The *manual* that man displays is broken into sections and covers not only user commands but also system administration commands, programming interfaces, file formats
-and more.
+- `/word`: search forward; `n` / `N` jump to the next and previous match.
+- `g` / `G`: go to the top and bottom.
+- `q`: quit.
 
-Man page organization:
+## Sections
+
+The manual is split into numbered sections. It covers more than user commands: system administration commands, programming interfaces, file formats and more.
+
 | Section | Contents |
 |:-------:|----------|
 | `1` | user commands |
-| `2` | programming interfaces for kernel system calls |
-| `3` | programming interfaces to the C library |
-| `4` | special files such as *device nodes and drivers* |
-| `5` | file formats |
-| `6` | games and amusements such as *screen savers* |
-| `7` | Miscellaneous |
-| `8` | System administration commands |
-| `9` | Obscure kernel specs and interfaces |
+| `2` | system calls (kernel programming interfaces) |
+| `3` | library functions, mostly the C library |
+| `4` | special files, usually in `/dev` (devices and drivers) |
+| `5` | file formats and configuration files |
+| `6` | games and amusements |
+| `7` | miscellaneous: overviews, conventions, protocols |
+| `8` | system administration commands |
+| `9` | kernel routines (non-standard, rarely installed) |
+
+When a name exists in more than one section, ask for the section you want:
 
 ```bash
-man section search_item
+man <section> <page>
 
-man 5 passwd
+man 5 passwd    # the /etc/passwd file format, not the passwd command
 ```
 
-Refer to a specific section of the manual to find what we are looking for.
+`man -a passwd` shows every matching page, one after another.
 
-> `man -k` will perform the same as `apropos`.
+## Finding the right page
 
-If our system has additional man pages, we can rebuild this file with `makewhatis` (*Red Hat and FreeBSD*) or `mandb` (*Ubuntu*).
+- `man -k keyword` searches page names and short descriptions. It does the same as `apropos keyword`.
+- `man -f ls` prints the one-line description of a page. It does the same as `whatis ls`.
 
-# Extra
+Both search an index database. If newly installed pages don't show up, rebuild that index with `sudo mandb`. That works on Debian, Ubuntu, Fedora and most other modern Linux distributions; older Red Hat and BSD systems use `makewhatis` instead.
 
-Tools to use alongside man pages
+## Tools to use alongside man pages
 
-- `apropos`
+- `apropos` / `whatis`: search and describe pages (as above).
+- `command --help`: a quick summary from the program itself.
+- `info command`: GNU's longer manuals, e.g. `info coreutils`.
+- `tldr command`: short, example-first cheat sheets (a separate package).

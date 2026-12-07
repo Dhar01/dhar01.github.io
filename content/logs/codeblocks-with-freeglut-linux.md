@@ -7,11 +7,11 @@ draft: false
 
 ---
 
-In my Computer Graphics class, the teacher asked us to setup Codeblocks for the glut. She gave us a tutorial on how to setup Codeblocks on windows but didn't provide any suggestion to set up on Linux. After some searching on google, I was able to setup Codeblocks with **Freeglut** (*which is an alternative to Glut and available on Linux*). This is a kind of writeup (*or tutorial*) on how I was able to setup Codeblocks with Freeglut.
+In my Computer Graphics class, the teacher asked us to set up Codeblocks for GLUT. She gave us a tutorial on how to set up Codeblocks on Windows but didn't provide any suggestion to set up on Linux. After some searching on Google, I was able to set up Codeblocks with **Freeglut** (*which is an alternative to Glut and available on Linux*). This is a kind of write-up (*or tutorial*) on how I was able to set up Codeblocks with Freeglut.
 
-> This setup is tested and working on Pop os, as of writing, should be working with Ubuntu/Debian with the latest Codeblocks.
+> This setup is tested and working on Pop!_OS as of writing, and should work with Ubuntu/Debian with the latest Codeblocks.
 
-Also, I linked to the posts from where I collect these and setup Codeblocks to work properly.
+Also, I linked to the posts where I collected these steps from, to set up Codeblocks to work properly.
 
 # Installation Part
 
@@ -48,17 +48,17 @@ glxinfo | grep OpenGL
 # Setup Part
 
 Open Codeblocks, go to `settings > Global Variables`.
-Click `new`, it should look like this:
+Click `new`; it should look like this:
 
 ![Alt Text](https://dev-to-uploads.s3.amazonaws.com/i/mbr16y8x8ejw824ka5ox.png)
 
-type `freeglut`, press ok and setup the rest like this:
+Type `freeglut`, press OK and set up the rest like this:
 
 ![Alt Text](https://dev-to-uploads.s3.amazonaws.com/i/1hez3gb1srizxze6bqbl.png)
 
-Now close the Codeblocks.
+Now close Codeblocks.
 
-Resting part is collected from [here](http://forums.codeblocks.org/index.php?topic=17291.0).
+The rest is collected from [here](http://forums.codeblocks.org/index.php?topic=17291.0).
 
 - Go to `/usr/share/codeblocks/templates`, create the file `freeglut.cbp` and put the following code there:
 
@@ -101,7 +101,7 @@ Resting part is collected from [here](http://forums.codeblocks.org/index.php?top
 
 Save it.
 
-- Create a directory named **freeglut** on `/usr/share/codeblocks/templates/wizard/`. You will find another directory named **glut** there. Copy all the contents and paste it on the newly created **freeglut** directory.
+- Create a directory named **freeglut** in `/usr/share/codeblocks/templates/wizard/`. You will find another directory named **glut** there. Copy all the contents and paste them into the newly created **freeglut** directory.
 
 - Now go to the created **freeglut** directory, edit the `wizard.script` file and paste the following:
 
@@ -270,34 +270,34 @@ function SetupProject(project)
 
 Save it.
 
-- Now on `/usr/share/codeblocks/templates/wizard` directory, there is a script named `config.script` and add the following line at the end of the file:
+- Now, in the `/usr/share/codeblocks/templates/wizard` directory, there is a script named `config.script`; add the following line at the end of the file:
 
 ```
 RegisterWizard(wizProject,     _T("freeglut"),     _T("FreeGLUT project"),      _T("2D/3D Graphics"));
 ```
 
-- Now go to this [link](http://freeglut.sourceforge.net/index.php#download), this is the Freeglut project's source files, download the latest stable:
+- Now go to this [link](http://freeglut.sourceforge.net/index.php#download), these are the Freeglut project's source files; download the latest stable version:
 
 ![Alt Text](https://dev-to-uploads.s3.amazonaws.com/i/fjj0vpb4it4h7m019qff.png)
 
 - Extract it.
-- Copy the contents of the extracted folder and paste it on the `/usr/share/codeblocks/templates/wizard/freeglut` directory. At the time of writing, it looks like this:
+- Copy the contents of the extracted folder and paste them into the `/usr/share/codeblocks/templates/wizard/freeglut` directory. At the time of writing, it looks like this:
 
 ![Alt Text](https://dev-to-uploads.s3.amazonaws.com/i/u4a6p1e0vtvdp1w2nf8x.png)
 
 # Codeblocks Setup Part
 
-If everything goes well/correctly, Codeblocks should be open without warning/showing any errors.
+If everything goes well/correctly, Codeblocks should open without showing any warnings/errors.
 
-- Open Codeblocks. Go to `File > New > Projects` and this dialog should be showing with **Freeglut** Project:
+- Open Codeblocks. Go to `File > New > Projects` and this dialog should show the **Freeglut** project:
 
 ![Alt Text](https://dev-to-uploads.s3.amazonaws.com/i/y2pa24rn1u9tm72uqup5.png)
 
-- Give a name of the project as you see fit:
+- Give the project a name as you see fit:
 
 ![Alt Text](https://dev-to-uploads.s3.amazonaws.com/i/psjcznzq2vlrvzjtyzxi.png)
 
-- Then, specify the location where the Freeglut is:
+- Then, specify the location of Freeglut:
 
 ![Alt Text](https://dev-to-uploads.s3.amazonaws.com/i/fenew0dfdnd90hqurosi.png)
 
@@ -305,7 +305,7 @@ If everything goes well/correctly, Codeblocks should be open without warning/sho
 
 ![Alt Text](https://dev-to-uploads.s3.amazonaws.com/i/8t821ivowtp62b2u03e9.png)
 
-At this moment your Codeblocks should be ready for the Freeglut projects.
+At this point, your Codeblocks should be ready for the Freeglut projects.
 
 # Final Part
 
@@ -323,5 +323,5 @@ Just checking if things are working or not.
 
 That's it.
 
-Okay, that's all. Hope, everything works fine.
+Okay, that's all. Hope everything works fine.
 See ya later!

@@ -5,15 +5,15 @@ tags: ["how to"]
 draft: false
 ---
 
-I wasn't familiar with SolrCloud when I started working with this. When I started to learn it and working directly with it - I had done so many mistakes. Even setting up SolrCloud for production was a hassle for me (*I'm a slow learner*). But overtime, I got a hang of it and I think writing an up-to-date guide to set up SolrCloud on production server is a good idea.
+I wasn't familiar with SolrCloud when I started working with this. When I started to learn it and work directly with it, I made so many mistakes. Even setting up SolrCloud for production was a hassle for me (*I'm a slow learner*). But over time, I got the hang of it, and I think writing an up-to-date guide to set up SolrCloud on a production server is a good idea.
 
-The official documentation is amazing enough and you should read it. **This post is very straight forward**. If you want any explanation and want to *know/learn* more, please consult official documentation.
+The official documentation is amazing enough and you should read it. **This post is very straightforward**. If you want any explanation and want to *know/learn* more, please consult the official documentation.
 
 Let's get started.
 
 (*I'm writing this guide with the experience of Linux servers*)
 
-To easily go to the installation directory, I put these on `.bashrc`:
+To easily go to the installation directory, I put these in `.bashrc`:
 
 ```bash
 export solr_home=/opt/solr
@@ -26,13 +26,13 @@ $ cd $zookeeper_home    # will take to /opt/zookeeper
 $ cd $solr_home    # will take to /opt/solr
 ```
 
-> Note that, this `solr_home` and `SOLR_HOME` variable isn't same.
+> Note that the `solr_home` and `SOLR_HOME` variables aren't the same.
 
 ## Zookeeper
 
-To bring the SolrCloud into production, we need external zookeeper (*not the embedded one*) server to manage our configuration and coordination centrally. We're going to work with 3 servers. We will install zookeeper and Apache Solr into all servers with same configuration.
+To bring the SolrCloud into production, we need an external zookeeper (*not the embedded one*) server to manage our configuration and coordination centrally. We're going to work with 3 servers. We will install zookeeper and Apache Solr on all servers with the same configuration.
 
-First, let's configure our [Apache Zookeeper](https://zookeeper.apache.org/). Install desired Java version according to the official documentation. At the time of writing, the latest Zookeeper and Solr - both needs Java 11.
+First, let's configure our [Apache Zookeeper](https://zookeeper.apache.org/). Install the desired Java version according to the official documentation. At the time of writing, the latest Zookeeper and Solr both need Java 11.
 
 ```bash
 $ sudo apt install openjdk-11-jdk
@@ -41,11 +41,11 @@ $ sudo apt install openjdk-11-jdk
 $ java -version
 ```
 
-Download the latest stable version from the official website. Notice that we don't want the source (*src*) bundle, we need the binary (*bin*) version.
+Download the latest stable version from the official website. Notice that we don't want the source (*src*) bundle; we need the binary (*bin*) version.
 
 ### Installation and configuration
 
-It's not recommended to work with them while on root. But I'm going to work as a root user. My installation directory will be under `/opt`.
+It's not recommended to work with them as root. But I'm going to work as a root user. My installation directory will be under `/opt`.
 
 ```bash
 $ tar -xvf apache-zookeeper-*.tar.gz -C /opt
@@ -53,7 +53,7 @@ $ tar -xvf apache-zookeeper-*.tar.gz -C /opt
 $ ln -s /opt/apache-zookeeper-* /opt/zookeeper
 ```
 
-We need to create a configuration file for zookeeper under `$zookeepr_home/conf/`. The file name will be `zoo.cfg`:
+We need to create a configuration file for zookeeper under `$zookeeper_home/conf/`. The file name will be `zoo.cfg`:
 
 ```bash
 tickTime=2000
@@ -75,31 +75,31 @@ autopurge.snapRetainCount=3
 autopurge.purgeInterval=1
 ```
 
-We will create a zookeeper environment file in the same place of `zoo.cfg`, which is under `$zookeeper_home/conf`. The file name will be `zookeeper-env.sh`:
+We will create a zookeeper environment file in the same place as `zoo.cfg`, which is under `$zookeeper_home/conf`. The file name will be `zookeeper-env.sh`:
 
 ```bash
 JAVA_HOME="/usr/lib/jvm/java-1.11.0-openjdk-amd64"
 ZOO_LOG_DIR="/var/lib/zookeeper/logs"
 ZOO_LOG4J_PROP="INFO,ROLLINGFILE"
 
-# increaseing the file size limit to 50MiB
+# increasing the file size limit to 50MiB
 JVMFLAGS="$JVMFLAGS -Djute.maxbuffer=50000000"
 ```
 
-Create directories defined on the configuration:
+Create directories defined in the configuration:
 
 ```bash
 mkdir -p /var/lib/zookeeper/data
 mkdir -p /var/lib/zookeeper/logs
 ```
 
-Create a `myid` text file under `/var/lib/zookeeper/data`directory. Put the server id in that file with a single line. In case of server 2, the file will contain: `2`
+Create a `myid` text file under the `/var/lib/zookeeper/data` directory. Put the server id in that file with a single line. In case of server 2, the file will contain: `2`
 
 ```bash
 echo "2" >/var/lib/zookeeper/data/myid
 ```
 
-Now you can start zookeeper whenever you want but it need to be started before Solr.
+Now you can start zookeeper whenever you want but it needs to be started before Solr.
 
 ```bash
 $ cd $zookeeper_home
@@ -108,7 +108,7 @@ $ bin/zkServer.sh start
 
 ## Apache SolrCloud
 
-Download latest Solr (*bin version*) on the server, move file to the `/opt` and extract it.
+Download the latest Solr (*bin version*) on the server, move the file to `/opt` and extract it.
 
 ```bash
 $ tar xzf solr-*.tgz solr-*/bin/install_solr_service.sh --strip-components=2
@@ -121,7 +121,7 @@ $ sudo bash ./install_solr_service.sh solr-*.tgz
 $ ln -s solr-*/ solr
 ```
 
-Edit `bin/solr.in.sh` for some configuration. We can also set this system wide by creating a file under `/etc/default`.
+Edit `bin/solr.in.sh` for some configuration. We can also set this system-wide by creating a file under `/etc/default`.
 
 ```bash
 #writing include file
@@ -154,7 +154,7 @@ SOLR_PORT=8983
 # To make available on the public internet
 SOLR_JETTY_HOST="0.0.0.0"
 
-# set this up in case if you set up authentication.
+# set this up in case you set up authentication.
 # By setting this, the script will run without error
 SOLR_AUTH_TYPE="basic"
 SOLR_AUTHENTICATION_OPTS="-Dbasicauth=username:password"
@@ -181,12 +181,12 @@ To get help:
 
 ```bash
 bin/solr start -help
-bin/solr restart -help # you got the point how to get help
+bin/solr restart -help # you get the point of how to get help
 ```
 
 I hope you are able to get the SolrCloud running without any errors.
 
-Use `bin/solr` script to interact with Solr and Zookeeper. To know more, use official documentation.
+Use the `bin/solr` script to interact with Solr and Zookeeper. To know more, use the official documentation.
 
 To create a collection:
 
@@ -202,6 +202,6 @@ $ bin/solr delete -c col_name -deleteConfig true -p 8983 -V
 
 That's all. I will try to update this post from time to time. I'm also planning to include some useful commands later.
 
-Hope, things are working.
+Hope things are working.
 
 Happy searching!

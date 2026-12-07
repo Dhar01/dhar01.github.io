@@ -11,12 +11,12 @@ draft: false
 
 Hello there, and welcome! 👋
 
-It's Loknath, a guy behind this blog and a backend-focused software engineer passionate about tech, writing codes for both - humans and machines, books, the sea and a scouser by heart.
+It's Loknath, the guy behind this blog and a backend-focused software engineer passionate about tech, writing code for both humans and machines, books, the sea and a scouser by heart.
 
 > “The cure for anything is salt water: sweat, tears or the sea.”\
 > – Karen Blixen.
 
-This blog is about different aspects of software engineering and technology in general, as I don't believe in *the best programming language/paradigm* concepts. I do have some preferences, as I feel being myself with Golang and Linux.
+This blog is about different aspects of software engineering and technology in general, as I don't believe in *the best programming language/paradigm* concepts. I do have some preferences, as I feel like myself with Golang and Linux.
 
 I enjoy exploring system design, databases, and API design.
 
@@ -24,14 +24,14 @@ I enjoy exploring system design, databases, and API design.
 
 - **Programming Languages**: Go, JavaScript, Python
 - **Scripting Languages**: Go, Bash
-- **Backend & APIS**: REST API, JWT
+- **Backend & APIs**: REST API, JWT
 - **Database**: PostgreSQL, Apache Solr, SQLite
 - **Version Control & Workflow**: Git, GitHub, Markdown
 - **DevOps & Infrastructure**: Docker, CI/CD, Nginx, AWS, DigitalOcean
 - **Monitoring & Security**: Zabbix, Linux Server Administration
 - **Operating Systems**: Linux (*Debian*)
 
-Do check out my [bootdev profile](https://www.boot.dev/u/dhar01) on what I'm learning at the moment!
+Do check out my [Boot.dev profile](https://www.boot.dev/u/dhar01) to see what I'm learning at the moment!
 
 ### Contact Me
 

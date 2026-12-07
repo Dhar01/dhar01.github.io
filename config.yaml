@@ -25,17 +25,13 @@ params:
   defaultTheme: light # dark, light
   disableThemeToggle: true
 
-  # Only long-form writing shows up on the home page and in the archive.
-  # TIL, wiki and maxims live in their own sections (see the "more" menu).
-  mainSections: ["logs", "explorations"]
-  # The archive also lists TIL and the journal.
-  archiveSections: ["logs", "explorations", "til", "journal"]
+  # Sections that show up on the home page (newest first, each with a small label).
+  # TIL, wiki, maxims and the journal live only in their own sections (see the "more" menu).
+  mainSections: ["logs", "explorations", "review", "stories", "poems"]
+  # The archive lists these.
+  archiveSections: ["logs", "explorations", "review", "stories", "poems", "til", "journal"]
   # Never in the home page feed or the site-wide RSS feed.
   hiddenSections: ["journal"]
-  # Journal posts with these tags also show up in Logs and on the home page.
-  # Override per post in its front matter with  showInLogs: true  or  showInLogs: false
-  promoteToLogs:
-    tags: ["stories", "ReView"]
 
   ShowReadingTime: false
   ShowShareButtons: false
@@ -134,7 +130,7 @@ outputs:
     - RSS
     - JSON
 
-# Header: maxims · search · more ▾ (archive, explorations, journal, logs, memories, tags, til, wiki). About lives in the footer.
+# Header: maxims · search · more ▾ (archive, explorations, journal, logs, memories, poems, reView, stories, tags, til, wiki). About lives in the footer.
 menu:
   main:
     - identifier: maxims
@@ -174,21 +170,36 @@ menu:
       url: /memories/
       parent: more
       weight: 5
+    - identifier: poems
+      name: poems
+      url: /poems/
+      parent: more
+      weight: 6
+    - identifier: review
+      name: reView
+      url: /review/
+      parent: more
+      weight: 7
+    - identifier: stories
+      name: stories
+      url: /stories/
+      parent: more
+      weight: 8
     - identifier: tags
       name: tags
       url: /tags/
       parent: more
-      weight: 6
+      weight: 9
     - identifier: til
       name: til
       url: /til/
       parent: more
-      weight: 7
+      weight: 10
     - identifier: wiki
       name: wiki
       url: /wiki/
       parent: more
-      weight: 8
+      weight: 11
 
 markup:
   highlight:

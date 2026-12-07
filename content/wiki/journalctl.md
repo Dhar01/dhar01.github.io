@@ -7,135 +7,156 @@ draft: false
 tags: ["linux"]
 ---
 
-`jounralctl` is the command line tool that let us interact with the journal logs. Default location of `journald` logs is `/var/log/journal` directory.
+`journalctl` is the command-line tool for reading the logs collected by `systemd-journald`. When persistent storage is on, the journal lives in `/var/log/journal/`; otherwise it is kept in memory under `/run/log/journal/` and disappears on reboot (see [Keep logs across reboots](#keep-logs-across-reboots)).
 
-Type `journalctl` in the terminal, it will show the journal logs in chronological order.
+Run `journalctl` on its own to see every entry, oldest first, in a pager.
 
-- `journalctl --no-pager` will display entire logs directly on the screen.
-- `journalctl -n 25`: will display most recent 25 lines of the logs.
-- `journalctl -f`:  view logs in real time.
-- `jouralctl --utc`: display  logs in UTC time.
-- `journalctl -k`: display only  kernel logs.
+## Everyday options
 
-#### All Journal logs
+- `journalctl --no-pager`: print everything straight to the terminal instead of a pager.
+- `journalctl -n 25`: show the 25 most recent entries.
+- `journalctl -f`: follow new entries in real time (like `tail -f`).
+- `journalctl -r`: newest entries first.
+- `journalctl -e`: open the pager at the end of the journal.
+- `journalctl -x`: add explanatory help text to entries, where available.
+- `journalctl --utc`: show timestamps in UTC.
+- `journalctl -k`: kernel messages only (like `dmesg`).
+- `journalctl -g "timeout"`: only entries whose message matches a pattern (`--grep`).
 
-Use `sudo` to see all journal logs.
+A common combination is `journalctl -xe`: jump to the end, with explanations.
+
+## Permissions
+
+A normal user only sees their own logs. To see the whole system journal, use `sudo`, or add the user to the `systemd-journal` group (on Debian/Ubuntu, the `adm` group works too).
+
+## Filter by service
 
 ```bash
-sudo journalctl -u ssh
-
 journalctl -u service_name
+
+sudo journalctl -u ssh      # Debian/Ubuntu; the unit is "sshd" on Fedora/RHEL
 ```
 
-One can also filter journal logs for a specific systemd service by thins way.
+Add `--user` to read logs of your own user services: `journalctl --user -u app.service`.
 
-#### Show messages from a particular boot session
+## Filter by boot
 
-The `journalctl` command allows to access logs belonging to a specific boot session using the option `-b`.
-
-List all the boot sessions with `--list-boots` flag.
+`-b` shows entries from the current boot. Older boots are counted backwards:
 
 ```bash
+journalctl -b        # current boot (same as -b 0)
+journalctl -b -1     # the boot before this one
 journalctl --list-boots
 ```
 
-### Filter logs
+`--list-boots` only shows older boots if logs are kept across reboots.
 
-Use natural language to filter logs:
+## Filter by time
+
+Plain words work:
 
 ```bash
-journalctl --since=yesterday --until=now
+journalctl --since yesterday --until now
 ```
 
-Terms like *yesterday, tomorrow* and *today* are recognized.
+`yesterday`, `today`, `tomorrow` and `now` are understood, and so are relative times like `"1 hour ago"`.
 
-Use date or date time combination:
+A date, or a date and time:
 
 ```bash
 journalctl --since "2023-03-10"
-```
 
-Specify a time period with date and time:
-
-```bash
 journalctl --since "2023-04-10 15:10:00" --until "2023-07-10"
 ```
 
-Journal logs can also be filtered on **UID** (*User ID*), **GID** (*Group ID*) and **PID** (*Process ID*).
+## Filter by process, user or group
+
+Use the journal's fields: `_PID` (process ID), `_UID` (user ID) and `_GID` (group ID).
 
 ```bash
 journalctl _PID=1234
+journalctl _UID=1000
 ```
 
-# Tips
+## Filter by priority
 
-Combine more than one options for more tailored log viewing. For example, to see ssh logs from yesterday in UTC timestamps:
+`-p` shows the given priority **and everything more severe**. So `-p 3` (or `-p err`) shows errors, critical, alert and emergency messages.
 
 ```bash
-sudo journalctl -u ssh --since=yesterday --utc
+journalctl -p 3 -xb    # errors and worse, with explanations, current boot
 ```
 
-See ssh logs in the current session from last boot:
+| Priority | Name |
+|:--------:|------|
+| 0 | emerg |
+| 1 | alert |
+| 2 | crit |
+| 3 | err |
+| 4 | warning |
+| 5 | notice |
+| 6 | info |
+| 7 | debug |
+
+To pick a range instead, use `FROM..TO`. For example, warnings, notices and info from the current boot:
 
 ```bash
-sudo journalctl -u ssh -b0
+journalctl -p 4..6 -b
 ```
 
-To view last few logs: `journalctl -xe`.
+## Combine options
 
-- `-e`: jump to the end of the journal logs.
-- `-x`: shows extra info on the log entries.
-
-#### Show only errors in logs with journalctl
-
-To show all the errors in the current session:
+ssh logs from yesterday, with UTC timestamps:
 
 ```bash
-journalctl -p 3 -xb
+sudo journalctl -u ssh --since yesterday --utc
 ```
 
-- `-p 3`: filter logs for priority 3 (*which is error*)
-- `-x`: provides additional information on the log (*if available*).
-- `b`: since last boot (*which is the current session*).
-
-Use other priority level to get debug or warning or even critical level logs:
- | Priority | Code |
- |:--------:|------|
- | 0 | emerg |
- | 1 | alert |
- | 2 | crit |
- | 3 | err |
- | 4 | warning |
- | 5 | notice |
- | 6 | info |
- | 7 | debug |
-
- See all the warning, notice and info logs from the current session: `journalctl -p 4..6 -b0`
-
- `journalctl --disk-usage` will show how much disk space the journal logs are taking with this journal command.
-
-### `timedatectl`
-
-- `timedatectl`
-- `timedatectl list-timezones` : see available timezone.
-- `timedatectl set-timezone` : set time.
-
-### `journalctl`
-
-To see the logs that the `journald` daemon has collected, use `journalctl`.
-
-- `journalctl -b`: shows entries that collected from the most recent boot.
-
-By making persistent storage option, we can list boots from different types. Changing configuration under `/etc/systemd/journald.conf`:
+ssh logs from the current boot only:
 
 ```bash
+sudo journalctl -u ssh -b
+```
+
+## Output formats
+
+- `-o short-iso`: ISO 8601 timestamps.
+- `-o cat`: the message only, no metadata.
+- `-o json-pretty`: every field, as readable JSON.
+
+## Disk usage and cleanup
+
+```bash
+journalctl --disk-usage
+
+sudo journalctl --vacuum-size=500M    # shrink archived logs to about 500 MB
+sudo journalctl --vacuum-time=2weeks  # delete archived logs older than two weeks
+```
+
+To set a permanent limit, use `SystemMaxUse=` in `/etc/systemd/journald.conf`.
+
+## Keep logs across reboots
+
+In `/etc/systemd/journald.conf`:
+
+```ini
 [Journal]
 Storage=persistent
 ```
 
-- `journalctl --list-boots`: To see the boots `journald` knows about.
+Then restart the journal service:
 
-### Time windows
+```bash
+sudo systemctl restart systemd-journald
+```
 
-- `--since`:
-- `--until`:
+With the default `Storage=auto`, logs are persistent only if `/var/log/journal/` exists. Many distributions create it for you.
+
+## Time zone
+
+Journal timestamps use the system time zone. `timedatectl` shows and changes it:
+
+```bash
+timedatectl                              # current time, time zone, NTP status
+timedatectl list-timezones               # every available time zone
+sudo timedatectl set-timezone Asia/Dhaka # change the time zone
+```

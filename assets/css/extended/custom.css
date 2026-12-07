@@ -198,3 +198,9 @@ code, pre, kbd, samp, .highlight, .chroma {
 .mem-title { font-size: 17px; font-weight: 500; }
 .mem-section { font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--secondary); white-space: nowrap; }
 .mem-empty { color: var(--secondary); text-align: center; margin: 40px 0; }
+
+/* Maxims with a title (e.g. a collection like "Unix Philosophy") */
+.maxim-title { font-size: 20px; margin: 0 0 10px; }
+.maxim .entry-content ul { margin: 0; padding-inline-start: 20px; }
+.maxim .entry-content li { margin: 6px 0; font-size: 17px; line-height: 1.55; }
+.maxim-single ul li { font-size: 18px; }

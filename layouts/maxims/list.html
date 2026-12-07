@@ -23,6 +23,7 @@
 {{- $paginator := .Paginate .RegularPages }}
 {{- range $paginator.Pages }}
 <article class="post-entry maxim">
+  {{- if .Params.showTitle }}<h2 class="maxim-title">{{ .Title }}</h2>{{ end }}
   <div class="entry-content">{{ .Content }}</div>
   {{- with .Params.source }}<div class="maxim-source">— {{ . }}</div>{{ end }}
   <footer class="entry-footer">
