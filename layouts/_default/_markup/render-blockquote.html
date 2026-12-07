@@ -1,0 +1,7 @@
+{{- /* Blockquotes: a last paragraph that starts with "—" is the speaker/source,
+       shown at the bottom right inside the quote card (class "quote-by"). */ -}}
+{{- $text := .Text }}
+{{- $text = replaceRE `<p>(—.*?)</p>\s*$` `<p class="quote-by">$1</p>` $text }}
+<blockquote>
+{{ $text | safeHTML }}
+</blockquote>

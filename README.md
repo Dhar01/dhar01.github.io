@@ -68,7 +68,15 @@ Set `draft: false` when a post is ready.
 
 - **Concept links:** `[[reliability]]` or `[[reliability|shown text]]` links to the page in `content/interns/`, with its `description` as a tooltip. Unknown words stay plain text, and code blocks are left alone. Interns never point to outside sites; put outside links in the post itself as normal Markdown links.
 - **YouTube:** `{{< yt "VIDEO_ID" >}}` shows a thumbnail that plays the video inside the post (youtube-nocookie, nothing loads until it is clicked).
-- **Quotes:** a Markdown blockquote (`> …`) in review, journal, stories, poems or extra is shown as a centered box. In the technical sections it keeps the normal style.
+- **Quotes:** start each line with `>`. In review, journal, stories, poems and extra the quote becomes a card in the middle of the post, text on the left. To name who said it, make the last line start with an em dash `—`; it goes to the bottom right inside the card:
+
+  ```text
+  > I want to know what 'I love you' means.
+  >
+  > — Violet Evergarden
+  ```
+
+  In the technical sections quotes keep the normal style.
 - **Drafted by Claude:** `claude: true` marks a post Claude drafted. Until you review it, the byline says Claude and the end of the post says "Drafted by Claude, not yet tested or edited by me." After you have run the commands, fixed what differs on your machine and added your own notes (a "Where I used this" paragraph works well), add `reviewed: true`: the byline becomes your name and the note becomes "Drafted with Claude, tested and edited by me." An `author:` in the front matter always wins.
 - **Questions:** a `questions:` block in the front matter, with `starter`, `intermediate` and `professional` lists, is shown after the post (after the Claude line, if there is one) as a "Questions" section. They are concept questions for building the basics, not "which command does X".
 - **Last-updated date:** wiki pages show the date of their last git commit. A `lastmod:` in the front matter overrides it.

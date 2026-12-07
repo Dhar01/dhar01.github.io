@@ -262,7 +262,7 @@ code, pre, kbd, samp, .highlight, .chroma {
     max-width: 34em;
     margin: 28px auto;
     padding: 14px 22px;
-    text-align: center;
+    text-align: left;
     border: 1px solid var(--border);
     border-top: 3px solid #E7A75B;
     border-radius: 10px;
@@ -299,3 +299,9 @@ code, pre, kbd, samp, .highlight, .chroma {
 .post-content .post-img { margin: 24px auto; text-align: center; }
 .post-content .post-img img { margin: 0 auto; border-radius: 8px; }
 .post-content .post-img figcaption { margin-top: 6px; font-size: 13px; color: var(--secondary); }
+
+/* Speaker / source inside a quote card: last line starting with "—", bottom right */
+:is(.sec-review, .sec-journal, .sec-stories, .sec-poems, .sec-extra) .post-content blockquote p.quote-by {
+    text-align: right; margin-top: 10px; font-size: 14px; color: var(--secondary);
+}
+.review-cover figcaption, .review-cover .review-credit { color: var(--secondary); }
