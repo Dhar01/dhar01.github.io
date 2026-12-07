@@ -1,7 +1,7 @@
 ---
 title: "The Sound of Love!"
 date: 2018-09-02T22:44:00+06:00
-tags: ["Stories (গল্প)"]
+tags: ["stories"]
 showToc: false
 ---
 

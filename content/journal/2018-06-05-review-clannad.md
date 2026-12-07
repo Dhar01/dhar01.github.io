@@ -1,7 +1,7 @@
 ---
 title: "Review : Clannad"
 date: 2018-06-05T01:44:00+06:00
-tags: ["ReView (রিভিউ)"]
+tags: ["ReView"]
 showToc: false
 ---
 

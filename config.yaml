@@ -35,7 +35,7 @@ params:
   # Journal posts with these tags also show up in Logs and on the home page.
   # Override per post in its front matter with  showInLogs: true  or  showInLogs: false
   promoteToLogs:
-    tags: ["Stories (গল্প)", "ReView (রিভিউ)"]
+    tags: ["stories", "ReView"]
 
   ShowReadingTime: false
   ShowShareButtons: false

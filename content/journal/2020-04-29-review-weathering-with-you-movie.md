@@ -1,7 +1,7 @@
 ---
 title: "ReView: Weathering with you! (Movie)"
 date: 2020-04-29T16:17:00+06:00
-tags: ["ReView (রিভিউ)"]
+tags: ["ReView"]
 showToc: false
 ---
 

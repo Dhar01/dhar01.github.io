@@ -1,7 +1,7 @@
 ---
 title: "RIP Diogo Jota"
 date: 2025-07-05T01:00:00+06:00
-tags: ["Loki"]
+tags: ["loki"]
 showToc: false
 ---
 

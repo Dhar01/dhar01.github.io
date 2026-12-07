@@ -1,7 +1,7 @@
 ---
 title: "October!"
 date: 2022-10-31T00:30:00+06:00
-tags: ["Loki"]
+tags: ["loki"]
 showToc: false
 ---
 

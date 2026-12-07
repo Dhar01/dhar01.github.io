@@ -1,7 +1,7 @@
 ---
 title: "ReView: Demon Slayer (Series)"
 date: 2020-04-14T22:56:00+06:00
-tags: ["ReView (রিভিউ)"]
+tags: ["ReView"]
 showToc: false
 ---
 

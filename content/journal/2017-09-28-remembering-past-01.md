@@ -1,7 +1,7 @@
 ---
 title: "Remembering the past - 01"
 date: 2017-09-28T07:30:00+06:00
-tags: ["Loki"]
+tags: ["loki"]
 showToc: false
 ---
 
