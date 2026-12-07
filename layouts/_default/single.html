@@ -49,9 +49,13 @@
     {{- else }}{{ $content | safeHTML }}{{ end }}
   </div>
   {{- end }}
-  {{- /* Posts written start to end by Claude carry `claude: true` in front matter. */ -}}
+  {{- /* Posts drafted by Claude carry `claude: true`; `reviewed: true` once tested and edited by me. */ -}}
   {{- if .Params.claude }}
-  <p class="made-by">prepared and produced by The Mighty Claude 😉</p>
+  {{- if .Params.reviewed }}
+  <p class="made-by">Drafted with Claude, tested and edited by me.</p>
+  {{- else }}
+  <p class="made-by">Drafted by Claude, not yet tested or edited by me.</p>
+  {{- end }}
   {{- end }}
   {{- /* Questions to build the basics, by level (front matter `questions:`). */ -}}
   {{- with .Params.questions }}
