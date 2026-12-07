@@ -66,7 +66,7 @@ Inside, `db.getName()` tells you which database you are using.
 | `help`, `db.orders.help()` | what you can call |
 | `exit` | quit |
 
-Collections have no fixed columns, so `findOne()` (or a few random documents with `db.orders.aggregate([{ $sample: { size: 3 } }])`) is how you learn what the data looks like.
+Collections have no fixed columns, so `findOne()` *(or a few random documents with `db.orders.aggregate([{ $sample: { size: 3 } }])`)* is how you learn what the data looks like.
 
 ## Look at the data
 
@@ -150,7 +150,7 @@ mongosh "mongodb://localhost:27017/mydb" --quiet --eval 'db.orders.countDocument
 mongosh "mongodb://localhost:27017/mydb" report.js        # run a file
 ```
 
-Export and back up with MongoDB Database Tools, a separate install (from MongoDB's download page or their apt repository):
+Export and back up with MongoDB Database Tools, a separate install *(from MongoDB's download page or their apt repository)*:
 
 ```bash
 mongoexport --uri="mongodb://localhost:27017/mydb" --collection=orders \

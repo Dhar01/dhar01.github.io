@@ -29,7 +29,7 @@ draft: false
 tags: ["docker", "linux"]
 ---
 
-The commands I reach for when something is running in Docker and I need to see what it is doing. Replace `app` with your container's name or ID (the first few characters of the ID are enough).
+The commands I reach for when something is running in Docker and I need to see what it is doing. Replace `app` with your container's name or ID *(the first few characters of the ID are enough)*.
 
 ## What is running?
 
@@ -57,7 +57,7 @@ docker logs --since 10m app       # only the last 10 minutes
 docker logs -t app                # add timestamps
 ```
 
-`docker logs` shows what the process writes to stdout and stderr. If the app writes to a file inside the container instead, read it with `docker exec` (below).
+`docker logs` shows what the process writes to stdout and stderr. If the app writes to a file inside the container instead, read it with `docker exec` *(below)*.
 
 ## Get a shell inside
 
@@ -68,7 +68,7 @@ docker exec app env           # print the environment variables
 docker exec app cat /etc/os-release
 ```
 
-`exit` (or Ctrl+D) leaves the shell; the container keeps running.
+`exit` *(or Ctrl+D)* leaves the shell; the container keeps running.
 
 ## Inspect the details
 
@@ -114,7 +114,7 @@ docker image prune            # remove dangling (untagged) images
 docker system prune           # remove stopped containers, unused networks, dangling images, build cache
 ```
 
-`docker system prune` asks before deleting. Add `-a` to also remove every image no container is using, and `--volumes` to remove unused volumes. Volumes hold data (databases!), so think twice before that one.
+`docker system prune` asks before deleting. Add `-a` to also remove every image no container is using, and `--volumes` to remove unused volumes. Volumes hold data *(databases!)*, so think twice before that one.
 
 ## Docker Compose
 
@@ -135,7 +135,7 @@ docker events                 # starts, stops, crashes, as they happen
 
 ## Without sudo
 
-Adding yourself to the `docker` group lets you run these without `sudo` (log out and back in afterwards):
+Adding yourself to the `docker` group lets you run these without `sudo` *(log out and back in afterwards)*:
 
 ```bash
 sudo usermod -aG docker $USER

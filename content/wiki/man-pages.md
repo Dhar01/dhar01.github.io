@@ -13,7 +13,7 @@ tags: ["linux"]
 man program    # program is the name of the command, e.g. man ls
 ```
 
-On most Linux systems, `man` shows pages through the `less` pager (set `PAGER` or `MANPAGER` to change it). Inside it:
+On most Linux systems, `man` shows pages through the `less` pager *(set `PAGER` or `MANPAGER` to change it)*. Inside it:
 
 - `/word`: search forward; `n` / `N` jump to the next and previous match.
 - `g` / `G`: go to the top and bottom.
@@ -26,14 +26,14 @@ The manual is split into numbered sections. It covers more than user commands: s
 | Section | Contents |
 |:-------:|----------|
 | `1` | user commands |
-| `2` | system calls (kernel programming interfaces) |
+| `2` | system calls *(kernel programming interfaces)* |
 | `3` | library functions, mostly the C library |
-| `4` | special files, usually in `/dev` (devices and drivers) |
+| `4` | special files, usually in `/dev` *(devices and drivers)* |
 | `5` | file formats and configuration files |
 | `6` | games and amusements |
 | `7` | miscellaneous: overviews, conventions, protocols |
 | `8` | system administration commands |
-| `9` | kernel routines (non-standard, rarely installed) |
+| `9` | kernel routines *(non-standard, rarely installed)* |
 
 When a name exists in more than one section, ask for the section you want:
 
@@ -54,7 +54,7 @@ Both search an index database. If newly installed pages don't show up, rebuild t
 
 ## Tools to use alongside man pages
 
-- `apropos` / `whatis`: search and describe pages (as above).
+- `apropos` / `whatis`: search and describe pages *(as above)*.
 - `command --help`: a quick summary from the program itself.
 - `info command`: GNU's longer manuals, e.g. `info coreutils`.
-- `tldr command`: short, example-first cheat sheets (a separate package).
+- `tldr command`: short, example-first cheat sheets *(a separate package)*.

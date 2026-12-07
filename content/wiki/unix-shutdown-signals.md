@@ -7,7 +7,7 @@ draft: false
 tags: ["go", "linux"]
 ---
 
-I had a task: *"when the user presses `Ctrl+C` in the terminal, the application should shut down gracefully."* While looking for the best way to do it, I learned about signals. A signal is a small notification that the operating system (or another process) sends to a program to tell it that something happened.
+I had a task: *"when the user presses `Ctrl+C` in the terminal, the application should shut down gracefully."* While looking for the best way to do it, I learned about signals. A signal is a small notification that the operating system *(or another process)* sends to a program to tell it that something happened.
 
 There are many signals. These are the ones related to stopping a program:
 
@@ -16,7 +16,7 @@ There are many signals. These are the ones related to stopping a program:
 - **SIGQUIT**: sent when the user presses `Ctrl+\`. By default it stops the program and may write a core dump. A Go program instead prints every goroutine's stack trace and exits.
 - **SIGKILL**: stops the program immediately. It **cannot be caught or ignored**, so there is no chance to clean up. Tools like `systemctl` and `docker stop` send it only when a program hasn't exited some seconds after SIGTERM.
 
-`Ctrl+D` is not a signal. It sends "end of input" (EOF) to a program reading from the terminal.
+`Ctrl+D` is not a signal. It sends "end of input" *(EOF)* to a program reading from the terminal.
 
 So **SIGINT** and **SIGTERM** are the two to handle: one covers the user pressing `Ctrl+C`, the other covers service managers and containers.
 

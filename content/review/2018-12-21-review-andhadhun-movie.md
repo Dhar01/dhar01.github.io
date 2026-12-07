@@ -10,8 +10,6 @@ poster_source: "https://www.themoviedb.org/movie/534780"
 
 [Andhadhun](https://www.imdb.com/title/tt8108198/) - না দেখে থাকলে এখনি দেখতে বসে যাওয়া উচিত আপনার। টুইস্টের পর টুইস্ট দিয়ে জমিয়ে তোলা একটা মুভি। না দেখলে দেখা উচিত সময় করেই।
 
-**\
-**
 
 **(Spoiler Alert)**
 

@@ -32,10 +32,10 @@ TuTuru!
 
 ওয়াচ ওর্ডার হিসেবে আপনি দেখতে পারেন অরিজিনাল স্টাইন্স গেট, তারপর মুভি। মুভির পর অল্টারনেটিভ এন্ডিং হিসেবে 23B দেখে স্টাইন্স গেট জিরো দেখতে পারেন। কিন্তু আমার দেখার অর্ডার ছিলো এরকমঃ
 
-১\. Steins;Gate (original) - *01 to 22 episode*\
+১\. Steins;Gate *(original)* - *01 to 22 episode*\
 ২\. Steins;Gate 23B (*Missing Link/divide by zero*)\
 ৩\. Steins;Gate 0 (*Full season*)\
-৪\. Steins; Gate (original) - *23 to 25 episode*\
+৪\. Steins; Gate *(original)* - *23 to 25 episode*\
 ৫\. Steins;Gate Movie
 
 এবং স্টাইন্স গেটের ডাব ভার্সন আছে। আমি সাব রেকমেন্ড করি। তবে ডাব কম নয় কোন অংশেই।

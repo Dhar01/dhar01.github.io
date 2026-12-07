@@ -71,7 +71,7 @@ The states you'll see most:
 - `enabled`: starts at boot.
 - `disabled`: installed but won't start at boot.
 - `static`: the unit file has no `[Install]` section, so it can't be enabled directly. It only starts when another unit needs it.
-- `masked`: linked to `/dev/null`, so it can't be started at all, not even by hand (see [Masking](#masking-and-unmasking-units)).
+- `masked`: linked to `/dev/null`, so it can't be started at all, not even by hand *(see [Masking](#masking-and-unmasking-units))*.
 
 ## Unit management
 
@@ -99,7 +99,7 @@ To see a unit's low-level properties:
 systemctl show app.service
 ```
 
-To see one property (property names are case-sensitive):
+To see one property *(property names are case-sensitive)*:
 
 ```bash
 systemctl show app.service -p Conflicts

@@ -32,7 +32,7 @@ ImageMagick resizes, converts and compresses images from the command line, one f
 sudo apt install imagemagick
 ```
 
-Version 7 uses one command, `magick`. Version 6 (what Ubuntu and Debian ship) uses `convert` for one file and `mogrify` for many. The options are the same; in the examples below, swap `convert` for `magick` on version 7. Check which one you have with `convert -version` or `magick -version`.
+Version 7 uses one command, `magick`. Version 6 *(what Ubuntu and Debian ship)* uses `convert` for one file and `mogrify` for many. The options are the same; in the examples below, swap `convert` for `magick` on version 7. Check which one you have with `convert -version` or `magick -version`.
 
 ## Look first
 
@@ -99,7 +99,7 @@ du -sh . small
 
 ## A faster option for huge batches
 
-`vipsthumbnail` (from `libvips-tools`) is much faster and uses less memory on big folders:
+`vipsthumbnail` *(from `libvips-tools`)* is much faster and uses less memory on big folders:
 
 ```bash
 sudo apt install libvips-tools

@@ -40,7 +40,7 @@ sudo -u postgres psql                                   # local server, as the p
 docker exec -it pg psql -U postgres -d mydb             # Postgres running in a container named pg
 ```
 
-To avoid typing the password every time, put it in `~/.pgpass` (one line per server) and make the file private:
+To avoid typing the password every time, put it in `~/.pgpass` *(one line per server)* and make the file private:
 
 ```text
 localhost:5432:mydb:myuser:secret
@@ -61,8 +61,8 @@ Commands starting with a backslash belong to `psql` itself, not to SQL, and need
 | `\l` | databases |
 | `\c otherdb` | switch to another database |
 | `\dn` | schemas |
-| `\dt` | tables (`\dt+` adds sizes) |
-| `\d orders` | columns, indexes and constraints of one table (`\d+` for more) |
+| `\dt` | tables *(`\dt+` adds sizes)* |
+| `\d orders` | columns, indexes and constraints of one table *(`\d+` for more)* |
 | `\di` | indexes |
 | `\dv` | views |
 | `\df` | functions |
@@ -115,7 +115,7 @@ EXPLAIN SELECT * FROM orders WHERE total > 99;          -- the plan only
 EXPLAIN ANALYZE SELECT * FROM orders WHERE total > 99;  -- runs it and shows real timings
 ```
 
-Look for `Seq Scan` on a big table (reading every row) where you expected `Index Scan`. `EXPLAIN ANALYZE` really runs the statement, so wrap an `UPDATE` or `DELETE` in `BEGIN; ... ROLLBACK;` before analysing it.
+Look for `Seq Scan` on a big table *(reading every row)* where you expected `Index Scan`. `EXPLAIN ANALYZE` really runs the statement, so wrap an `UPDATE` or `DELETE` in `BEGIN; ... ROLLBACK;` before analysing it.
 
 ## Look without touching
 
@@ -133,7 +133,7 @@ psql -d mydb -At -c "SELECT count(*) FROM orders"  # just the value, no table bo
 psql -d mydb -f report.sql                          # run a file
 ```
 
-Save a query's result as CSV (written on your machine, not the server's):
+Save a query's result as CSV *(written on your machine, not the server's)*:
 
 ```sql
 \copy (SELECT * FROM orders WHERE total > 50) TO 'orders.csv' CSV HEADER

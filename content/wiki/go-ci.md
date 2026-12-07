@@ -28,20 +28,20 @@ draft: false
 tags: ["go", "ci"]
 ---
 
-CI (continuous integration) runs the same checks on every push and pull request, so a mistake is caught by a machine before it reaches `main`. For a Go project, a handful of tools cover almost everything. Most of them come with Go itself. The short answer to "what is a must-have": `gofmt`, `go vet`, tests with `-race`, `golangci-lint` (with `gosec` switched on inside it) and `govulncheck`.
+CI *(continuous integration)* runs the same checks on every push and pull request, so a mistake is caught by a machine before it reaches `main`. For a Go project, a handful of tools cover almost everything. Most of them come with Go itself. The short answer to "what is a must-have": `gofmt`, `go vet`, tests with `-race`, `golangci-lint` *(with `gosec` switched on inside it)* and `govulncheck`.
 
 ## The must-haves
 
 | Check | Tool | Catches |
 |---|---|---|
-| Formatting | `gofmt` (built in) | code not in standard Go format |
-| Suspicious code | `go vet` (built in) | wrong `Printf` arguments, copied locks, unreachable code |
+| Formatting | `gofmt` *(built in)* | code not in standard Go format |
+| Suspicious code | `go vet` *(built in)* | wrong `Printf` arguments, copied locks, unreachable code |
 | It compiles | `go build ./...` | packages without tests that no longer build |
 | Tests + races | `go test -race -shuffle=on` | broken behaviour, data races, tests that depend on order |
 | Coverage | `go test -coverprofile` + `go tool cover` | how much code the tests actually run |
 | Linting | `golangci-lint` | unchecked errors, dead code, bugs `go vet` misses |
-| Security | `gosec` (run through golangci-lint) | SQL built from strings, weak crypto, files created world-readable |
-| Vulnerabilities | `govulncheck` (official) | known security holes in code you actually call |
+| Security | `gosec` *(run through golangci-lint)* | SQL built from strings, weak crypto, files created world-readable |
+| Vulnerabilities | `govulncheck` *(official)* | known security holes in code you actually call |
 | Honest dependencies | `go mod tidy -diff`, `go mod verify` | a `go.mod` that doesn't match the code, tampered modules |
 | Updates | Dependabot or Renovate | dependencies and actions going stale |
 
@@ -65,7 +65,7 @@ go tool cover -html=coverage.out              # line by line, in the browser
 
 ### golangci-lint
 
-One binary that runs many linters at once. Its default (`standard`) set is `errcheck`, `govet`, `ineffassign`, `staticcheck` and `unused`. A small `.golangci.yml` in v2 format:
+One binary that runs many linters at once. Its default *(`standard`)* set is `errcheck`, `govet`, `ineffassign`, `staticcheck` and `unused`. A small `.golangci.yml` in v2 format:
 
 ```yaml
 version: "2"
@@ -111,7 +111,7 @@ go mod verify       # downloaded modules still match go.sum
 
 - **GoReleaser**: if you ship binaries; builds every OS/arch, makes the GitHub release and checksums.
 - **hadolint** and **Trivy**: if you ship Docker images; lint the Dockerfile and scan the image.
-- **`go generate ./...` then `git diff --exit-code`**: if you have generated code (mocks, protobuf), to make sure it was regenerated.
+- **`go generate ./...` then `git diff --exit-code`**: if you have generated code *(mocks, protobuf)*, to make sure it was regenerated.
 - **gotestsum**: friendlier test output and JUnit reports.
 - **CodeQL**: GitHub's code scanning, supports Go.
 - **benchstat**: compare benchmark results before and after a change.
@@ -123,7 +123,7 @@ Copy it with the button on the code block, or download the files and drop them i
 - [ci.yml](/files/go-ci/ci.yml) → `.github/workflows/ci.yml`
 - [golangci.yml](/files/go-ci/golangci.yml) → `.golangci.yml`
 - [dependabot.yml](/files/go-ci/dependabot.yml) → `.github/dependabot.yml`
-- [Makefile](/files/go-ci/Makefile) → `Makefile` (or add the `check` target to yours)
+- [Makefile](/files/go-ci/Makefile) → `Makefile` *(or add the `check` target to yours)*
 
 `.github/workflows/ci.yml`:
 

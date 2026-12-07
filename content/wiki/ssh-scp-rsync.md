@@ -63,7 +63,7 @@ Host prod
 
 Now `ssh prod`, `scp file prod:` and `rsync ... prod:` all use those settings.
 
-## Reach a port on the server (tunnel)
+## Reach a port on the server *(tunnel)*
 
 Use the server's Postgres as if it were local, without opening it to the internet:
 
@@ -73,7 +73,7 @@ ssh -L 5433:localhost:5432 prod
 psql -h localhost -p 5433 -U myuser mydb
 ```
 
-Go through a bastion (jump) host to reach a private machine:
+Go through a bastion *(jump)* host to reach a private machine:
 
 ```bash
 ssh -J user@bastion user@10.0.0.5

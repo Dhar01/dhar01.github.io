@@ -92,7 +92,7 @@ curl -s $URL | jq '.data[] | select(.status == "active")'
 curl -s $URL | jq --arg s blocked '.data[] | select(.status == $s) | .email'
 ```
 
-- `-r` prints raw strings (no quotes), handy for feeding other commands.
+- `-r` prints raw strings *(no quotes)*, handy for feeding other commands.
 - `-c` prints each result on one line.
 - `--arg name value` passes a shell value into the filter safely, instead of pasting it into the quotes.
 

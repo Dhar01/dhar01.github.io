@@ -62,7 +62,7 @@ Before trying anything risky, keep a copy: `crontab -l > ~/crontab.bak`.
 | `@reboot` | once, when the machine starts |
 | `@daily` | same as `0 0 * * *` |
 
-Times are in the server's time zone (`timedatectl` shows it). [crontab.guru](https://crontab.guru/) explains any line in plain words.
+Times are in the server's time zone *(`timedatectl` shows it)*. [crontab.guru](https://crontab.guru/) explains any line in plain words.
 
 ## Why didn't my job run?
 
@@ -84,7 +84,7 @@ PATH=/usr/local/bin:/usr/bin:/bin
 
 ## Save the output
 
-Without this, the output is lost (or mailed somewhere nobody reads):
+Without this, the output is lost *(or mailed somewhere nobody reads)*:
 
 ```text
 0 2 * * * /home/user/bin/backup.sh >> /home/user/logs/backup.log 2>&1

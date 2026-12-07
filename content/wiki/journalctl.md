@@ -7,7 +7,7 @@ draft: false
 tags: ["linux"]
 ---
 
-`journalctl` is the command-line tool for reading the logs collected by `systemd-journald`. When persistent storage is on, the journal lives in `/var/log/journal/`; otherwise it is kept in memory under `/run/log/journal/` and disappears on reboot (see [Keep logs across reboots](#keep-logs-across-reboots)).
+`journalctl` is the command-line tool for reading the logs collected by `systemd-journald`. When persistent storage is on, the journal lives in `/var/log/journal/`; otherwise it is kept in memory under `/run/log/journal/` and disappears on reboot *(see [Keep logs across reboots](#keep-logs-across-reboots))*.
 
 Run `journalctl` on its own to see every entry, oldest first, in a pager.
 
@@ -15,19 +15,19 @@ Run `journalctl` on its own to see every entry, oldest first, in a pager.
 
 - `journalctl --no-pager`: print everything straight to the terminal instead of a pager.
 - `journalctl -n 25`: show the 25 most recent entries.
-- `journalctl -f`: follow new entries in real time (like `tail -f`).
+- `journalctl -f`: follow new entries in real time *(like `tail -f`)*.
 - `journalctl -r`: newest entries first.
 - `journalctl -e`: open the pager at the end of the journal.
 - `journalctl -x`: add explanatory help text to entries, where available.
 - `journalctl --utc`: show timestamps in UTC.
-- `journalctl -k`: kernel messages only (like `dmesg`).
-- `journalctl -g "timeout"`: only entries whose message matches a pattern (`--grep`).
+- `journalctl -k`: kernel messages only *(like `dmesg`)*.
+- `journalctl -g "timeout"`: only entries whose message matches a pattern *(`--grep`)*.
 
 A common combination is `journalctl -xe`: jump to the end, with explanations.
 
 ## Permissions
 
-A normal user only sees their own logs. To see the whole system journal, use `sudo`, or add the user to the `systemd-journal` group (on Debian/Ubuntu, the `adm` group works too).
+A normal user only sees their own logs. To see the whole system journal, use `sudo`, or add the user to the `systemd-journal` group *(on Debian/Ubuntu, the `adm` group works too)*.
 
 ## Filter by service
 
@@ -71,7 +71,7 @@ journalctl --since "2023-04-10 15:10:00" --until "2023-07-10"
 
 ## Filter by process, user or group
 
-Use the journal's fields: `_PID` (process ID), `_UID` (user ID) and `_GID` (group ID).
+Use the journal's fields: `_PID` *(process ID)*, `_UID` *(user ID)* and `_GID` *(group ID)*.
 
 ```bash
 journalctl _PID=1234
@@ -80,7 +80,7 @@ journalctl _UID=1000
 
 ## Filter by priority
 
-`-p` shows the given priority **and everything more severe**. So `-p 3` (or `-p err`) shows errors, critical, alert and emergency messages.
+`-p` shows the given priority **and everything more severe**. So `-p 3` *(or `-p err`)* shows errors, critical, alert and emergency messages.
 
 ```bash
 journalctl -p 3 -xb    # errors and worse, with explanations, current boot
