@@ -1,5 +1,5 @@
 ---
 title: "Digs"
-description: "digging down to the roots."
+description: "into the earth of things."
 aliases: ["/explorations/"]
 ---
