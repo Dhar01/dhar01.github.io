@@ -5,7 +5,6 @@ showToc: true
 TocOpen: false
 draft: false
 tags: ["linux"]
-aliases: ["/posts/all_about_logrotate/", "/til/logrotate/"]
 ---
 
 **Logrotate** is a system utility that manages the automatic rotation and compression of log files.

@@ -3,7 +3,6 @@ title: "Set up SSL for SolrCloud"
 date: 2023-03-13
 tags: ["how to"]
 draft: false
-aliases: ["/posts/set-up-ssl-for-solrcloud/"]
 ---
 
 As I am highly dependent on official documentation, I found that Apache Solr maintain an awesome documentation from which I learned a lot. Setting up SSL can be found [here](https://solr.apache.org/guide/solr/latest/deployment-guide/enabling-ssl.html). I am writing this for easier step by step setup.

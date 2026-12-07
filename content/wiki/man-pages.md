@@ -5,7 +5,6 @@ showToc: true
 TocOpen: false
 draft: false
 tags: ["linux"]
-aliases: ["/posts/all_about_man-pages/", "/til/man-pages/"]
 ---
 
 `man` - display a program's manual page.

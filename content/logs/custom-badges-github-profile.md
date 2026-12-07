@@ -3,7 +3,6 @@ title: "Making custom badges using shields.io"
 date: 2022-03-18
 tags: ["how to"]
 draft: false
-aliases: ["/posts/custom-badges-github-profile/"]
 ---
 
 When I wanted to customize my GitHub profile, I visited many developers' GitHub profiles. I saw some badges which seemed cool to me. When I looked at the code behind the shapes, I didn't know what was happening. Later, I tried to copy some of the code and paste them into my code, but it couldn't solve the need.

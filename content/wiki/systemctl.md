@@ -5,7 +5,6 @@ showToc: true
 TocOpen: false
 draft: false
 tags: ["linux"]
-aliases: ["/posts/all_about_systemctl/", "/til/systemctl/"]
 ---
 
 # Service management

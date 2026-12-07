@@ -5,7 +5,6 @@ date: 2021-02-06T01:34:53+06:00
 tags: ["how to"]
 draft: false
 
-aliases: ["/posts/codeblocks-with-freeglut-linux/"]
 ---
 
 In my Computer Graphics class, the teacher asked us to setup Codeblocks for the glut. She gave us a tutorial on how to setup Codeblocks on windows but didn't provide any suggestion to set up on Linux. After some searching on google, I was able to setup Codeblocks with **Freeglut** (*which is an alternative to Glut and available on Linux*). This is a kind of writeup (*or tutorial*) on how I was able to setup Codeblocks with Freeglut.
