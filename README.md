@@ -4,7 +4,7 @@ Logs of a Gopher living in the Linux shell...
 
 # About the blog
 
-- Static site generator: [Hugo](https://gohugo.io/) (extended, 0.152.0)
+- Static site generator: [Hugo](https://gohugo.io/) (extended, 0.171.2 or newer; PaperMod needs at least 0.158)
 - Theme: [hugo-PaperMod](https://github.com/adityatelange/hugo-PaperMod), a git submodule in `themes/PaperMod/`. The theme files are never edited; every change is an override in `layouts/` or `assets/`.
 - Hosting: GitHub Pages, built and deployed by `.github/workflows/hugo.yaml` on every push to `main`.
 - Icons: [Simple Icons](https://simpleicons.org/)
@@ -138,6 +138,7 @@ If the theme folder is empty after cloning: `git submodule update --init`.
 | Fonts per role (English, headings, Bengali, code) | `config.yaml` → `params.fonts` (any Google Font) |
 | Custom CSS | `assets/css/extended/custom.css` |
 | Template overrides | `layouts/` (header, home intro, lists, single page, timeline, rewind, 404 redirects, RSS, search index) |
-| Shortcodes | `layouts/shortcodes/` |
+| Partials (pieces used inside pages) | `layouts/_partials/` |
+| Shortcodes | `layouts/_shortcodes/` |
 | AI crawler rules | `layouts/robots.txt` |
 | Favicons and images | `static/` |

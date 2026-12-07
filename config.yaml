@@ -1,5 +1,5 @@
 baseURL: https://dhar01.github.io/
-languageCode: en-us
+locale: en-US
 title: Gopher's log
 pluralizelisttitles: false
 capitalizeListTitles: false # tags show as written (lowercase)
@@ -189,6 +189,11 @@ markup:
   goldmark:
     renderer:
       unsafe: true # allow inline HTML in posts, e.g. <ins>**underlined bold**</ins>
+    renderHooks:
+      link:
+        useEmbedded: never # keep links as written (Hugo's own hook turned /index/ into /)
+      image:
+        useEmbedded: never
   highlight:
     noClasses: false
     lineNos: true
