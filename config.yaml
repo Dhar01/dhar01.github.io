@@ -62,6 +62,7 @@ params:
     favicon16x16: "/icons/favicon-16.png"
     favicon32x32: "/icons/favicon-32.png"
     apple_touch_icon: "/icons/apple-touch-icon.png"
+    safari_pinned_tab: "/icons/safari-pinned-tab.svg"
     # Icons live in /icons/ with new file names so browsers drop the old cached "loki" icon
 
   label:

@@ -21,7 +21,7 @@
   {{- end }}
   {{- $link := "" }}
   {{- with $match }}
-    {{- $tip := .Description | default (.Summary | plainify | htmlUnescape) | truncate 180 }}
+    {{- $tip := .Description | default (.Summary | plainify | htmlUnescape) | truncate 180 | htmlEscape }}
     {{- if .Params.link }}
       {{- $link = printf `<a class="concept concept-ext" href="%s" title="%s" target="_blank" rel="noopener">%s</a>` .Params.link $tip $label }}
     {{- else }}
