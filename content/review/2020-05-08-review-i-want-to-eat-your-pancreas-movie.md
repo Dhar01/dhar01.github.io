@@ -1,5 +1,5 @@
 ---
-title: "ReView: I want to eat your pancreas. (Movie)"
+title: "ReView: I want to eat your pancreas."
 date: 2020-05-08T12:25:00+06:00
 tags: ["ReView", "movies", "anime"]
 showToc: false

@@ -29,9 +29,10 @@ params:
   # TIL, wiki, maxims and the journal live only in their own sections (see the "more" menu).
   mainSections: ["logs", "explorations", "review", "stories", "poems"]
   # The archive lists these.
-  archiveSections: ["logs", "explorations", "review", "stories", "poems", "til", "journal"]
-  # Never in the home page feed or the site-wide RSS feed.
-  hiddenSections: ["journal", "interns"]
+  archiveSections: ["logs", "explorations", "review", "stories", "poems", "extra", "til", "journal"]
+  # Never in the home page feed or the site-wide RSS feed. "extra" is also not in the menu:
+  # music, anime, football… reachable through tags, the archive, search and memories.
+  hiddenSections: ["journal", "interns", "extra"]
 
   ShowReadingTime: false
   ShowShareButtons: false

@@ -1,5 +1,5 @@
 ---
-title: "ReView: Andhadhun (Movie)"
+title: "ReView: Andhadhun"
 date: 2018-12-21T05:30:00+06:00
 tags: ["ReView", "movies"]
 showToc: false
