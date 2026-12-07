@@ -81,7 +81,7 @@ params:
       name: "Inter"
       weights: "400;500;700"
     bengali:
-      name: "Noto Sans Bengali"
+      name: "Noto Serif Bengali"
       weights: "400;500;700"
     code:
       name: "JetBrains Mono"
