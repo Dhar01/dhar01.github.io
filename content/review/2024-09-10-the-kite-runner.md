@@ -18,6 +18,6 @@ ref: "https://www.goodreads.com/book/show/77203"
 
 বইয়ের সবচেয়ে প্রিয় লাইনগুলো দিয়ে শেষ করি-
 
-> **“There is no act more wretched than stealing. When you kill a man, you steal a life. You steal his wife's right to a husband, and rob his children of a father. When you tell a lie, you steal someone's right to the truth, you steal the right to fairness.
+> “There is no act more wretched than stealing. When you kill a man, you steal a life. You steal his wife's right to a husband, and rob his children of a father. When you tell a lie, you steal someone's right to the truth, you steal the right to fairness.
 >
-> Do you see, Amir?”**
+> Do you see, Amir?”
