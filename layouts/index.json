@@ -1,8 +1,8 @@
-{{- /* Override of PaperMod's search index (grep): margins and musings are left out of search;
+{{- /* Override of PaperMod's search index (grep): margins, musings and extra are left out of search;
        they are found by browsing (/etc on the about page, the write menu). */ -}}
 {{- $index := slice -}}
 {{- range site.RegularPages -}}
-    {{- if and (not .Params.searchHidden) (ne .Layout `archives`) (ne .Layout `search`) (not (in (slice "margins" "musings") .Section)) }}
+    {{- if and (not .Params.searchHidden) (ne .Layout `archives`) (ne .Layout `search`) (not (in (slice "margins" "musings" "extra") .Section)) }}
     {{- $content := .Plain | replaceRE `\[\[(?:[^\]|]*\|)?([^\]]+)\]\]` "$1" }}
     {{- $summary := .Summary | plainify | replaceRE `\[\[(?:[^\]|]*\|)?([^\]]+)\]\]` "$1" }}
     {{- $index = $index | append (dict "title" .Title "content" $content "permalink" .Permalink "summary" $summary) -}}
