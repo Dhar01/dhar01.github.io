@@ -1,10 +1,15 @@
-{{- /* Override of PaperMod's search index: margins entries are searchable by title and summary only, which keeps the index small. */ -}}
+{{- /* Override of PaperMod's search index (grep): English writing only.
+       Pages written mostly in Bengali (more than 50 Bengali characters) are left out, so search shows the technical side;
+       the Bengali writing is found by browsing. */ -}}
 {{- $index := slice -}}
 {{- range site.RegularPages -}}
     {{- if and (not .Params.searchHidden) (ne .Layout `archives`) (ne .Layout `search`) }}
-    {{- $content := cond (eq .Section "margins") "" .Plain | replaceRE `\[\[(?:[^\]|]*\|)?([^\]]+)\]\]` "$1" }}
+    {{- $bengali := findRE `\p{Bengali}` (print .Title " " .Plain) }}
+    {{- if le (len $bengali) 50 }}
+    {{- $content := .Plain | replaceRE `\[\[(?:[^\]|]*\|)?([^\]]+)\]\]` "$1" }}
     {{- $summary := .Summary | plainify | replaceRE `\[\[(?:[^\]|]*\|)?([^\]]+)\]\]` "$1" }}
     {{- $index = $index | append (dict "title" .Title "content" $content "permalink" .Permalink "summary" $summary) -}}
+    {{- end }}
     {{- end }}
 {{- end -}}
 {{- $index | jsonify -}}

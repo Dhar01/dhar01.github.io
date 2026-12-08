@@ -22,7 +22,7 @@ grep
              find: timeline · index
 ```
 
-The home page shows a terminal-style intro, then the latest posts from **digs**, **logs** and **wiki** (`mainSections` in `config.yaml`). It is kept quiet on purpose: the /etc menu and the footer links (about · index · rss) are hidden there and show on every other page. `params.profileMode.enabled: true` switches to PaperMod's profile page (photo, "Gopher's log", one line, icons, buttons) instead.
+The home page shows a terminal-style intro, then the latest posts from **digs**, **logs** and **wiki** (`mainSections` in `config.yaml`). It is kept quiet on purpose: the footer links (about · index · rss) are hidden there. The /etc menu shows only on the about page. Search (grep) only covers English pages; pages written mostly in Bengali are left out of `layouts/index.json`. `params.profileMode.enabled: true` switches to PaperMod's profile page (photo, "Gopher's log", one line, icons, buttons) instead.
 
 ## Sections
 

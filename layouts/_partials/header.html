@@ -87,8 +87,8 @@
         {{- $page_url := $currentPage.Permalink | absLangURL }}
         <ul id="menu" class="menu">
             {{- range site.Menus.main }}
-            {{- /* The landing page stays quiet: /etc (margins, rewind, timeline, index) shows on every other page. */}}
-            {{- if and $currentPage.IsHome (eq .Identifier "etc") }}{{ continue }}{{ end }}
+            {{- /* /etc (margins, rewind, timeline, index) appears only on the about page: you find the rest of me by reading about me. */}}
+            {{- if and (eq .Identifier "etc") (ne $currentPage.RelPermalink "/about/") }}{{ continue }}{{ end }}
             {{- if .HasChildren }}
             {{- $active := false }}
             {{- range .Children }}{{ if strings.HasPrefix $page_url (.URL | absLangURL) }}{{ $active = true }}{{ end }}{{ end }}
