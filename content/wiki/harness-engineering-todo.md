@@ -8,9 +8,7 @@ TocOpen: false
 tags: ["engineering"]
 ---
 
-> Source: the 14 lectures in [harness engineering lecture](https://walkinglabs.github.io/learn-harness-engineering/en/).
->
-> I highly encourage to read the lectures and enjoy the beauty of engineering, again.
+> **Source**: the 14 lectures in [harness engineering lecture](https://walkinglabs.github.io/learn-harness-engineering/en/).
 
 A harness is everything outside the model weights.
 
