@@ -44,6 +44,9 @@
 {{- if .IsHome }}
 {{- $pages = where site.RegularPages "Type" "in" site.Params.mainSections }}
 {{- $pages = where $pages "Params.hiddenInHomeList" "!=" "true"  }}
+{{- /* "pinned: true" in a post's front matter puts it first, on the home list only */}}
+{{- $pinned := where $pages "Params.pinned" true }}
+{{- $pages = $pinned | append ($pages | complement $pinned) }}
 {{- end }}
 
 {{- $paginator := .Paginate $pages }}
