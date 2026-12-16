@@ -2,14 +2,19 @@
 title: "Harness engineering Todo: Principles"
 date: 2026-12-16T15:51:57+06:00
 draft: false
+pinned: true
 showToc: true
 TocOpen: false
 tags: ["engineering"]
 ---
 
-> Source: the 14 lectures in [harness engineering lecture](https://walkinglabs.github.io/learn-harness-engineering/en/)
+> Source: the 14 lectures in [harness engineering lecture](https://walkinglabs.github.io/learn-harness-engineering/en/).
+>
+> I highly encourage to read the lectures and enjoy the beauty of engineering, again.
 
-A harness is everything outside the model weights. The lectures split it into five subsystems (*instructions, tools, environment, state, feedback*) and add scope control, observability, clean handoff, and automation on top. Of these, the feedback subsystem usually gives the highest return for the lowest cost (<ins>L02</ins>), so the order below is not the order of implementation.
+A harness is everything outside the model weights.
+
+The lectures split it into five subsystems (*instructions, tools, environment, state, feedback*) and add scope control, observability, clean handoff, and automation on top. Of these, the feedback subsystem usually gives the highest return for the lowest cost (<ins>L02</ins>), so the order below is not the order of implementation.
 
 ## 1. Diagnose before building
 
