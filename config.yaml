@@ -32,15 +32,14 @@ params:
   defaultTheme: light # dark, light
   disableThemeToggle: true
 
-  # Home page: "build" first (digs, logs and wiki, newest first). Experiments sit under build but stay off the home page.
+  # Home page: "build" first (digs, logs and wiki, newest first).
   # Musings, poems, reViews and stories live under "write"; margins and rewind under "/etc".
   mainSections: ["digs", "logs", "wiki"]
   # The archive lists these.
-  archiveSections: ["digs", "experiments", "logs", "wiki", "musings", "review", "stories", "poems", "extra", "margins"]
+  archiveSections: ["digs", "logs", "wiki", "musings", "review", "stories", "poems", "extra", "margins"]
   # Never in the home page feed or the site-wide RSS feed. "extra" is also not in the menu:
   # music, anime, football… reachable through the index, the timeline, grep and rewind.
-  # experiments: day-by-day logs of things I'm trying on myself; own feed at /experiments/index.xml.
-  hiddenSections: ["margins", "extra", "experiments"]
+  hiddenSections: ["margins", "extra"]
 
   ShowReadingTime: false
   ShowShareButtons: false
@@ -191,9 +190,8 @@ menu:
 
     # build: technical writing
     - {identifier: digs, name: digs, url: /digs/, parent: build, weight: 1}
-    - {identifier: experiments, name: experiments, url: /experiments/, parent: build, weight: 2}
-    - {identifier: logs, name: logs, url: /logs/, parent: build, weight: 3}
-    - {identifier: wiki, name: wiki, url: /wiki/, parent: build, weight: 4}
+    - {identifier: logs, name: logs, url: /logs/, parent: build, weight: 2}
+    - {identifier: wiki, name: wiki, url: /wiki/, parent: build, weight: 3}
 
     # write: creative writing
     - {identifier: musings, name: musings, url: /musings/, parent: write, weight: 1}
