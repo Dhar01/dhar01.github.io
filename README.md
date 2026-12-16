@@ -14,7 +14,7 @@ Logs of a Gopher living in the Linux shell...
 The header menu has three dropdowns and two links:
 
 ```
-build ▾      digs · logs · wiki                (technical writing)
+build ▾      digs · experiments · logs · wiki  (technical writing + experiments on myself)
 write ▾      musings · poems · reView · stories   (creative writing)
 maxims
 grep
@@ -22,13 +22,14 @@ grep
              find: timeline · index
 ```
 
-The home page shows a terminal-style intro, then the latest posts from **digs**, **logs** and **wiki** (`mainSections` in `config.yaml`). It is kept quiet on purpose: the footer links (about · index · rss) are hidden there. The /etc menu shows only on the about page. Search (grep) leaves out margins, musings and extra (`layouts/index.json`). `params.profileMode.enabled: true` switches to PaperMod's profile page (photo, "Gopher's log", one line, icons, buttons) instead.
+The home page shows a terminal-style intro, then the latest posts from **digs**, **logs** and **wiki** (`mainSections` in `config.yaml`). It is kept quiet on purpose: the footer links (about · index · rss) are hidden there. The /etc menu shows only on the about page. Search (grep) leaves out margins, musings, extra and experiments (`layouts/index.json`). `params.profileMode.enabled: true` switches to PaperMod's profile page (photo, "Gopher's log", one line, icons, buttons) instead.
 
 ## Sections
 
 | Section | Folder | What goes here | Home page | Site RSS |
 |---|---|---|---|---|
 | Digs | `content/digs/` | Long, deep write-ups about code and about the world | yes | yes |
+| Experiments | `content/experiments/` | Experiments I run on myself (gym habit, learning guitar…). One post per experiment, written as a growing day log (`Day 01:`, `Day 02:`…). No tags. Shows "started" and "updated" dates | no | no (has its own `/experiments/index.xml`) |
 | Logs | `content/logs/` | Today I learned: small dated notes, one idea or one new word each. Any post can link a log with `[[word]]` | yes | yes |
 | Wiki | `content/wiki/` | Living reference pages for tools (systemctl, journalctl…) | yes | yes |
 | Maxims | `content/maxims/` | One-line principles (optional `source:`) | no | yes |
@@ -41,7 +42,7 @@ The home page shows a terminal-style intro, then the latest posts from **digs**,
 
 Single pages: `content/about.md`, `content/timeline.md` (every post by year), `content/grep.md` (search), `content/rewind.md` ("on this day" from past years). Tags live at `/index/`.
 
-Sections listed in `hiddenSections` (margins, extra) are left out of the site-wide RSS feed. `archiveSections` decides what shows on the timeline.
+Sections listed in `hiddenSections` (margins, extra, experiments) are left out of the site-wide RSS feed. `archiveSections` decides what shows on the timeline.
 
 Old addresses from before the December 2026 rename (`/journal/`, `/explorations/`, `/til/`, `/interns/`, `/archives/`, `/memories/`, `/search/`, `/tags/`) still work: posts and section pages redirect through `aliases:`, and `layouts/404.html` catches the rest.
 
@@ -51,6 +52,7 @@ Every section has an archetype in `archetypes/`, so `hugo new` fills in the fron
 
 ```sh
 hugo new digs/my-topic.md           # starts as a draft
+hugo new experiments/my-thing.md   # one post per experiment; keep adding days to it
 hugo new logs/my-thing.md
 hugo new wiki/my-tool.md
 hugo new maxims/my-maxim.md
